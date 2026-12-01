@@ -18,9 +18,8 @@
 .field-journal h1{font-size:clamp(48px,5.1vw,76px);line-height:1.06;font-weight:750;letter-spacing:-.055em;margin:0 0 26px}
 .field-journal h1 span{color:var(--teal)}
 .field-journal .hero-description{font-size:19px;line-height:1.65;max-width:420px;color:var(--muted);margin:0 0 30px}
-.field-journal .journal-download{display:inline-flex;align-items:center;gap:10px;color:#000;background:var(--ink);padding:10px 18px;border-radius:13px;min-height:59px;text-align:left}
-.field-journal .journal-download small{display:block;font-size:10px;line-height:1.3;letter-spacing:.03em}
-.field-journal .journal-download strong{display:block;font-size:23px;line-height:1.15;font-weight:550;letter-spacing:-.03em}
+.field-journal .store-badge{display:inline-block;padding:14px;margin:-14px;line-height:0}
+.field-journal .store-badge img{display:block;height:56px;width:auto}
 .field-journal .hero-disclosure{font-size:12px;color:var(--muted);margin:14px 0 0}
 .field-journal .phone-composition{margin:0;min-width:0;container-type:inline-size}
 .field-journal .phone-stage{height:760px;width:100%;max-width:540px;margin-inline:auto;position:relative;isolation:isolate;--ss-well:#0a0807;--ss-phone-photo-light:url('/product/iphone-18-pro-black.webp')}
