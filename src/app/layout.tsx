@@ -3,7 +3,7 @@ import type { Metadata, Viewport } from "next";
 import { APP_ID, PROVIDER_ID, SITE_URL } from "@/lib/site.mjs";
 
 const title = "Shows: Concert Tracker & Gig Diary for iPhone";
-const description = "Keep every concert you've been to: photos, videos, setlists, notes and stats in a private concert journal for iPhone.";
+const description = "Never forget a show: photos, videos, setlists, notes and stats in a private concert journal for iPhone.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL + "/"),
