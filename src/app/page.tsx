@@ -37,7 +37,7 @@ export default function Home() {
         <div className="hero-copy">
           <img className="hero-icon" src={asset("/app-icon.png")} width="124" height="124" alt="Shows app icon"/>
           <p className="eyebrow">Shows for iPhone</p>
-          <h1 id="hero-title">Every concert<br/><span>you’ve been to.</span></h1>
+          <h1 id="hero-title">Never forget<br/><span>a show.</span></h1>
           <p className="hero-description">Save the photos, videos, setlist and memories from each concert. See who you’ve seen most, and earn a pin for every milestone.</p>
           <Download/>
           <p className="hero-disclosure">Free to download. Shows Pro is needed to keep adding concerts.</p>
