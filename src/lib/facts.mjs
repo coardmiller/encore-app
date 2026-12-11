@@ -35,6 +35,6 @@ export const FEATURES = [
 
 export const PAGES = [
   ["faq/", "Questions and answers", "Short answers about what Shows does, what it costs and where your concerts are kept."],
-  ["guides/keep-track-of-concerts/", "How to keep track of the concerts you've been to", "What to write down after a concert, and four ways to keep it."],
-  ["guides/find-an-old-concert/", "How to find the date and setlist of a concert from years ago", "Six places to look when you remember the band but not the night."],
+  ["guides/keep-track-of-concerts/", "How to keep track of the concerts you've been to", "What to write down yourself, what you can look up later, four places to keep it compared, and how to catch up on years of concerts."],
+  ["guides/find-an-old-concert/", "How to find the date and setlist of a concert from years ago", "A worked example: finding the exact night, telling two nights at one venue apart, and what to do when the concert is not listed."],
 ];
