@@ -3,3 +3,7 @@ node_modules/
 out/
 .vercel
 .env*
+
+# a worktree may symlink node_modules; the build writes tsconfig.tsbuildinfo
+node_modules
+tsconfig.tsbuildinfo
