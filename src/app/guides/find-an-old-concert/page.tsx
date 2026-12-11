@@ -11,7 +11,7 @@ export const metadata: Metadata = { title, description, alternates: { canonical:
 const Out = ({ href, children }: { href: string; children: React.ReactNode }) => <a href={href} rel="noopener">{children}</a>;
 
 export default function Page() {
-  return <ReadingPage title={title} updated="December 11, 2026" lead="You remember the band, the city and roughly the year. This guide finds the exact night, using a real case all the way through: Arcade Fire in New York, some time in 2010.">
+  return <ReadingPage title={title} updated="December 11, 2026" lead="If you remember the band, the city and roughly the year, you can usually find the exact night. The example used throughout is Arcade Fire in New York in 2010.">
     <ArticleJsonLd path={path} title={title} description={description} updated="2026-12-11"/>
 
     <h2>1. Search setlist.fm with three plain words</h2>
@@ -24,7 +24,7 @@ export default function Page() {
       <li>August 5, 2010: Madison Square Garden</li>
       <li>August 4, 2010: Madison Square Garden</li>
     </ul>
-    <p>Two things here come up in almost every search. Television appearances are listed as concerts, so ignore them. And the band played the same venue two nights running, so you now have the right week but not the right night.</p>
+    <p>Television appearances are listed as concerts, so ignore the first two. The other two are the same venue on consecutive nights, so the search has found the week but not the night.</p>
 
     <h3>If the plain search does not find it</h3>
     <ul>
@@ -45,7 +45,7 @@ export default function Page() {
         <tr><th>Noted on the page</th><td></td><td>Streamed live on YouTube; the band restarted Sprawl II</td></tr>
       </tbody>
     </table></div>
-    <p>The opener and closer are the same, which is normal: bands keep the frame of the set and change the middle. So the songs only settle it if you clearly remember one of the differences. Usually you need something with a date on it. In the order most likely to work:</p>
+    <p>Both nights opened and closed with the same songs, and most of the middle is shared too. The songs only settle it if you clearly remember one of the differences. Usually you need something with a date on it. In the order most likely to work:</p>
     <ol>
       <li><strong>A photo from that night.</strong> In Photos on iPhone, tap Search and type the city, a month and year such as <code>August 2010</code>, or <code>concert</code>. Open a photo and swipe up to see the date, the time and a map. One catch: a photo taken after midnight carries the next day’s date.</li>
       <li><strong>The ticket email.</strong> In Gmail, search <code>from:ticketmaster (subject:tickets OR subject:order OR subject:confirmation) before:2011/01/01</code>, changing the seller and the year. The date the email arrived is the day you bought the ticket. The concert date is inside the email.</li>
@@ -64,9 +64,9 @@ export default function Page() {
       <li><strong>The opening act’s own page.</strong> If you remember who opened, search for them instead. A small band has far fewer concerts to look through.</li>
     </ul>
     <p>If you find the date somewhere else, you can add the concert to setlist.fm yourself with a free account, using “Add setlist”. They ask for songs that were actually played, not the ones you assume were.</p>
-    <p>If you find nothing, save the concert anyway with the month and year you believe, and say in your notes that the date is a guess. An approximate entry can be corrected later. A missing one is usually forgotten.</p>
+    <p>If you find nothing, save the concert anyway with the month and year you believe, and say in your notes that the date is a guess. You can correct the date if you find it later.</p>
 
-    <h2>4. Save it before you lose it again</h2>
+    <h2>4. Save what you found</h2>
     <p>Keep the date, the venue, the songs, and how you worked out which night it was. Where to keep it is covered in <a href={asset("/guides/keep-track-of-concerts/")}>how to keep track of the concerts you’ve been to</a>.</p>
     <p>Shows does step 1 inside the app. Type the artist, then a year and a city, and it lists the matching concerts with their dates and venues. Pick yours and the setlist comes in with it when setlist.fm has one. You can also start from a photo taken that night: Shows reads when and where it was taken and looks for a concert that fits, which answers the two-nights question at the same time.</p>
   </ReadingPage>;
