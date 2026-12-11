@@ -11,10 +11,12 @@ html,body{background:var(--encore-bg);color:var(--encore-text);overflow-x:clip;m
 .reading-body li{margin:0 0 8px}
 .reading-body strong{color:var(--encore-text);font-weight:600}
 .reading-body a{color:var(--encore-red);font-weight:600}
+.reading-body code{font:500 15px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--encore-text);background:var(--encore-surface);border:1px solid var(--encore-border);border-radius:7px;padding:2px 7px;overflow-wrap:anywhere}
 .reading-body table{width:100%;border-collapse:collapse;margin:0 0 20px;font-size:15px;line-height:1.5}
 .reading-body th,.reading-body td{text-align:left;vertical-align:top;padding:10px 12px 10px 0;border-bottom:1px solid var(--encore-border)}
 .reading-body th{color:var(--encore-text);font-weight:600}
 .reading-body .table-wrap{overflow-x:auto}
+.reading-body table.wide{min-width:640px}
 .reading-get{display:flex;gap:18px;align-items:flex-start;margin-top:48px;padding:22px;border:1px solid var(--encore-border);border-radius:20px;background:var(--encore-surface)}
 .reading-get img{flex:none}
 .reading-get p{margin:0 0 14px;font-size:15px;line-height:1.6;color:var(--encore-muted)}

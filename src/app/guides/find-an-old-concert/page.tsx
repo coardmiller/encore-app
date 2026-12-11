@@ -4,31 +4,70 @@ import { ArticleJsonLd } from "@/components/JsonLd";
 import { asset } from "@/lib/site.mjs";
 
 const title = "How to find the date and setlist of a concert from years ago";
-const description = "You remember the band but not the night. Six places to look, in the order most likely to work, and how to save the concert once you find it.";
+const description = "A worked example: finding the exact night of an Arcade Fire concert from 2010, telling two nights at the same venue apart, and what to do when the concert is not listed anywhere.";
 const path = "guides/find-an-old-concert/";
 export const metadata: Metadata = { title, description, alternates: { canonical: path }, openGraph: { title, description, url: path, type: "article" } };
 
+const Out = ({ href, children }: { href: string; children: React.ReactNode }) => <a href={href} rel="noopener">{children}</a>;
+
 export default function Page() {
-  return <ReadingPage title={title} updated="December 11, 2026" lead="Start with the artist, a rough year and the city. That is usually enough to find the exact night, and once you have the date the setlist is easy.">
+  return <ReadingPage title={title} updated="December 11, 2026" lead="You remember the band, the city and roughly the year. This guide finds the exact night, using a real case all the way through: Arcade Fire in New York, some time in 2010.">
     <ArticleJsonLd path={path} title={title} description={description} updated="2026-12-11"/>
-    <h2>Where to look</h2>
-    <ol>
-      <li><strong>setlist.fm.</strong> Search for the artist, then narrow by year and city. It holds millions of setlists, each with its date and venue. Fans add them, so small or very old concerts can be missing.</li>
-      <li><strong>Your photos.</strong> Search your photo library for the city, the venue or the year. A photo from that night carries the date it was taken.</li>
-      <li><strong>Your email.</strong> Search for the artist or the venue together with “ticket” or “order”. Ticket confirmations usually name the date.</li>
-      <li><strong>Your ticket account.</strong> On Ticketmaster, past orders are under My Tickets in the account you bought with. Tickets bought by phone or at an outlet may not be listed.</li>
-      <li><strong>Google Maps Timeline,</strong> if you had it turned on. It is now kept on your device, and anything older than your auto-delete setting is gone.</li>
-      <li><strong>Whoever you went with.</strong> Someone kept the ticket stub or posted about it.</li>
-    </ol>
-    <h2>When you only half remember</h2>
+
+    <h2>1. Search setlist.fm with three plain words</h2>
+    <p><Out href="https://www.setlist.fm/">setlist.fm</Out> is a free site where fans record what was played at each concert. Its search box takes ordinary words, so type the artist, the year and the city:</p>
+    <p><code>Arcade Fire 2010 New York</code></p>
+    <p>That search returns four results:</p>
     <ul>
-      <li>If you know the venue but not the year, look at the artist’s tour history for that city. Most artists play a city once per tour.</li>
-      <li>If you know the season, the tour name narrows it. Setlist pages are grouped by tour.</li>
-      <li>If the setlist is missing, the date and venue are still worth saving. You can add the songs you remember.</li>
+      <li>November 13, 2010: Saturday Night Live</li>
+      <li>August 12, 2010: The Daily Show</li>
+      <li>August 5, 2010: Madison Square Garden</li>
+      <li>August 4, 2010: Madison Square Garden</li>
     </ul>
-    <h2>Saving it in Shows</h2>
-    <p>Shows does this search for you. Type the artist, then a year and a city, and it lists the concerts that match with their dates and venues. Pick yours and the setlist comes with it when setlist.fm has one.</p>
-    <p>You can also start from a photo or a ticket screenshot. Shows reads when and where the photo was taken and looks for a concert that fits.</p>
-    <p>More on what to save is in <a href={asset("/guides/keep-track-of-concerts/")}>how to keep track of the concerts you’ve been to</a>.</p>
+    <p>Two things here come up in almost every search. Television appearances are listed as concerts, so ignore them. And the band played the same venue two nights running, so you now have the right week but not the right night.</p>
+
+    <h3>If the plain search does not find it</h3>
+    <ul>
+      <li><strong>You are not sure of the year.</strong> Open the artist’s page, choose “Show filter options” and use the Year menu. Each year shows how many concerts it has, and a second menu narrows by venue.</li>
+      <li><strong>You remember the venue but not the year.</strong> Open the venue’s page and pick the artist from the “All Artists” menu. Do not scroll instead: Madison Square Garden alone has about 7,000 setlists.</li>
+      <li><strong>You need a date range.</strong> <Out href="https://www.setlist.fm/search/advanced">Advanced search</Out> has no year box. Set From to January 1 and To to December 31 of the year you want. It has no state box either, so search by city.</li>
+    </ul>
+
+    <h2>2. Work out which night you were at</h2>
+    <p>Open both setlists side by side. For the two Madison Square Garden nights:</p>
+    <div className="table-wrap"><table>
+      <thead><tr><th></th><th><Out href="https://www.setlist.fm/setlist/arcade-fire/2010/madison-square-garden-new-york-ny-43d5bf87.html">Wednesday, August 4</Out></th><th><Out href="https://www.setlist.fm/setlist/arcade-fire/2010/madison-square-garden-new-york-ny-33d5b859.html">Thursday, August 5</Out></th></tr></thead>
+      <tbody>
+        <tr><th>Opened with</th><td>Ready to Start</td><td>Ready to Start</td></tr>
+        <tr><th>Closed with</th><td>Wake Up</td><td>Wake Up</td></tr>
+        <tr><th>Played only that night</th><td>Half Light II (No Celebration)</td><td>Empty Room</td></tr>
+        <tr><th>Encore began with</th><td>Keep the Car Running</td><td>Neighborhood #1 (Tunnels)</td></tr>
+        <tr><th>Noted on the page</th><td></td><td>Streamed live on YouTube; the band restarted Sprawl II</td></tr>
+      </tbody>
+    </table></div>
+    <p>The opener and closer are the same, which is normal: bands keep the frame of the set and change the middle. So the songs only settle it if you clearly remember one of the differences. Usually you need something with a date on it. In the order most likely to work:</p>
+    <ol>
+      <li><strong>A photo from that night.</strong> In Photos on iPhone, tap Search and type the city, a month and year such as <code>August 2010</code>, or <code>concert</code>. Open a photo and swipe up to see the date, the time and a map. One catch: a photo taken after midnight carries the next day’s date.</li>
+      <li><strong>The ticket email.</strong> In Gmail, search <code>from:ticketmaster (subject:tickets OR subject:order OR subject:confirmation) before:2011/01/01</code>, changing the seller and the year. The date the email arrived is the day you bought the ticket. The concert date is inside the email.</li>
+      <li><strong>The day of the week.</strong> Search results show only the date, so work out the weekday. If you remember going straight from work with nothing on the next morning, a Thursday fits better than a Wednesday.</li>
+      <li><strong>Whoever you went with.</strong> Ask them to run the same photo search. Their camera roll may go back further than yours.</li>
+      <li><strong>Your ticket account.</strong> On Ticketmaster, sign in and open My Tickets. Older orders are sometimes listed and sometimes not, so try the email first.</li>
+      <li><strong>Apple Wallet.</strong> If the ticket was in Wallet, tap the More button, then Expired.</li>
+    </ol>
+    <p>Google Maps Timeline is often suggested for this. It rarely helps: it is off unless you turned it on, and it deletes anything older than 3, 18 or 36 months unless you switched that off.</p>
+
+    <h2>3. If the concert is not on setlist.fm</h2>
+    <p>Small venues, support slots and older concerts are the usual gaps. Try these next:</p>
+    <ul>
+      <li><strong>Songkick.</strong> On the artist’s page, choose “Show all past events”. It lists dates and venues without songs, newest first, and there is no year menu, so you page back to the year you want.</li>
+      <li><strong>A review.</strong> Search the artist, the venue and the year together. Local papers and music sites reviewed the larger concerts with the date in the first line, and reviews often name the opening act, which the headliner’s setlist page usually does not.</li>
+      <li><strong>The opening act’s own page.</strong> If you remember who opened, search for them instead. A small band has far fewer concerts to look through.</li>
+    </ul>
+    <p>If you find the date somewhere else, you can add the concert to setlist.fm yourself with a free account, using “Add setlist”. They ask for songs that were actually played, not the ones you assume were.</p>
+    <p>If you find nothing, save the concert anyway with the month and year you believe, and say in your notes that the date is a guess. An approximate entry can be corrected later. A missing one is usually forgotten.</p>
+
+    <h2>4. Save it before you lose it again</h2>
+    <p>Keep the date, the venue, the songs, and how you worked out which night it was. Where to keep it is covered in <a href={asset("/guides/keep-track-of-concerts/")}>how to keep track of the concerts you’ve been to</a>.</p>
+    <p>Shows does step 1 inside the app. Type the artist, then a year and a city, and it lists the matching concerts with their dates and venues. Pick yours and the setlist comes in with it when setlist.fm has one. You can also start from a photo taken that night: Shows reads when and where it was taken and looks for a concert that fits, which answers the two-nights question at the same time.</p>
   </ReadingPage>;
 }
