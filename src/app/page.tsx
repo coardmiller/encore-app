@@ -3,6 +3,7 @@
 import { Phone } from "@/components/stageshow/phone";
 import { asset, APP_STORE_LIVE, APP_STORE_URL } from "@/lib/site.mjs";
 import { Download } from "./Download";
+import { FAQ } from "@/lib/facts.mjs";
 import "./journal.css";
 
 function BenefitIcon({ kind }: { kind: "save" | "photos" | "setlist" | "story" | "share" | "remind" }) {
@@ -15,6 +16,9 @@ function BenefitIcon({ kind }: { kind: "save" | "photos" | "setlist" | "story" |
       : <><path d="M8 22V14a8 8 0 0 1 16 0v8l2 3H6l2-3Z"/><path d="M13 28h6"/></>}
   </svg>;
 }
+
+// The five questions people ask first; the full list is on /faq/.
+const HOME_QUESTIONS = ["How much does Shows cost?", "Do I need an account?", "Can I add concerts from years ago?", "Where do the setlists come from?", "Is my concert journal private?", "What happens to my concerts if I cancel Shows Pro?"];
 
 const GALLERY = [
   ["02-home", "Your concerts, as photos: the Concerts list with Zach Bryan and The Lumineers"],
@@ -74,7 +78,12 @@ export default function Home() {
         <div><h3>Backup export</h3><p>Export your journal whenever you want.</p></div>
       </section>
       <section className="journal-close section-wrap" aria-label="Get Shows"><img src={asset("/app-icon.png")} width="112" height="112" alt=""/><h2>Start with the last concert you saw.</h2><Download/><p>Free to download. Shows Pro (monthly, annual or lifetime) is needed to keep adding concerts.{" "}<br/>Current prices and any eligible trial are shown in the app.</p></section>
+      <section className="journal-questions section-wrap" aria-labelledby="questions-title">
+        <h2 id="questions-title">Questions</h2>
+        <dl>{(FAQ as string[][]).filter(([q]) => HOME_QUESTIONS.includes(q)).map(([q, a]) => <div key={q}><dt>{q}</dt><dd>{a}</dd></div>)}</dl>
+        <p className="questions-more"><a href={asset("/faq/")}>All questions</a><a href={asset("/guides/")}>Guides</a></p>
+      </section>
     </main>
-    <footer className="journal-footer section-wrap"><a className="footer-wordmark" href={asset("/")}>Shows</a><nav aria-label="Footer navigation"><a href={asset("/support/")}>Support</a><a href={asset("/privacy/")}>Privacy</a><a href={asset("/terms/")}>Terms</a></nav><small>© {new Date().getFullYear()} Coard Miller</small></footer>
+    <footer className="journal-footer section-wrap"><a className="footer-wordmark" href={asset("/")}>Shows</a><nav aria-label="Footer navigation"><a href={asset("/faq/")}>Questions</a><a href={asset("/guides/")}>Guides</a><a href={asset("/support/")}>Support</a><a href={asset("/privacy/")}>Privacy</a><a href={asset("/terms/")}>Terms</a></nav><small>© {new Date().getFullYear()} Coard Miller</small></footer>
   </div>;
 }

@@ -1,0 +1,14 @@
+import type { Metadata } from "next";
+import { ReadingPage } from "@/components/ReadingPage";
+import { FaqJsonLd } from "@/components/JsonLd";
+import { FAQ } from "@/lib/facts.mjs";
+
+const description = "What Shows does, what it costs, where your concerts are kept and whether you need an account. Short answers about the concert tracker for iPhone.";
+export const metadata: Metadata = { title: "Shows: questions and answers", description, alternates: { canonical: "faq/" }, openGraph: { title: "Shows: questions and answers", description, url: "faq/" } };
+
+export default function Page() {
+  return <ReadingPage title="Questions and answers" lead="Short answers about Shows, the concert tracker for iPhone.">
+    <FaqJsonLd/>
+    {FAQ.map(([q, a]: string[]) => <section key={q}><h2>{q}</h2><p>{a}</p></section>)}
+  </ReadingPage>;
+}
