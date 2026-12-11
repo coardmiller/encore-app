@@ -7,7 +7,7 @@ const description = "What Shows does, what it costs, where your concerts are kep
 export const metadata: Metadata = { title: "Shows: questions and answers", description, alternates: { canonical: "faq/" }, openGraph: { title: "Shows: questions and answers", description, url: "faq/" } };
 
 export default function Page() {
-  return <ReadingPage title="Questions and answers" lead="Short answers about Shows, the concert tracker for iPhone.">
+  return <ReadingPage title="Questions and answers">
     <FaqJsonLd/>
     {FAQ.map(([q, a]: string[]) => <section key={q}><h2>{q}</h2><p>{a}</p></section>)}
   </ReadingPage>;
