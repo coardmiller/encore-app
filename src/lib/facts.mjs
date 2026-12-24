@@ -37,4 +37,7 @@ export const PAGES = [
   ["faq/", "Questions and answers", "What Shows does, what it costs, whether you need an account and where your concerts are kept."],
   ["guides/keep-track-of-concerts/", "How to keep track of the concerts you've been to", "What to write down yourself, what you can look up later, four places to keep it compared, and how to catch up on years of concerts."],
   ["guides/find-an-old-concert/", "How to find the date and setlist of a concert from years ago", "A worked example: finding the exact night, telling two nights at one venue apart, and what to do when the concert is not listed."],
+  ["guides/find-a-concert-setlist/", "How to find the setlist from a concert you went to", "A worked example: picking the right one of two nights, finding the opening act and festival sets, and what to do when a setlist is missing or incomplete."],
+  ["guides/import-a-concert-list/", "How to move a concert list from Notes or a spreadsheet into a concert app", "A worked example: cleaning up eight untidy lines, dealing with missing dates, exporting a spreadsheet, and checking the import."],
+  ["guides/concert-wrapped/", "How to make a concert wrapped for 2026", "A worked example: collecting a year of concerts, counting the numbers correctly, and making the images by hand or in Shows."],
 ];
