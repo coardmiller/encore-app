@@ -1,16 +1,17 @@
 import type { Metadata } from "next";
 import { ReadingPage } from "@/components/ReadingPage";
-import { ArticleJsonLd } from "@/components/JsonLd";
-import { asset } from "@/lib/site.mjs";
+import { GuideJsonLd } from "@/components/JsonLd";
+import { findGuide, guidePath } from "@/lib/guides.mjs";
+import { asset, longDate } from "@/lib/site.mjs";
 
-const title = "How to keep track of the concerts you've been to";
-const description = "What you have to write down yourself because nobody else records it, what you can look up later, four places to keep it compared, and how to catch up on years of concerts you never logged.";
-const path = "guides/keep-track-of-concerts/";
+const guide = findGuide("keep-track-of-concerts");
+const { title, description } = guide;
+const path = guidePath(guide);
 export const metadata: Metadata = { title, description, alternates: { canonical: path }, openGraph: { title, description, url: path, type: "article" } };
 
 export default function Page() {
-  return <ReadingPage title={title} updated="December 11, 2026" lead="For a big concert, the date, the venue and the setlist are on setlist.fm and can be looked up years later. Who you went with, your photos and what happened that night are not recorded anywhere, so write those down the morning after.">
-    <ArticleJsonLd path={path} title={title} description={description} updated="2026-12-11"/>
+  return <ReadingPage title={title} ct={guide.ct} updated={longDate(guide.updated)} lead="For a big concert, the date, the venue and the setlist are on setlist.fm and can be looked up years later. Who you went with, your photos and what happened that night are not recorded anywhere, so write those down the morning after.">
+    <GuideJsonLd guide={guide}/>
 
     <h2>What nobody else will record for you</h2>
         <ul>

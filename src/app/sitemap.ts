@@ -1,7 +1,15 @@
 import type { MetadataRoute } from "next";
-import { SITE_URL } from "@/lib/site.mjs";
-import { PAGES } from "@/lib/facts.mjs";
+import { SITE_UPDATED, SITE_URL } from "@/lib/site.mjs";
+import { GUIDES, guidePath } from "@/lib/guides.mjs";
+import { EFFECTIVE as PRIVACY_EFFECTIVE } from "./privacy/effective";
+import { EFFECTIVE as TERMS_EFFECTIVE } from "./terms/effective";
 export const dynamic = "force-static";
 export default function sitemap(): MetadataRoute.Sitemap {
-  return ["", ...PAGES.map(([p]: string[]) => p), "guides/", "support/", "privacy/", "terms/"].map((p) => ({ url: `${SITE_URL}/${p}` }));
+  const pages = [
+    ["", SITE_UPDATED], ["faq/", SITE_UPDATED],
+    ...GUIDES.map((g) => [guidePath(g), g.updated]),
+    ["guides/", SITE_UPDATED], ["support/", SITE_UPDATED],
+    ["privacy/", PRIVACY_EFFECTIVE], ["terms/", TERMS_EFFECTIVE],
+  ];
+  return pages.map(([path, lastModified]) => ({ url: `${SITE_URL}/${path}`, lastModified }));
 }

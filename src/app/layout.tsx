@@ -1,6 +1,7 @@
 import "./globals.css";
 import type { Metadata, Viewport } from "next";
 import { APP_ID, PROVIDER_ID, SITE_URL } from "@/lib/site.mjs";
+import { AiSource } from "@/components/AiSource";
 import { AppJsonLd } from "@/components/JsonLd";
 
 const title = "Shows: Concert Tracker & Gig Diary for iPhone";
@@ -21,5 +22,5 @@ export const metadata: Metadata = {
 export const viewport: Viewport = { themeColor: "#0a0807" };
 
 export default function Layout({ children }: { children: React.ReactNode }) {
-  return <html lang="en"><body style={{ fontFamily: 'system-ui, -apple-system, sans-serif' }}>{children}<AppJsonLd/></body></html>;
+  return <html lang="en"><body style={{ fontFamily: 'system-ui, -apple-system, sans-serif' }}>{children}<AppJsonLd/><AiSource/></body></html>;
 }

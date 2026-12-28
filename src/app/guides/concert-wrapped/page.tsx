@@ -1,16 +1,17 @@
 import type { Metadata } from "next";
 import { ReadingPage } from "@/components/ReadingPage";
-import { ArticleJsonLd } from "@/components/JsonLd";
-import { asset } from "@/lib/site.mjs";
+import { GuideJsonLd } from "@/components/JsonLd";
+import { findGuide, guidePath } from "@/lib/guides.mjs";
+import { asset, longDate } from "@/lib/site.mjs";
 
-const title = "How to make a concert wrapped for 2026";
-const description = "A worked example: collecting nine concerts from 2026, counting the artists, venues, cities and miles correctly, and turning the numbers into images you can post.";
-const path = "guides/concert-wrapped/";
+const guide = findGuide("concert-wrapped");
+const { title, description } = guide;
+const path = guidePath(guide);
 export const metadata: Metadata = { title, description, alternates: { canonical: path }, openGraph: { title, description, url: path, type: "article" } };
 
 export default function Page() {
-  return <ReadingPage title={title} updated="December 23, 2026" lead="A concert wrapped is a set of images showing the concerts you went to in a year. You need a complete list first, then a few numbers counted from it. The example is a Chicago fan with nine concerts. The fan is made up; the concerts all took place in 2026.">
-    <ArticleJsonLd path={path} title={title} description={description} updated="2026-12-23"/>
+  return <ReadingPage title={title} ct={guide.ct} updated={longDate(guide.updated)} lead="A concert wrapped is a set of images showing the concerts you went to in a year. You need a complete list first, then a few numbers counted from it. The example is a Chicago fan with nine concerts. The fan is made up; the concerts all took place in 2026.">
+    <GuideJsonLd guide={guide}/>
 
     <h2>1. Collect the year’s concerts</h2>
     <p>Start a note with one line per concert: date, artist, venue, city. Then go through these places in order, adding what each one turns up.</p>

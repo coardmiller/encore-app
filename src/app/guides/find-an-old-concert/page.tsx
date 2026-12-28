@@ -1,18 +1,19 @@
 import type { Metadata } from "next";
 import { ReadingPage } from "@/components/ReadingPage";
-import { ArticleJsonLd } from "@/components/JsonLd";
-import { asset } from "@/lib/site.mjs";
+import { GuideJsonLd } from "@/components/JsonLd";
+import { findGuide, guidePath } from "@/lib/guides.mjs";
+import { asset, longDate } from "@/lib/site.mjs";
 
-const title = "How to find the date and setlist of a concert from years ago";
-const description = "A worked example: finding the exact night of an Arcade Fire concert from 2010, telling two nights at the same venue apart, and what to do when the concert is not listed anywhere.";
-const path = "guides/find-an-old-concert/";
+const guide = findGuide("find-an-old-concert");
+const { title, description } = guide;
+const path = guidePath(guide);
 export const metadata: Metadata = { title, description, alternates: { canonical: path }, openGraph: { title, description, url: path, type: "article" } };
 
 const Out = ({ href, children }: { href: string; children: React.ReactNode }) => <a href={href} rel="noopener">{children}</a>;
 
 export default function Page() {
-  return <ReadingPage title={title} updated="December 11, 2026" lead="If you remember the band, the city and roughly the year, you can usually find the exact night. The example used throughout is Arcade Fire in New York in 2010.">
-    <ArticleJsonLd path={path} title={title} description={description} updated="2026-12-11"/>
+  return <ReadingPage title={title} ct={guide.ct} updated={longDate(guide.updated)} lead="If you remember the band, the city and roughly the year, you can usually find the exact night. The example used throughout is Arcade Fire in New York in 2010.">
+    <GuideJsonLd guide={guide}/>
 
     <h2>1. Search setlist.fm with three plain words</h2>
     <p><Out href="https://www.setlist.fm/">setlist.fm</Out> is a free site where fans record what was played at each concert. Its search box takes ordinary words, so type the artist, the year and the city:</p>

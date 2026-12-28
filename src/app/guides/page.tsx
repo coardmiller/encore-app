@@ -1,13 +1,15 @@
 import type { Metadata } from "next";
 import { ReadingPage } from "@/components/ReadingPage";
-import { asset } from "@/lib/site.mjs";
-import { PAGES } from "@/lib/facts.mjs";
+import { BreadcrumbJsonLd } from "@/components/JsonLd";
+import { GUIDES, guidePath } from "@/lib/guides.mjs";
+import { asset, PAGE_CT } from "@/lib/site.mjs";
 
 const description = "Step-by-step guides: keeping track of the concerts you've been to, finding old dates and setlists, importing a concert list, and making a concert wrapped for the year.";
 export const metadata: Metadata = { title: "Concert guides from Shows", description, alternates: { canonical: "guides/" }, openGraph: { title: "Concert guides from Shows", description, url: "guides/" } };
 
 export default function Page() {
-  return <ReadingPage title="Guides" >
-    {(PAGES as string[][]).filter(([p]) => p.startsWith("guides/")).map(([p, t, d]) => <section key={p}><h2><a href={asset(`/${p}`)}>{t}</a></h2><p>{d}</p></section>)}
+  return <ReadingPage title="Guides" ct={PAGE_CT.guides}>
+    <BreadcrumbJsonLd trail={[["Guides", "guides/"]]}/>
+    {GUIDES.map((g) => <section key={g.slug}><h2><a href={asset(`/${guidePath(g)}`)}>{g.title}</a></h2><p>{g.summary}</p></section>)}
   </ReadingPage>;
 }

@@ -1,18 +1,19 @@
 import type { Metadata } from "next";
 import { ReadingPage } from "@/components/ReadingPage";
-import { ArticleJsonLd } from "@/components/JsonLd";
-import { asset } from "@/lib/site.mjs";
+import { GuideJsonLd } from "@/components/JsonLd";
+import { findGuide, guidePath } from "@/lib/guides.mjs";
+import { asset, longDate } from "@/lib/site.mjs";
 
-const title = "How to find the setlist from a concert you went to";
-const description = "A worked example: finding the right setlist for one of two Pearl Jam nights at Wrigley Field, plus the opening act, festival sets, and setlists that are missing or incomplete.";
-const path = "guides/find-a-concert-setlist/";
+const guide = findGuide("find-a-concert-setlist");
+const { title, description } = guide;
+const path = guidePath(guide);
 export const metadata: Metadata = { title, description, alternates: { canonical: path }, openGraph: { title, description, url: path, type: "article" } };
 
 const Out = ({ href, children }: { href: string; children: React.ReactNode }) => <a href={href} rel="noopener">{children}</a>;
 
 export default function Page() {
-  return <ReadingPage title={title} updated="December 23, 2026" lead="Search setlist.fm for the artist, year and city, then check the date and venue before you trust the songs. The example is Pearl Jam at Wrigley Field in Chicago in 2024, where they played two nights with very different setlists.">
-    <ArticleJsonLd path={path} title={title} description={description} updated="2026-12-23"/>
+  return <ReadingPage title={title} ct={guide.ct} updated={longDate(guide.updated)} lead="Search setlist.fm for the artist, year and city, then check the date and venue before you trust the songs. The example is Pearl Jam at Wrigley Field in Chicago in 2024, where they played two nights with very different setlists.">
+    <GuideJsonLd guide={guide}/>
 
     <h2>1. Find the page for your concert</h2>
     <p><Out href="https://www.setlist.fm/">setlist.fm</Out> is a free site where fans record what was played at each concert. Type the artist, the year and the city into its search box:</p>
