@@ -48,7 +48,7 @@ export default function Page() {
     <p className="text-[13px]">Last updated {checked}</p>
 
     <h2>Compared side by side</h2>
-    <p>The apps are grouped by what they are for and are not ranked. “Not checked” means we found no statement about it in the pages we read. The app may still do it. The table scrolls sideways.</p>
+    <p>The apps are grouped by what they are for and are not ranked. “Not checked” means we found no statement about it in the pages we read. The app may still do it.</p>
     <Compare label="Concert trackers compared" apps={TRACKERS}/>
 
     <h2>For Android, the web and following friends</h2>
