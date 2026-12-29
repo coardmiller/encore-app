@@ -89,7 +89,7 @@ export default {
     ["Was passiert mit meinen Konzerten, wenn ich Shows Pro kündige?", "Sie bleiben erhalten. Du kannst gespeicherte Konzerte auch nach dem Ende eines Abos lesen, bearbeiten und exportieren."],
     ["Kann ich meine Konzerte exportieren?", "Ja. Du kannst in der App jederzeit ein Backup deines Journals exportieren."],
     ["Gibt es eine Version für Android, iPad oder das Web?", "Im Moment nicht. Shows ist fürs iPhone gemacht und braucht iOS 26 oder neuer."],
-    ["Wer macht Shows?", "Shows wird von Coard Miller entwickelt, einem unabhängigen Entwickler. Wenn du Hilfe brauchst, schreib an coard@freespaceapps.com."],
+    ["Wer macht Shows?", "Shows wird von Coard Miller in Eigenregie entwickelt. Wenn du Hilfe brauchst, schreib an coard@freespaceapps.com."],
   ],
   support: {
     title: "Shows-Support",

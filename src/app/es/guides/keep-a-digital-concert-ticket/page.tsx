@@ -19,7 +19,7 @@ export default function Page() {
       <li><strong>SeatGeek y StubHub.</strong> Si el boleto se envió por transferencia móvil, ábrelo en la app a la que se envió, como Ticketmaster o AXS. SeatGeek dice que los recintos suelen liberarlos entre 24 y 48 horas antes del evento.</li>
       <li><strong>Un boleto en PDF.</strong> Guarda el archivo. En StubHub, ve a Orders y selecciona <Out href="https://support.stubhub.com/articles/61000276809-access-and-download-etickets">Get tickets</Out> (obtener boletos). En el sitio web de Ticketmaster aparece un botón Print (imprimir) en los pedidos para imprimir en casa.</li>
     </ul>
-    <p>No publiques la imagen antes del concierto. Un boleto en PDF le sirve a la primera persona que lo escanee. Si la compartes, recorta el código de barras y el número de pedido.</p>
+    <p>No publiques la imagen antes del concierto. Un boleto en PDF le sirve a quien lo use primero en la entrada. Si la compartes, recorta el código de barras y el número de pedido.</p>
 
     <h2>2. Encuéntralo después en Apple Wallet</h2>
     <p>Red Rocks dice que sus boletos llegan a la app de Red Rocks o a la de AXS, así que es posible que el boleto de The Strokes nunca haya estado en Wallet. Si agregaste un boleto, por ejemplo de Ticketmaster, búscalo en la lista de pases vencidos. Wallet mueve ahí algunos boletos de eventos <Out href="https://support.apple.com/en-us/102544">después de que vencen</Out>, y por eso dejan de verse en la vista principal.</p>

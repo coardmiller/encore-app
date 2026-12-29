@@ -89,7 +89,7 @@ export default {
     ["Que deviennent mes concerts si j’annule Shows Pro ?", "Ils restent. Vous pouvez toujours lire, modifier et exporter les concerts enregistrés après la fin d’un abonnement."],
     ["Puis-je exporter mes concerts ?", "Oui. Vous pouvez exporter une sauvegarde de votre journal depuis l’app quand vous voulez."],
     ["Existe-t-il une version Android, iPad ou web ?", "Pas aujourd’hui. Shows est conçu pour iPhone et nécessite iOS 26 ou une version ultérieure."],
-    ["Qui a créé Shows ?", "Shows est développé par Coard Miller, un développeur indépendant. Pour obtenir de l’aide, écrivez à coard@freespaceapps.com."],
+    ["Qui a créé Shows ?", "Shows est développé par Coard Miller, de façon indépendante. Pour obtenir de l’aide, écrivez à coard@freespaceapps.com."],
   ],
   support: {
     title: "Assistance Shows",
