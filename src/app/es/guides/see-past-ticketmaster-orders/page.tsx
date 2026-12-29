@@ -46,7 +46,7 @@ export default function Page() {
     <p>StubHub dice que esto abarca los últimos 12 meses. Un pedido de marzo de 2024 es demasiado antiguo, así que en el ejemplo ve a tu correo y busca <code>StubHub Olivia Rodrigo</code>.</p>
     <p>Hay otras dos cosas que ocultan un pedido de StubHub:</p>
     <ul>
-      <li><strong>Compraste como invitado.</strong> Los pedidos de invitado no aparecen en una cuenta registrada, ni siquiera en una con la misma dirección de correo. La página de ayuda de StubHub, en inglés, dice que la vista de pedidos anteriores “no está disponible para usuarios invitados”. Para buscar un pedido de invitado, cierra sesión, elige Sign In (iniciar sesión; en la app es Profile, perfil) y luego “<Out href="https://support.stubhub.com/articles/61000276840-log-in-as-a-guest-with-your-access-code">Guest purchase? Find your order</Out>” (¿compraste como invitado? Encuentra tu pedido). Necesitas tu dirección de correo, tu número de teléfono y el código de acceso de 6 dígitos del correo de confirmación. StubHub no dice cuánto tiempo permanece ahí un pedido de invitado.</li>
+      <li><strong>Compraste como invitado.</strong> Los pedidos de invitado no aparecen en una cuenta registrada, ni siquiera en una con la misma dirección de correo. La página de ayuda de StubHub, en inglés, dice que la vista de pedidos anteriores “no está disponible para usuarios invitados”. Para buscar un pedido de invitado, cierra sesión, elige Sign In (iniciar sesión; en la app es Profile, perfil) y luego “<Out href="https://support.stubhub.com/articles/61000276840-log-in-as-a-guest-with-your-access-code">Guest purchase? Find your order</Out>” (¿Compraste como invitado? Encuentra tu pedido). Necesitas tu dirección de correo, tu número de teléfono y el código de acceso de 6 dígitos del correo de confirmación. StubHub no dice cuánto tiempo permanece ahí un pedido de invitado.</li>
       <li><strong>Usaste Iniciar sesión con Apple.</strong> Antes, el sitio web y la app creaban cuentas separadas para la misma persona. Ahora, al iniciar sesión con Apple se abre la cuenta de la app. Para llegar a la del sitio web, busca un correo de un pedido antiguo, copia la dirección a la que se envió, que termina en <code>@privaterelay.appleid.com</code>, e <Out href="https://support.stubhub.com/articles/61000310244-can-t-find-your-tickets-using-sign-in-with-apple">inicia sesión con esa dirección</Out>.</li>
     </ul>
 
@@ -69,12 +69,12 @@ export default function Page() {
       <li><strong>Piensa en dónde fue el concierto.</strong> Si fue fuera de Estados Unidos y Canadá, Ticketmaster te envía al <Out href="https://help.ticketmaster.com/hc/en-us/articles/9750859910673-How-do-I-find-help-with-international-events-and-orders">sitio de ese país</Out>.</li>
       <li><strong>Comunícate con el vendedor.</strong> Dale la fecha, el recinto, la dirección de correo que crees que usaste y el cargo de tu estado de cuenta.</li>
     </ol>
-    <p>Si todas las cuentas están vacías, es posible que esa noche siga en tus fotos y tu calendario. Esa búsqueda se explica en <a href={asset(localHref("es", "guides/find-your-past-concerts/"))}>cómo saber a qué conciertos has ido</a>.</p>
+    <p>Si todas las cuentas están vacías, es posible que esa noche siga en tus fotos y tu calendario. Esa búsqueda se explica en la guía “<a href={asset(localHref("es", "guides/find-your-past-concerts/"))}>Cómo saber a qué conciertos has ido</a>”.</p>
 
     <h2>6. Anota lo que encontraste</h2>
     <p>Copia los datos del concierto mientras tienes la cuenta abierta:</p>
     <p><code>Olivia Rodrigo, 2024-03-19, United Center, Chicago</code></p>
     <p>Agrega la sección, la fila y el asiento si los quieres. Un pedido demuestra que se compró un boleto, así que omite los que vendiste y los conciertos a los que no fuiste.</p>
-    <p>En Shows, puedes pegar una lista de estas líneas en Configuración, Importar conciertos, Notas, o empezar un concierto con una captura de pantalla de un boleto. El formato está en <a href={asset(localHref("es", "guides/import-a-concert-list/"))}>cómo pasar una lista de conciertos de Notas o una hoja de cálculo a una app de conciertos</a>.</p>
+    <p>En Shows, puedes pegar una lista de estas líneas en Configuración, Importar conciertos, Notas, o empezar un concierto con una captura de pantalla de un boleto. El formato está en la guía “<a href={asset(localHref("es", "guides/import-a-concert-list/"))}>Cómo pasar una lista de conciertos de Notas o una hoja de cálculo a una app de conciertos</a>”.</p>
   </TranslatedGuide>;
 }

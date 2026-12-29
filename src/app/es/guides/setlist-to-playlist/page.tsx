@@ -9,8 +9,8 @@ const Out = ({ href, children }: { href: string; children: React.ReactNode }) =>
 export default function Page() {
   return <TranslatedGuide lang="es" slug="setlist-to-playlist" lead="Encuentra el concierto en setlist.fm y agrega sus canciones a una playlist nueva en Apple Music o Spotify, en el orden en que se tocaron. El ejemplo es Paul McCartney en el PPG Paints Arena de Pittsburgh el 11 de noviembre de 2025, que tuvo 35 canciones.">
     <h2>1. Abre el setlist correcto</h2>
-    <p>En setlist.fm, busca <code>Paul McCartney 2025 Pittsburgh</code>. Hay dos páginas del 11 de noviembre. Una tiene como nombre de gira “VIP soundchecks with ticketed audience” (pruebas de sonido VIP con público con boleto) y muestra lo que tocó en la prueba de sonido. El concierto es la que dice <Out href="https://www.setlist.fm/setlist/paul-mccartney/2025/ppg-paints-arena-pittsburgh-pa-63456a53.html">Got Back</Out>, donde la primera canción es Help! y la última es The End.</p>
-    <p>Si no sabes bien qué noche o qué página es la tuya, empieza por <a href={asset(localHref("es", "guides/find-a-concert-setlist/"))}>cómo encontrar el setlist de un concierto al que fuiste</a>.</p>
+    <p>En setlist.fm, busca <code>Paul McCartney 2025 Pittsburgh</code>. Hay dos páginas del 11 de noviembre. Una tiene como nombre de gira “VIP soundchecks with ticketed audience” (pruebas de sonido VIP con público con boleto) y muestra lo que tocó en la prueba de sonido. La del concierto es la que dice <Out href="https://www.setlist.fm/setlist/paul-mccartney/2025/ppg-paints-arena-pittsburgh-pa-63456a53.html">Got Back</Out>, donde la primera canción es Help! y la última es The End.</p>
+    <p>Si no sabes bien qué noche o qué página es la tuya, empieza por la guía “<a href={asset(localHref("es", "guides/find-a-concert-setlist/"))}>Cómo encontrar el setlist de un concierto al que fuiste</a>”.</p>
     <p>setlist.fm no te hace la playlist. Su página de ayuda y sus preguntas frecuentes no mencionan esa opción, y en julio de 2024 uno de sus administradores escribió que <Out href="https://www.setlist.fm/forum/setlistfm/feature-ideas/enable-setlists-to-become-playlists-73d70ac5">todavía no había una función oficial</Out> para eso. Otras personas han creado herramientas que la hacen a partir de un enlace de setlist.fm. Si usas una, compara el resultado con la página, porque tiene que adivinar qué grabación quieres.</p>
 
     <h2>2. Mira si el artista ya publicó una</h2>
@@ -60,7 +60,7 @@ export default function Page() {
 
     <h2>6. Versiones en vivo o de estudio</h2>
     <p>Las versiones de estudio son más fáciles de encontrar y cubren casi todo. Si quieres algo más parecido al concierto, busca el título con la palabra “live”. En Apple Music, <em>Good Evening New York City</em>, de McCartney, grabado en Citi Field en 2009, tiene versiones en vivo de muchas de estas canciones, entre ellas Drive My Car, Got to Get You Into My Life, Let Me Roll It, Blackbird, Jet, Band on the Run, Let It Be, Live and Let Die y Hey Jude.</p>
-    <p>Esas son de otra noche y con otro público. Para tener tu propio concierto, el artista tendría que haber publicado una grabación. Además, si mezclas pistas en vivo y de estudio, los aplausos aparecen y desaparecen, así que tal vez prefieras hacer dos playlists.</p>
+    <p>Esas son de otra noche y con otro público. Para escuchar tu propio concierto, el artista tendría que haber publicado una grabación de esa noche. Además, si mezclas pistas en vivo y de estudio, los aplausos aparecen y desaparecen, así que tal vez prefieras hacer dos playlists.</p>
 
     <h2>7. Revísala y guárdala</h2>
     <p>Compara la cantidad de canciones con el setlist. En Pittsburgh deben ser 35. Después lee las dos listas una vez de arriba abajo y fíjate sobre todo en el encore, porque ahí estaban dos de las tres diferencias del paso 2.</p>

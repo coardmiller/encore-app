@@ -37,7 +37,7 @@ export default function Page() {
     <ul>
       <li><strong>Una nota o una hoja de cálculo</strong> te sirve si solo quieres una lista simple, y el archivo se podrá leer pase lo que pase con cualquier app. Usa una fila por concierto y escribe la fecha empezando por el año (2010-08-05) para que la lista se ordene sola.</li>
       <li><strong>setlist.fm</strong> te sirve si lo que te importa son las canciones. Inicia sesión y presiona “I was there” (estuve ahí) en la página de un concierto. El límite es que solo puedes marcar conciertos que tengan página, así que si falta uno, primero tienes que agregarlo tú.</li>
-      <li><strong>Un sitio web de historial de conciertos</strong> te sirve si ya tienes una lista larga en algún lado. El de la tabla importa desde setlist.fm, Songkick y hojas de cálculo.</li>
+      <li><strong>Un sitio web de historial de conciertos</strong> te sirve si ya tienes una lista larga en algún lado. El sitio de la tabla importa desde setlist.fm, Songkick y hojas de cálculo.</li>
       <li><strong>Shows</strong> te sirve si quieres las fotos y el setlist juntos en tu teléfono, sin cuenta y sin perfil público. Solo está disponible para iPhone.</li>
     </ul>
     <p>Bandsintown y Songkick hacen otra cosa: te avisan cuando los artistas que te gustan van a tu ciudad.</p>
@@ -47,8 +47,8 @@ export default function Page() {
     <ol>
       <li><strong>Haz la lista de memoria, por lugar.</strong> Repasa las ciudades donde has vivido y los recintos de cada una. Es más fácil recordar un concierto por el recinto que por el año. Escribe solo el artista y el recinto.</li>
       <li><strong>Agrega a las personas.</strong> Pregúntale a cada amigo con el que ibas a conciertos qué vieron juntos. Casi siempre aparecen conciertos que habías olvidado.</li>
-      <li><strong>Deja que tu teléfono agregue más.</strong> En Fotos, en el iPhone, busca <code>concierto</code> y luego la ciudad de cada recinto. En tu correo, busca los nombres de los vendedores de boletos que has usado. Las búsquedas exactas están en <a href={asset(localHref("es", "guides/find-your-past-concerts/"))}>cómo saber a qué conciertos has ido</a>.</li>
-      <li><strong>Ahora busca las fechas,</strong> de diez en diez. El método está en <a href={asset(localHref("es", "guides/find-an-old-concert/"))}>cómo encontrar la fecha y el setlist de un concierto de hace años</a>.</li>
+      <li><strong>Deja que tu teléfono agregue más.</strong> En Fotos, en el iPhone, busca <code>concierto</code> y luego la ciudad de cada recinto. En tu correo, busca los nombres de los vendedores de boletos que has usado. Las búsquedas exactas están en la guía “<a href={asset(localHref("es", "guides/find-your-past-concerts/"))}>Cómo saber a qué conciertos has ido</a>”.</li>
+      <li><strong>Ahora busca las fechas,</strong> de diez en diez. El método está en la guía “<a href={asset(localHref("es", "guides/find-an-old-concert/"))}>Cómo encontrar la fecha y el setlist de un concierto de hace años</a>”.</li>
       <li><strong>Deja los huecos.</strong> Un concierto con la fecha “¿primavera de 2009?” también va en la lista. Marca que es una suposición para corregirla después.</li>
     </ol>
 
