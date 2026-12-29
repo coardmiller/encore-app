@@ -7,7 +7,7 @@ export const metadata = guideMetadata("ja", "keep-a-digital-concert-ticket");
 const Out = ({ href, children }: { href: string; children: React.ReactNode }) => <a href={href} rel="noopener">{children}</a>;
 
 export default function Page() {
-  return <TranslatedGuide lang="ja" slug="keep-a-digital-concert-ticket" lead="コンサートに出かける前にチケットのスクリーンショットを撮り、確認メールをPDFで保存し、会場が印刷された記念チケットを販売しているか確かめます。ここでは、2026年7月22日（水）にコロラド州モリソンのRed Rocks Amphitheatreで行われたThe Strokesのコンサートを例に説明します。チケットはAXSで販売されました。">
+  return <TranslatedGuide lang="ja" slug="keep-a-digital-concert-ticket" lead="コンサートに出かける前にチケットのスクリーンショットを撮り、確認メールをPDFで保存し、会場で紙の記念チケットを販売しているか確かめます。ここでは、2026年7月22日（水）にコロラド州モリソンのRed Rocks Amphitheatreで行われたThe Strokesのコンサートを例に説明します。チケットはAXSで販売されました。">
     <p>できれば、最初の手順はコンサートの前に済ませます。イベントが終わったあとチケットがいつまで画面に表示されるかは、Ticketmaster、AXS、SeatGeekのヘルプページには書かれていません。</p>
 
     <h2>1. チケットの画像を残す</h2>
@@ -40,7 +40,7 @@ export default function Page() {
     <p>メールには、チケットの画面にない情報があります。AXSによると、確認メールには注文番号、座席、合計金額など、購入の詳細がすべて書かれています。受信箱で<code>AXS Strokes</code>を検索し、次のようにします。</p>
     <ol>
       <li>iPhoneの「メール」では、メッセージを開いて「返信」ボタンをタップし、<Out href="https://support.apple.com/guide/iphone/print-emails-iph847a4e5a2/ios">「プリント」をタップ</Out>します。Gmailアプリでは、メールの右上にある「その他」（More）をタップし、「印刷」（Print）をタップします。</li>
-      <li>メールの小さなプレビューを長押しし、開いた大きいほうをタップします。プリンタは必要ありません。</li>
+      <li>メールの小さなプレビューを長押しし、大きく表示されたプレビューをタップします。プリンタは必要ありません。</li>
       <li>「共有」をタップし、「ブック」をタップします。メールがPDFとして「ブック」に保存されます。</li>
     </ol>
     <p>Appleのページの説明は「プリント」までです。あとの2つの手順は「メール」についての<Out href="https://www.adobe.com/acrobat/hub/how-to-convert-email-to-pdf.html">Adobeの説明</Out>によるもので、iOSのバージョンによって画面が少し違うことがあります。</p>
