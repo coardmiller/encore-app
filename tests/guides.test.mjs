@@ -8,10 +8,10 @@ import { SITE_URL } from "../src/lib/site.mjs";
 const root = new URL("../", import.meta.url);
 
 test("guides.mjs and the guide page folders match", () => {
-  const folders = readdirSync(new URL("src/app/guides/", root), { withFileTypes: true }).filter((e) => e.isDirectory()).map((e) => e.name);
+  const folders = readdirSync(new URL("src/app/(en)/guides/", root), { withFileTypes: true }).filter((e) => e.isDirectory()).map((e) => e.name);
   assert.deepEqual(GUIDES.map((g) => g.slug).sort(), folders.sort());
   for (const g of GUIDES) {
-    assert.ok(existsSync(new URL(`src/app/${guidePath(g)}page.tsx`, root)), g.slug);
+    assert.ok(existsSync(new URL(`src/app/(en)/${guidePath(g)}page.tsx`, root)), g.slug);
     assert.ok(g.published <= g.updated, `${g.slug} was updated before it was published`);
   }
 });

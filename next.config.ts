@@ -7,6 +7,8 @@ const nextConfig: NextConfig = {
   basePath: BASE_PATH,
   trailingSlash: true,
   images: { unoptimized: true },
+  // Each language has its own root layout, so the 404 page has to bring its own: src/app/global-not-found.tsx.
+  experimental: { globalNotFound: true },
 };
 
 export default nextConfig;
