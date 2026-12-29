@@ -37,7 +37,7 @@ export default function Page() {
 
     <h2>4. Ein Festival-Set finden</h2>
     <p>Such nach dem Act statt nach dem Festival, denn jeder Act hat eine eigene Setlist. Für Chappell Roan auf dem Lollapalooza in Chicago suchst du <code>Chappell Roan 2024 Chicago</code> und dann den 1. August 2024. Als Veranstaltungsort steht dort Grant Park, wo das Festival stattfindet. Ihr Set endete mit Pink Pony Club.</p>
-    <p>Wenn du einen ganzen Festivaltag suchst, schreib zuerst auf, welche Acts du gesehen hast, und such sie dann einzeln.</p>
+    <p>Bei einem ganzen Festivaltag schreibst du zuerst auf, welche Acts du gesehen hast, und suchst sie dann einzeln.</p>
 
     <h2>5. Wenn die Setlist leer oder unvollständig ist</h2>
     <p>Manche Seiten haben Datum und Veranstaltungsort, aber keine Songs, oder sie hören nach den ersten auf. Wenn das Konzert gestern war, sieh in ein, zwei Tagen noch einmal nach. Wenn es länger her ist, stell die Liste anhand von Belegen zusammen:</p>

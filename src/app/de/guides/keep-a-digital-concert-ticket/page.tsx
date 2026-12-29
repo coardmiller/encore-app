@@ -11,7 +11,7 @@ export default function Page() {
     <p>Mach den ersten Schritt vor dem Konzert, wenn du kannst. Auf den Hilfeseiten von Ticketmaster, AXS und SeatGeek steht nicht, wie lange ein Ticket nach der Veranstaltung noch angezeigt wird.</p>
 
     <h2>1. Ein Bild vom Ticket machen</h2>
-    <p>Öffne am Tag des Konzerts das Ticket, sodass Name, Datum und Platz zu sehen sind. Drück auf dem iPhone gleichzeitig die Seitentaste und die Lauter-Taste und lass sie wieder los. Zum Zuschneiden tippst du auf die Miniatur und ziehst an den Griffen. Wenn das Bildschirmfoto den ganzen Bildschirm füllt, streiche nach oben oder tippe auf die Taste „Ausgewählt“ (Selected) und wähle eine Option, um es in „Fotos“ zu sichern.</p>
+    <p>Öffne am Tag des Konzerts das Ticket, sodass Künstler:in, Datum und Platz zu sehen sind. Drück auf dem iPhone gleichzeitig die Seitentaste und die Lauter-Taste und lass sie wieder los. Zum Zuschneiden tippst du auf die Miniatur und ziehst an den Griffen. Wenn das Bildschirmfoto den ganzen Bildschirm füllt, streiche nach oben oder tippe auf die Taste „Ausgewählt“ (Selected) und wähle eine Option, um es in „Fotos“ zu sichern.</p>
     <p>Was sich aufnehmen lässt, hängt davon ab, wer das Ticket verkauft hat:</p>
     <ul>
       <li><strong>AXS.</strong> Das Ticket für The Strokes ist eine AXS Mobile ID, ein QR-Code in der AXS-App, der sich ständig ändert. Laut AXS sind davon <Out href="https://support.axs.com/hc/en-us/articles/201086794-Do-I-need-the-AXS-App-to-use-my-AXS-Mobile-ID">keine Bildschirmfotos möglich</Out>. Fotografiere dein Handy mit dem Handy von jemand anderem oder mach auf AXS.com unter „Orders“ (Bestellungen) ein Bildschirmfoto von den Bestelldetails.</li>

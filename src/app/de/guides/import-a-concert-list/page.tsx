@@ -55,6 +55,7 @@ export default function Page() {
       <li><strong>Excel:</strong> „Datei“, „Speichern unter“, dann „CSV UTF-8“. Bei der einfachen CSV-Option können Namen mit Akzenten wie Sigur Rós beschädigt werden.</li>
       <li><strong>Google Sheets:</strong> „Datei“, „Herunterladen“, „Kommagetrennte Werte“.</li>
     </ul>
+    <p>Shows braucht Kommas als Trennzeichen. Trennt deine Datei die Spalten mit Semikolons, kopiere die Zellen und füge sie in Shows unter „Notizen“ ein.</p>
     <p>Am häufigsten geht dabei das Datum schief. Eine Tabelle exportiert es oft als 8/29/2024, egal was du eingetippt hast. Füge in Excel oder Google Sheets eine Spalte mit <code>=TEXT(B2,&quot;yyyy-mm-dd&quot;)</code> hinzu, wobei B2 das erste Datum ist, und füll sie nach unten aus. In einem deutschen Excel lautet die Formel <code>=TEXT(B2;&quot;JJJJ-MM-TT&quot;)</code>. Kopiere diese Spalte und füge sie nur als Werte über den alten Daten ein. Die Formel ist für vollständige Daten gedacht. Unvollständige wie 2014-12 tippst du danach von Hand ein, in Zellen, die als reiner Text formatiert sind.</p>
     <p>Öffne die fertige CSV-Datei in einem Texteditor und lies ein paar Zeilen. Wenn die Daten dort mit dem Jahr anfangen, stimmen sie.</p>
 
@@ -69,7 +70,7 @@ export default function Page() {
     <ol>
       <li><strong>Lies die Konzerte durch, die bereit sind.</strong> Prüf bei jedem Künstler:in, Datum und Veranstaltungsort und wähle ab, was nicht stimmt. Wenn eine eingefügte Zeile ein vollständiges Datum, aber keinen Veranstaltungsort hat, sucht Shows ihn auf setlist.fm.</li>
       <li><strong>Öffne „Überprüfung erforderlich“.</strong> Hier stehen Zeilen ohne genauen Tag und Zeilen, die Shows nicht lesen konnte. Bei Wilco sucht die App nach den Konzerten im Riviera im Jahr 2014. Wähle deinen Abend, oder tippe auf „Trotzdem hinzufügen“, um Dezember 2014 als Datum zu behalten. Shows trifft die Wahl nicht für dich.</li>
-      <li><strong>Achte auf die Hinweise.</strong> „Vielleicht schon in Shows“ bedeutet, dass es schon ein Konzert dieser Künstler:in gibt, das dasselbe sein könnte. Diese Konzerte sind zuerst nicht ausgewählt.</li>
+      <li><strong>Achte auf die Hinweise.</strong> „Vielleicht schon in Shows“ bedeutet, dass es schon ein Konzert von diesem Act gibt, das dasselbe sein könnte. Diese Konzerte sind zuerst nicht ausgewählt.</li>
       <li><strong>Tippe auf „Hinzufügen“.</strong> Alle ausgewählten Konzerte werden zusammen übernommen. Für die Nutzung der App brauchst du Shows Pro.</li>
     </ol>
     <p>Importiert werden nur die Konzertdetails, ohne Fotos und Setlists. Wenn du ein Konzert mit genauem Datum öffnest, sucht Shows nach der Setlist.</p>

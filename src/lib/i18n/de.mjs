@@ -67,7 +67,7 @@ export default {
     "Ein Jahresrückblick auf deine Konzerte",
     "Pins für Meilensteine",
     "Ein Konzert als Karte mit deinem Foto, dem Datum und dem Veranstaltungsort teilen",
-    "Rückblicke auf Konzerte, die an diesem Tag in früheren Jahren waren, und Mitteilungen auf Wunsch",
+    "Rückblicke auf Konzerte, die an diesem Tag in früheren Jahren stattfanden, und Mitteilungen auf Wunsch",
     "Kein Account, iCloud-Synchronisierung, Export eines Journal-Backups",
   ],
   faqPage: {
@@ -98,7 +98,7 @@ export default {
     blocks: [
       { p: "In Shows bewahrst du Konzertfotos, Videos, Notizen, Setlists und Erinnerungen zusammen auf. Wenn du Hilfe brauchst, schreib an coard@freespaceapps.com. Nenne deine Shows-Version und deine iOS-Version und beschreibe kurz das Problem. Hänge nur Inhalte aus deinem Journal an, die du teilen möchtest. Schick niemals dein Apple-Passwort oder Zahlungsdaten." },
       { h: "Shows Pro" },
-      { p: "Der Download von Shows ist kostenlos. Um weiter Konzerte hinzuzufügen, brauchst du Shows Pro. Shows Pro gibt es als Monats- oder Jahresabo oder als einmaligen Kauf auf Lebenszeit. Die Preise und eine Testphase für das Jahresabo, falls du dafür berechtigt bist, siehst du in der App und in Apples Kaufbestätigung. Verwalten und kündigen kannst du in deinen Apple-Abonnements. Wenn du Shows löschst, wird ein Abo dadurch nicht gekündigt. Beim Kauf auf Lebenszeit gibt es nichts zu kündigen." },
+      { p: "Der Download von Shows ist kostenlos. Um weiter Konzerte hinzuzufügen, brauchst du Shows Pro. Shows Pro gibt es als Monats- oder Jahresabo oder als einmaligen Kauf auf Lebenszeit. Die Preise und eine Testphase für das Jahresabo, falls du dafür berechtigt bist, siehst du in der App und im Bestätigungsfenster von Apple vor dem Kauf. Verwalten und kündigen kannst du in deinen Apple-Abonnements. Wenn du Shows löschst, wird ein Abo dadurch nicht gekündigt. Beim Kauf auf Lebenszeit gibt es nichts zu kündigen." },
       { p: "Wenn ein Kauf fehlt, öffne in Shows die Einstellungen und wähle „Käufe wiederherstellen“. Verwende dabei den Apple Account, mit dem du gekauft hast. Fehlt der Kauf danach immer noch, schreib dem Support und nenne das ungefähre Kaufdatum und das Produkt, das auf deinem Beleg von Apple steht. Um Abrechnung und Erstattungen kümmert sich Apple unter https://reportaproblem.apple.com/." },
       { p: "Deine gespeicherten Konzerte kannst du auch nach dem Ende eines Abos lesen, bearbeiten und exportieren. Für die Wiedergabe mit Apple Music brauchst du ein eigenes Abo." },
       { h: "Journal und iCloud" },
@@ -137,7 +137,7 @@ export default {
     "find-a-concert-setlist": { description: "Ein Beispiel: die richtige Setlist für einen von zwei Abenden mit Pearl Jam im Wrigley Field finden. Dazu Vorbands, Festivalauftritte und Setlists, die fehlen oder unvollständig sind.", published: "2026-12-28", updated: "2026-12-28" },
     "import-a-concert-list": { description: "Ein Beispiel: aus acht unordentlichen Zeilen in Notizen eine Liste machen, die eine App lesen kann, mit fehlenden Daten umgehen, eine Tabelle richtig exportieren und das Ergebnis prüfen.", published: "2026-12-28", updated: "2026-12-28" },
     "concert-wrapped": { description: "Ein Beispiel: neun Konzerte aus dem Jahr 2026 sammeln, Künstler:innen, Veranstaltungsorte, Städte und Meilen richtig zählen und aus den Zahlen Bilder zum Posten machen.", published: "2026-12-28", updated: "2026-12-28" },
-    "find-your-past-concerts": { description: "Erstell eine Liste aus Ticket-E-Mails, Konten bei Ticketmaster und AXS, iPhone-Fotos, Kalender und Kontoauszügen. Mit den genauen Suchen zum Eintippen und einem Konzert von Billie Eilish als Beispiel.", published: "2026-12-28", updated: "2026-12-28" },
+    "find-your-past-concerts": { description: "Erstell eine Liste aus Ticket-E-Mails, Konten bei Ticketmaster und AXS, iPhone-Fotos, Kalender und Kontoauszügen. Mit den genauen Suchbegriffen zum Eintippen und einem Konzert von Billie Eilish als Beispiel.", published: "2026-12-28", updated: "2026-12-28" },
     "find-concert-photos-on-iphone": { description: "Ein Beispiel mit zwei Abenden von Coldplay im Rose Bowl: in „Fotos“ nach Stadt, Monat und „Konzert“ suchen, die Karte nutzen, Fotos ohne Ort korrigieren und ein Album anlegen.", published: "2026-12-28", updated: "2026-12-28" },
     "see-past-ticketmaster-orders": { description: "Wo die vier Ticketanbieter alte Bestellungen zeigen, wie weit sie zurückreichen und was du tun kannst, wenn eine fehlt. Das Beispiel ist ein Konzert von Olivia Rodrigo aus dem Jahr 2024.", published: "2026-12-28", updated: "2026-12-28" },
     "keep-a-digital-concert-ticket": { description: "Ein Beispiel mit The Strokes in Red Rocks: ein Bild vom Handyticket machen, abgelaufene Tickets in Apple Wallet finden, die E-Mail als PDF sichern und offizielle Souvenirtickets.", published: "2026-12-28", updated: "2026-12-28" },

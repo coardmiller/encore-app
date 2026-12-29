@@ -11,7 +11,7 @@ export default function Page() {
     <ol>
       <li><strong>Ticket-E-Mails.</strong> Such in Gmail nach <code>from:ticketmaster after:2025/01/01 before:2027/01/01</code> und wiederhole die Suche mit <code>from:axs</code> und den anderen Anbietern, bei denen du kaufst. Fang ein Jahr früher an, denn die E-Mail trägt das Datum, an dem du das Ticket gekauft hast. Rush haben ihre Tour für 2026 im Oktober 2025 angekündigt. Wenn du nur im Jahr 2026 suchst, fehlt dir diese Bestellung vielleicht.</li>
       <li><strong>Konten bei Ticketanbietern.</strong> Melde dich bei Ticketmaster an und öffne „My Tickets“ (Meine Tickets). Sieh danach deine Bestellungen bei AXS durch. Ältere Bestellungen sind nicht immer aufgeführt. Nutz die Konten deshalb als Kontrolle und such trotzdem in den E-Mails.</li>
-      <li><strong>Fotos.</strong> Such in „Fotos“ auf dem iPhone nach <code>Konzert 2026</code> und scrolle dann Monat für Monat durch das Jahr. So findest du auch Konzerte, für die jemand anders die Tickets gekauft hat. Die Bestellung liegt dann in deren E-Mails. Ein Foto, das nach Mitternacht entstanden ist, trägt das Datum des nächsten Tages.</li>
+      <li><strong>Fotos.</strong> Such in „Fotos“ auf dem iPhone nach <code>Konzert 2026</code> und scrolle dann Monat für Monat durch das Jahr. So findest du auch Konzerte, für die jemand anders die Tickets gekauft hat. Die Bestellung liegt dann im Postfach dieser Person und nicht in deinem. Ein Foto, das nach Mitternacht entstanden ist, trägt das Datum des nächsten Tages.</li>
       <li><strong>setlist.fm.</strong> Wenn du auf Konzertseiten auf „I was there“ (Ich war dabei) klickst, melde dich bei <a href="https://www.setlist.fm/" rel="noopener">setlist.fm</a> an und öffne die Liste deiner besuchten Konzerte. Dort stehen nur die, die du markiert hast.</li>
     </ol>
     <p>Eine Bestellung beweist nur, dass du ein Ticket gekauft hast. Streich alles, was du verkauft, verpasst oder erstattet bekommen hast. Im Beispiel sieht die fertige Liste so aus:</p>
@@ -42,13 +42,13 @@ export default function Page() {
         <tr><th>Städte</th><td>2</td><td>Red Rocks liegt in Morrison, nicht in Denver.</td></tr>
         <tr><th>Am häufigsten gesehen</th><td>Wilco, 2</td><td>Lass das weg, wenn du alle nur einmal gesehen hast.</td></tr>
         <tr><th>Monat mit den meisten Konzerten</th><td>Dezember, 3</td><td>Lass das weg, wenn zwei Monate gleichauf sind.</td></tr>
-        <tr><th>Am weitesten</th><td>Etwa 930 Meilen</td><td>Von Chicago nach Red Rocks, einfache Strecke, Luftlinie.</td></tr>
-        <tr><th>Erstes und letztes</th><td>Twin Peaks, Interpol und Modest Mouse</td><td>14. Mai und 9. Dezember.</td></tr>
+        <tr><th>Weiteste Anreise</th><td>Etwa 930 Meilen</td><td>Von Chicago nach Red Rocks, einfache Strecke, Luftlinie.</td></tr>
+        <tr><th>Erstes und letztes Konzert</th><td>Twin Peaks, Interpol und Modest Mouse</td><td>14. Mai und 9. Dezember.</td></tr>
       </tbody>
     </table></div>
     <p>Bei der Zahl der Künstler:innen kommt es am meisten darauf an, wie du zählst. Ohne die Vorbands sind es in diesem Jahr neun, mit ihnen zwölf. Beides ist in Ordnung, wenn du es dazuschreibst, zum Beispiel „12 Künstler:innen, mit Vorbands“.</p>
     <p>Für die Meilen klickst du in Google Maps am Computer mit der rechten Maustaste auf dein Zuhause, wählst „Entfernung messen“ und klickst dann auf den Veranstaltungsort. Das ergibt die Luftlinie. Die Strecke mit dem Auto ist länger. Rechne deshalb bei jedem Konzert gleich und schreib dazu, ob die Summe für die einfache Strecke oder für Hin- und Rückweg gilt.</p>
-    <p>Wenn du bis zum 31. Dezember noch ein Ticket für ein Konzert hast, warte bis danach. Ein weiterer Abend ändert mehrere dieser Zahlen.</p>
+    <p>Wenn du für ein Konzert, das noch bis zum 31. Dezember stattfindet, ein Ticket hast, warte, bis es vorbei ist. Ein weiterer Abend ändert mehrere dieser Zahlen.</p>
 
     <h2>3. Die Bilder selbst gestalten</h2>
     <p>Das geht mit jedem Designprogramm. Stell die Arbeitsfläche für Instagram Stories oder TikTok auf 1080 mal 1920 Pixel ein.</p>

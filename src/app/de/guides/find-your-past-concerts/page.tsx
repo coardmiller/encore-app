@@ -48,7 +48,7 @@ export default function Page() {
     <h2>4. Kalender und Kontoauszüge prüfen</h2>
     <p>Tippe in der App „Kalender“ auf dem iPhone auf die Taste „Suchen“ und gib einen Veranstaltungsort oder das Wort <code>Tickets</code> ein. Durchsucht werden Titel, Orte, Notizen und eingeladene Personen.</p>
     <p>Wenn du Gmail nutzt, durchsuch auch Google Kalender. Er kann einen Termin anlegen, wenn eine Ticketbestätigung ankommt, mit einem Link zurück zur E-Mail. In Großbritannien, im Europäischen Wirtschaftsraum, in der Schweiz und in Japan ist das standardmäßig ausgeschaltet.</p>
-    <p>Heb dir die Kontoauszüge für den Schluss auf. Such auf der Website deiner Bank nach <code>Ticketmaster</code> oder <code>AXS</code>. Der Text auf dem Auszug ist nicht immer gleich. Eine Abbuchung zeigt dir den Tag, an dem du bezahlt hast, aber nicht, für wen. Geh mit diesem Tag zurück in deine E-Mails. Bei einer Abbuchung vom 3. Mai 2024 suchst du in Gmail nach allem aus den Tagen davor und danach:</p>
+    <p>Heb dir die Kontoauszüge für den Schluss auf. Such auf der Website deiner Bank nach <code>Ticketmaster</code> oder <code>AXS</code>. Der Text auf dem Auszug ist nicht immer gleich. Eine Abbuchung zeigt dir den Tag, an dem du bezahlt hast, aber nicht, für welches Konzert. Geh mit diesem Tag zurück in deine E-Mails. Bei einer Abbuchung vom 3. Mai 2024 suchst du in Gmail nach allem aus den Tagen davor und danach:</p>
     <p><code>after:2024/05/01 before:2024/05/06 tickets</code></p>
 
     <h2>5. Eine Liste mit Datumsangaben daraus machen</h2>
