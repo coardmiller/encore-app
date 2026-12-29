@@ -11,7 +11,7 @@ export default function Page() {
       <li><strong>Avec qui vous étiez.</strong> Notez les noms complets. Dans dix ans, « avec Sam » ne vous dira pas de quel Sam il s’agit.</li>
       <li><strong>Trois photos, choisies dans la semaine.</strong> Vous savez encore lesquelles sont bonnes. Plus tard, ce seront quarante photos de scène presque identiques, mélangées à tout ce que vous avez photographié ce mois-là.</li>
       <li><strong>Une ligne sur ce qui s’est passé.</strong> Écrivez ce qu’une setlist ne peut pas montrer : l’invité monté sur scène, la pluie, le morceau interrompu puis repris, l’endroit où vous étiez. Évitez « super concert », qui ne vous rappellera rien.</li>
-      <li><strong>La première partie.</strong> La page setlist de la tête d’affiche ne la cite généralement pas, et c’est ce qu’il y a de plus difficile à retrouver.</li>
+      <li><strong>La première partie.</strong> La page de setlist de la tête d’affiche ne la cite généralement pas, et c’est ce qu’il y a de plus difficile à retrouver.</li>
       <li><strong>Quel soir.</strong> Quand un groupe joue deux ou trois soirs de suite au même endroit, les pages se ressemblent presque toutes. Le jour de la semaine suffit à les distinguer.</li>
     </ul>
 
@@ -37,7 +37,7 @@ export default function Page() {
     <ul>
       <li><strong>Une note ou une feuille de calcul</strong> vous convient si une simple liste vous suffit. Le fichier reste lisible quoi qu’il arrive à une app. Mettez un concert par ligne et écrivez la date en commençant par l’année (2010-08-05) pour que la liste se trie toute seule.</li>
       <li><strong>setlist.fm</strong> vous convient si ce sont les morceaux qui vous intéressent. Connectez-vous et cliquez sur « I was there » (j’y étais) sur la page d’un concert. Vous ne pouvez marquer qu’un concert qui a déjà une page. S’il n’en a pas, vous devez d’abord l’ajouter vous-même.</li>
-      <li><strong>Un autre site de suivi</strong> vous convient si vous avez déjà une longue liste quelque part. Celui que nous avons comparé importe depuis setlist.fm, Songkick et des feuilles de calcul.</li>
+      <li><strong>Un autre site de suivi</strong> vous convient si vous avez déjà une longue liste quelque part. L’autre site comparé dans le tableau importe depuis setlist.fm, Songkick et des feuilles de calcul.</li>
       <li><strong>Shows</strong> vous convient si vous voulez réunir les photos et la setlist sur votre téléphone, sans compte ni profil public. L’app n’existe que sur iPhone.</li>
     </ul>
     <p>Bandsintown et Songkick servent à autre chose : ils vous préviennent quand des artistes que vous aimez passent dans votre ville.</p>
@@ -47,8 +47,8 @@ export default function Page() {
     <ol>
       <li><strong>Faites une liste de mémoire, lieu par lieu.</strong> Passez en revue les villes où vous avez vécu et les salles de chacune. On se souvient plus facilement d’un concert par la salle que par l’année. Notez seulement l’artiste et le lieu.</li>
       <li><strong>Ajoutez les personnes.</strong> Demandez à chaque ami avec qui vous sortiez ce que vous avez vu ensemble. Cela ajoute généralement des concerts que vous aviez oubliés.</li>
-      <li><strong>Complétez avec votre téléphone.</strong> Dans Photos sur l’iPhone, cherchez <code>concert</code>, puis la ville de chaque lieu. Dans vos e-mails, cherchez le nom des billetteries que vous avez utilisées. Les recherches exactes sont dans <a href={asset(localHref("fr", "guides/find-your-past-concerts/"))}>comment savoir à quels concerts vous êtes allé</a>.</li>
-      <li><strong>Cherchez maintenant les dates,</strong> dix concerts à la fois. La méthode est dans <a href={asset(localHref("fr", "guides/find-an-old-concert/"))}>comment retrouver la date et la setlist d’un concert d’il y a plusieurs années</a>.</li>
+      <li><strong>Complétez avec votre téléphone.</strong> Dans Photos sur l’iPhone, cherchez <code>concert</code>, puis la ville de chaque lieu. Dans vos e-mails, cherchez le nom des billetteries que vous avez utilisées. Les recherches exactes sont dans le guide « <a href={asset(localHref("fr", "guides/find-your-past-concerts/"))}>Comment savoir à quels concerts vous êtes allé</a> ».</li>
+      <li><strong>Cherchez maintenant les dates,</strong> dix concerts à la fois. La méthode est dans le guide « <a href={asset(localHref("fr", "guides/find-an-old-concert/"))}>Comment retrouver la date et la setlist d’un concert d’il y a plusieurs années</a> ».</li>
       <li><strong>Laissez les blancs.</strong> Un concert daté « printemps 2009 ? » a quand même sa place dans la liste. Signalez que c’est une supposition pour pouvoir la corriger plus tard.</li>
     </ol>
 

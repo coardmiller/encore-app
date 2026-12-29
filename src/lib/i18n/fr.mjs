@@ -84,7 +84,7 @@ export default {
     ["D’où viennent les setlists ?", "Les setlists viennent de setlist.fm lorsqu’il y en a une pour le concert, et vous pouvez ajouter ou modifier des morceaux vous-même. Tous les concerts n’y figurent pas, et certains n’ont donc pas de setlist à importer."],
     ["Puis-je écouter la setlist ?", "Oui. Vous pouvez écouter les morceaux avec Apple Music, qui nécessite son propre abonnement, ou les chercher sur Spotify."],
     ["Quelles statistiques l’app affiche-t-elle ?", "Les artistes que vous avez le plus vus, les lieux, villes et années qui reviennent le plus, une carte des endroits où vous êtes allé, les miles parcourus si vous saisissez le code postal de votre domicile, et un bilan de l’année. Vous gagnez aussi des pin’s aux étapes marquantes."],
-    ["Puis-je enregistrer des concerts à venir ?", "Oui. Vous pouvez ajouter un concert qui n’a pas encore eu lieu, puis compléter les photos et les notes après."],
+    ["Puis-je enregistrer des concerts à venir ?", "Oui. Vous pouvez ajouter un concert qui n’a pas encore eu lieu, puis ajouter les photos et les notes par la suite."],
     ["Mon journal de concerts est-il privé ?", "Oui. Il n’y a ni profil public ni fil d’actualité. Rien ne sort de votre journal, sauf si vous partagez vous-même la carte d’un concert ou exportez une sauvegarde."],
     ["Que deviennent mes concerts si j’annule Shows Pro ?", "Ils restent. Vous pouvez toujours lire, modifier et exporter les concerts enregistrés après la fin d’un abonnement."],
     ["Puis-je exporter mes concerts ?", "Oui. Vous pouvez exporter une sauvegarde de votre journal depuis l’app quand vous voulez."],

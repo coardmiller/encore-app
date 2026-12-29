@@ -36,7 +36,7 @@ export default function Page() {
     <h2>3. Relevez la date, puis retrouvez le reste de la soirée</h2>
     <p>Ouvrez la photo que vous avez trouvée et balayez vers le haut, ou touchez le bouton Infos. Vous verrez la date, l’heure et l’endroit où elle a été prise. Pour certains concerts, Photos affiche aussi des informations sur l’événement.</p>
     <p>Imaginons qu’elle indique samedi 30 septembre 2023, 20 h 52. C’est le premier soir. Si elle indique dimanche 1er octobre, 0 h 20, c’est encore le premier soir, sur le chemin du retour.</p>
-    <p>Si la date semble fausse, servez-vous d’une vidéo. Les deux concerts étaient presque identiques, mais au milieu du concert, le groupe a joué <Out href="https://www.jambase.com/show/coldplay-the-rose-bowl-20230930">Everglow le samedi</Out> et <Out href="https://www.jambase.com/show/coldplay-the-rose-bowl-20231001">Let Somebody Go le dimanche</Out>, avec Selena Gomez. Pour un autre concert, comparez les setlists comme dans <a href={asset(localHref("fr", "guides/find-a-concert-setlist/"))}>comment trouver la setlist d’un concert que vous avez vu</a>.</p>
+    <p>Si la date semble fausse, servez-vous d’une vidéo. Les deux concerts étaient presque identiques, mais au milieu du concert, le groupe a joué <Out href="https://www.jambase.com/show/coldplay-the-rose-bowl-20230930">Everglow le samedi</Out> et <Out href="https://www.jambase.com/show/coldplay-the-rose-bowl-20231001">Let Somebody Go le dimanche</Out>, avec Selena Gomez. Pour un autre concert, comparez les setlists comme dans le guide « <a href={asset(localHref("fr", "guides/find-a-concert-setlist/"))}>Comment trouver la setlist d’un concert que vous avez vu</a> ».</p>
     <p>Rassemblez maintenant tout ce qui entoure cette photo :</p>
     <ol>
       <li>Revenez à Photothèque et balayez la grille vers le bas. Touchez Années, puis Mois, pour arriver à septembre 2023.</li>
@@ -75,6 +75,6 @@ export default function Page() {
 
     <h2>Les garder avec le concert dans Shows</h2>
     <p>Shows peut partir de l’une de ces photos. L’app lit quand et où la photo a été prise et cherche un concert qui correspond, donc choisissez-en une avec la bonne date et un lieu. Si la photo n’a ni l’un ni l’autre, tapez plutôt l’artiste, la ville et l’année.</p>
-    <p>Ajoutez ensuite les photos et vidéos que vous voulez garder. Elles sont enregistrées avec la date, le lieu, vos notes et la setlist lorsque setlist.fm en a une. Si vous tombez sur la photo d’un concert que vous aviez complètement oublié, voyez <a href={asset(localHref("fr", "guides/find-your-past-concerts/"))}>comment savoir à quels concerts vous êtes allé</a>.</p>
+    <p>Ajoutez ensuite les photos et vidéos que vous voulez garder. Elles sont enregistrées avec la date, le lieu, vos notes et la setlist lorsque setlist.fm en a une. Si vous tombez sur la photo d’un concert que vous aviez complètement oublié, voyez le guide « <a href={asset(localHref("fr", "guides/find-your-past-concerts/"))}>Comment savoir à quels concerts vous êtes allé</a> ».</p>
   </TranslatedGuide>;
 }

@@ -7,7 +7,7 @@ export const metadata = guideMetadata("fr", "find-an-old-concert");
 const Out = ({ href, children }: { href: string; children: React.ReactNode }) => <a href={href} rel="noopener">{children}</a>;
 
 export default function Page() {
-  return <TranslatedGuide lang="fr" slug="find-an-old-concert" lead="Si vous vous souvenez du groupe, de la ville et de l’année à peu près, vous pouvez généralement retrouver le soir exact. L’exemple utilisé dans tout le guide est Arcade Fire à New York en 2010.">
+  return <TranslatedGuide lang="fr" slug="find-an-old-concert" lead="Si vous vous souvenez du groupe, de la ville et à peu près de l’année, vous pouvez généralement retrouver le soir exact. L’exemple utilisé dans tout le guide est Arcade Fire à New York en 2010.">
     <h2>1. Cherchez sur setlist.fm avec trois éléments simples</h2>
     <p><Out href="https://www.setlist.fm/">setlist.fm</Out> est un site gratuit où des fans notent ce qui a été joué à chaque concert. Son champ de recherche accepte des mots ordinaires. Tapez l’artiste, l’année et la ville :</p>
     <p><code>Arcade Fire 2010 New York</code></p>
@@ -41,12 +41,12 @@ export default function Page() {
     </table></div>
     <p>Les deux concerts ont commencé et fini par les mêmes morceaux, et presque tout le reste est identique aussi. Les morceaux ne suffisent que si vous vous souvenez clairement de l’une des différences. Le plus souvent, il vous faut quelque chose de daté. Voici où chercher, en commençant par ce qui a le plus de chances de marcher :</p>
     <ol>
-      <li><strong>Une photo de la soirée.</strong> Dans Photos sur l’iPhone, touchez Rechercher et tapez la ville, un mois et une année comme <code>août 2010</code>, ou <code>concert</code>. Ouvrez une photo et balayez vers le haut pour voir la date, l’heure et un plan. Attention, une photo prise après minuit porte la date du lendemain. Si la recherche ne la trouve pas, essayez les autres méthodes dans <a href={asset(localHref("fr", "guides/find-concert-photos-on-iphone/"))}>comment retrouver vos photos et vidéos de concert sur iPhone</a>.</li>
+      <li><strong>Une photo de la soirée.</strong> Dans Photos sur l’iPhone, touchez Rechercher et tapez la ville, un mois et une année comme <code>août 2010</code>, ou <code>concert</code>. Ouvrez une photo et balayez vers le haut pour voir la date, l’heure et un plan. Attention, une photo prise après minuit porte la date du lendemain. Si la recherche ne la trouve pas, essayez les autres méthodes dans le guide « <a href={asset(localHref("fr", "guides/find-concert-photos-on-iphone/"))}>Comment retrouver vos photos et vidéos de concert sur iPhone</a> ».</li>
       <li><strong>L’e-mail du billet.</strong> Dans Gmail, cherchez <code>from:ticketmaster (subject:tickets OR subject:order OR subject:confirmation) before:2011/01/01</code>, en changeant le vendeur et l’année. La date de réception de l’e-mail est celle de l’achat du billet. La date du concert se trouve dans l’e-mail.</li>
       <li><strong>Le jour de la semaine.</strong> Les résultats de recherche n’affichent que la date, donc retrouvez le jour correspondant. Si vous vous souvenez d’y être allé directement après le travail et de n’avoir rien eu de prévu le lendemain matin, un jeudi est plus probable qu’un mercredi.</li>
       <li><strong>Les personnes qui étaient avec vous.</strong> Demandez-leur de faire la même recherche dans leurs photos. Leur photothèque remonte peut-être plus loin que la vôtre.</li>
       <li><strong>Votre compte de billetterie.</strong> Sur Ticketmaster, connectez-vous et ouvrez « My Tickets » (mes billets). Les anciennes commandes y figurent parfois, mais pas toujours, donc commencez par l’e-mail.</li>
-      <li><strong>L’app Cartes d’Apple.</strong> Si le billet était dans Cartes, touchez le bouton Plus, puis Expirées. Pour enregistrer ce que vous y trouvez, voyez <a href={asset(localHref("fr", "guides/keep-a-digital-concert-ticket/"))}>comment garder un billet de concert numérique en souvenir</a>.</li>
+      <li><strong>L’app Cartes d’Apple.</strong> Si le billet était dans Cartes, touchez le bouton Plus, puis Expirées. Pour enregistrer ce que vous y trouvez, voyez le guide « <a href={asset(localHref("fr", "guides/keep-a-digital-concert-ticket/"))}>Comment garder un billet de concert numérique en souvenir</a> ».</li>
     </ol>
     <p>On conseille souvent les trajets de Google Maps (Timeline) pour ce genre de recherche. Ils aident rarement : la fonction est désactivée tant que vous ne l’avez pas activée, et elle supprime tout ce qui a plus de 3, 18 ou 36 mois, sauf si vous avez désactivé cette suppression.</p>
 
@@ -54,14 +54,14 @@ export default function Page() {
     <p>Il manque surtout les petites salles, les premières parties et les concerts anciens. Essayez alors ceci :</p>
     <ul>
       <li><strong>Songkick.</strong> Sur la page de l’artiste, choisissez « Show all past events » (afficher tous les événements passés). Vous y trouverez les dates et les lieux sans les morceaux, du plus récent au plus ancien. Il n’y a pas de menu par année, donc il faut remonter page par page jusqu’à celle que vous cherchez.</li>
-      <li><strong>Un compte rendu.</strong> Cherchez l’artiste, le lieu et l’année ensemble. Les journaux locaux et les sites de musique ont chroniqué les plus grands concerts en donnant la date dès la première ligne. Ils citent souvent la première partie, ce que la page setlist de la tête d’affiche ne fait généralement pas.</li>
+      <li><strong>Un compte rendu.</strong> Cherchez l’artiste, le lieu et l’année ensemble. Les journaux locaux et les sites de musique ont chroniqué les plus grands concerts en donnant la date dès la première ligne. Ils citent souvent la première partie, ce que la page de setlist de la tête d’affiche ne fait généralement pas.</li>
       <li><strong>La page de la première partie.</strong> Si vous vous souvenez de qui jouait en première partie, cherchez plutôt cet artiste. Un petit groupe a donné beaucoup moins de concerts à parcourir.</li>
     </ul>
     <p>Si vous trouvez la date ailleurs, vous pouvez ajouter vous-même le concert à setlist.fm avec un compte gratuit, grâce à « Add setlist » (ajouter une setlist). Le site demande les morceaux réellement joués et non ceux que vous supposez.</p>
     <p>Si vous ne trouvez rien, enregistrez quand même le concert avec le mois et l’année qui vous semblent justes, et précisez dans vos notes que la date est une supposition. Vous pourrez la corriger si vous la retrouvez plus tard.</p>
 
     <h2>4. Enregistrez ce que vous avez trouvé</h2>
-    <p>Gardez la date, le lieu, les morceaux et la façon dont vous avez identifié le bon soir. Pour choisir où les garder, voyez <a href={asset(localHref("fr", "guides/keep-track-of-concerts/"))}>comment garder une trace des concerts que vous avez vus</a>.</p>
+    <p>Gardez la date, le lieu, les morceaux et la façon dont vous avez identifié le bon soir. Pour choisir où les garder, voyez le guide « <a href={asset(localHref("fr", "guides/keep-track-of-concerts/"))}>Comment garder une trace des concerts que vous avez vus</a> ».</p>
     <p>Shows fait l’étape 1 dans l’app. Tapez l’artiste, puis une année et une ville, et l’app affiche les concerts correspondants avec leur date et leur lieu. Choisissez le vôtre, et la setlist est importée avec lui lorsque setlist.fm en a une. Vous pouvez aussi partir d’une photo prise ce soir-là : Shows lit quand et où elle a été prise et cherche un concert qui correspond, ce qui permet en même temps de savoir lequel des deux soirs était le vôtre.</p>
   </TranslatedGuide>;
 }

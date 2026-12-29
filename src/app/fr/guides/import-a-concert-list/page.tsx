@@ -5,7 +5,7 @@ import { asset } from "@/lib/site.mjs";
 export const metadata = guideMetadata("fr", "import-a-concert-list");
 
 export default function Page() {
-  return <TranslatedGuide lang="fr" slug="import-a-concert-list" lead="Mettez un concert par ligne, dans l’ordre artiste, date, lieu, ville, en écrivant la date à partir de l’année. L’essentiel du travail porte sur les lignes que vous avez écrites pour vous-même il y a des années. L’exemple est une note inventée qui contient huit vrais concerts.">
+  return <TranslatedGuide lang="fr" slug="import-a-concert-list" lead="Mettez un concert par ligne, dans l’ordre artiste, date, lieu, ville, en commençant la date par l’année. L’essentiel du travail porte sur les lignes que vous avez écrites pour vous-même il y a des années. L’exemple est une note inventée qui contient huit vrais concerts.">
     <h2>1. Partez d’une copie</h2>
     <p>Dupliquez la note ou la feuille de calcul et travaillez sur la copie. L’original contient des détails qui vous serviront plus tard, comme les personnes qui étaient avec vous. Voici la note :</p>
     <ul>
@@ -44,7 +44,7 @@ export default function Page() {
 
     <h2>3. Traitez les dates manquantes</h2>
     <p>Deux dates peuvent se déduire de l’indice donné dans la note. Arcade Fire a joué au Madison Square Garden les 4 et 5 août 2010, donc le deuxième soir (« 2nd night ») est le 5 août. Lollapalooza 2024 a commencé le jeudi 1er août, donc « thurs » (jeudi) donne cette date.</p>
-    <p>Ce n’est pas possible pour la ligne Wilco. Le groupe a joué six soirs au Riviera en décembre 2014 : les 5, 6, 8, 9, 11 et 12. Cherchez une photo ou l’e-mail d’un billet, en suivant <a href={asset(localHref("fr", "guides/find-an-old-concert/"))}>comment retrouver la date et la setlist d’un concert d’il y a plusieurs années</a>.</p>
+    <p>Ce n’est pas possible pour la ligne Wilco. Le groupe a joué six soirs au Riviera en décembre 2014 : les 5, 6, 8, 9, 11 et 12. Cherchez une photo ou l’e-mail d’un billet, en suivant le guide « <a href={asset(localHref("fr", "guides/find-an-old-concert/"))}>Comment retrouver la date et la setlist d’un concert d’il y a plusieurs années</a> ».</p>
     <p>Si vous ne trouvez rien, écrivez seulement ce que vous savez : <code>décembre 2014</code>, ou juste <code>2014</code>. Ne mettez pas le 1er décembre ou le 1er janvier pour combler le vide. Dans un an, cela ressemblera à une vraie date, et toute recherche de setlist portera sur un soir où le groupe n’a pas joué.</p>
 
     <h2>4. Si la liste est dans une feuille de calcul</h2>
@@ -52,10 +52,10 @@ export default function Page() {
     <p>Exportez ensuite un fichier CSV :</p>
     <ul>
       <li><strong>Numbers :</strong> Fichier, Exporter vers, CSV.</li>
-      <li><strong>Excel :</strong> Fichier, Enregistrer sous, puis CSV UTF-8. L’option CSV simple peut abîmer les noms avec des accents, comme Sigur Rós.</li>
+      <li><strong>Excel :</strong> Fichier, Enregistrer sous, puis CSV UTF-8. L’option CSV simple peut abîmer les noms avec des accents, comme Sigur Rós. Avec des réglages français, Excel sépare les colonnes par des points-virgules, que Shows ne lit pas. Ouvrez le fichier dans un éditeur de texte et remplacez les <code>;</code> par des virgules.</li>
       <li><strong>Google Sheets :</strong> Fichier, Télécharger, Valeurs séparées par des virgules.</li>
     </ul>
-    <p>Ce sont généralement les dates qui posent problème. Une feuille de calcul exporte souvent une date sous la forme 8/29/2024, quoi que vous ayez tapé. Dans Excel ou Google Sheets, ajoutez une colonne avec <code>=TEXT(B2,&quot;yyyy-mm-dd&quot;)</code>, où B2 est la première date, et recopiez la formule vers le bas. Dans Excel en français, elle s’écrit <code>=TEXTE(B2;&quot;aaaa-mm-jj&quot;)</code>. Copiez cette colonne et collez-la sur les anciennes dates, en valeurs uniquement. La formule est faite pour les dates complètes. Tapez ensuite à la main les dates partielles comme 2014-12, dans des cellules au format texte brut.</p>
+    <p>Ce sont généralement les dates qui posent problème. Une feuille de calcul exporte souvent une date sous la forme 8/29/2024, quoi que vous ayez tapé. Dans Excel ou Google Sheets, ajoutez une colonne avec <code>=TEXT(B2,&quot;yyyy-mm-dd&quot;)</code>, où B2 est la première date, et recopiez la formule vers le bas. Avec des réglages français, Google Sheets demande un point-virgule (<code>=TEXT(B2;&quot;yyyy-mm-dd&quot;)</code>). Dans Excel en français, la formule s’écrit <code>=TEXTE(B2;&quot;aaaa-mm-jj&quot;)</code>. Copiez cette colonne et collez-la sur les anciennes dates, en valeurs uniquement. La formule est faite pour les dates complètes. Tapez ensuite à la main les dates partielles comme 2014-12, dans des cellules au format texte brut.</p>
     <p>Ouvrez le fichier CSV obtenu dans un éditeur de texte et lisez quelques lignes. Si les dates y commencent par l’année, elles sont correctes.</p>
 
     <h2>5. Importez-la dans Shows</h2>
@@ -76,6 +76,6 @@ export default function Page() {
 
     <h2>6. Vérifiez le résultat</h2>
     <p>Comparez le nombre de concerts dans l’app avec le nombre de lignes de votre liste nettoyée. S’ils diffèrent, regardez d’abord les lignes que vous avez ignorées et les doublons. Ouvrez ensuite le concert le plus ancien, le plus récent et un autre au milieu, et comparez-les avec la note d’origine.</p>
-    <p>Gardez l’original. Dana y figure toujours. Ajoutez les personnes et les remarques à chaque concert quand vous avez le temps, en commençant par ceux dont vous vous souvenez le mieux. Pour savoir ce qui vaut la peine d’être noté, voyez <a href={asset(localHref("fr", "guides/keep-track-of-concerts/"))}>comment garder une trace des concerts que vous avez vus</a>.</p>
+    <p>Gardez l’original. Dana y figure toujours. Ajoutez les personnes et les remarques à chaque concert quand vous avez le temps, en commençant par ceux dont vous vous souvenez le mieux. Pour savoir ce qui vaut la peine d’être noté, voyez le guide « <a href={asset(localHref("fr", "guides/keep-track-of-concerts/"))}>Comment garder une trace des concerts que vous avez vus</a> ».</p>
   </TranslatedGuide>;
 }

@@ -5,7 +5,7 @@ import { asset } from "@/lib/site.mjs";
 export const metadata = guideMetadata("fr", "concert-wrapped");
 
 export default function Page() {
-  return <TranslatedGuide lang="fr" slug="concert-wrapped" lead="Un wrapped de concerts est une série d’images qui montre les concerts auxquels vous êtes allé dans l’année. Il vous faut d’abord une liste complète, puis quelques chiffres tirés de cette liste. L’exemple est un fan de Chicago avec neuf concerts. Le fan est inventé ; les concerts ont tous eu lieu en 2026.">
+  return <TranslatedGuide lang="fr" slug="concert-wrapped" lead="Un wrapped de concerts est une série d’images qui montre les concerts auxquels vous êtes allé dans l’année. Il vous faut d’abord une liste complète, puis quelques chiffres tirés de cette liste. Notre exemple : une personne de Chicago qui a vu neuf concerts. Ce personnage est inventé ; les concerts ont tous eu lieu en 2026.">
     <h2>1. Rassemblez les concerts de l’année</h2>
     <p>Commencez une note avec une ligne par concert : date, artiste, lieu, ville. Passez ensuite en revue les sources suivantes, dans l’ordre, et ajoutez ce que vous trouvez dans chacune.</p>
     <ol>
@@ -29,15 +29,15 @@ export default function Page() {
         <tr><th>9 décembre</th><td>Interpol et Modest Mouse</td><td>Aragon Ballroom</td><td>Chicago</td></tr>
       </tbody>
     </table></div>
-    <p>Vérifiez le soir chaque fois qu’un artiste en a joué plusieurs. Rush était au United Center les 16, 18, 20 et 22 juillet, et Brandi Carlile a joué à Red Rocks les 11, 12 et 13 septembre. La date du concert indiquée dans l’e-mail du billet permet de trancher. Si vous n’avez pas d’e-mail, suivez la méthode décrite dans <a href={asset(localHref("fr", "guides/find-an-old-concert/"))}>comment retrouver la date et la setlist d’un concert d’il y a plusieurs années</a>.</p>
+    <p>Vérifiez le soir chaque fois qu’un artiste en a joué plusieurs. Rush était au United Center les 16, 18, 20 et 22 juillet, et Brandi Carlile a joué à Red Rocks les 11, 12 et 13 septembre. La date du concert indiquée dans l’e-mail du billet permet de trancher. Si vous n’avez pas d’e-mail, suivez la méthode décrite dans le guide « <a href={asset(localHref("fr", "guides/find-an-old-concert/"))}>Comment retrouver la date et la setlist d’un concert d’il y a plusieurs années</a> ».</p>
 
-    <h2>2. Comptez les chiffres</h2>
+    <h2>2. Faites les comptes</h2>
     <p>Voici les chiffres tirés de cette liste, avec le choix fait pour chacun :</p>
     <div className="table-wrap"><table>
       <thead><tr><th>Chiffre</th><th>Exemple</th><th>Comment il a été compté</th></tr></thead>
       <tbody>
         <tr><th>Concerts</th><td>9</td><td>Un par soirée. La double affiche du 9 décembre compte pour un concert.</td></tr>
-        <tr><th>Artistes</th><td>12</td><td>Neuf têtes d’affiche, en comptant Wilco une seule fois et les deux groupes du 9 décembre, plus trois premières parties que le fan a vues : Ne-Hi, Stephen Wilson Jr. et Brigitte Calls Me Baby.</td></tr>
+        <tr><th>Artistes</th><td>12</td><td>Neuf têtes d’affiche, Wilco compté une seule fois et les deux groupes du 9 décembre inclus, plus trois premières parties que cette personne a vues : Ne-Hi, Stephen Wilson Jr. et Brigitte Calls Me Baby.</td></tr>
         <tr><th>Lieux</th><td>6</td><td>Le Thalia Hall, le Salt Shed et le Chicago Theatre apparaissent deux fois chacun.</td></tr>
         <tr><th>Villes</th><td>2</td><td>Red Rocks se trouve à Morrison et non à Denver.</td></tr>
         <tr><th>Le plus vu</th><td>Wilco, 2</td><td>À laisser de côté si chaque artiste n’apparaît qu’une fois.</td></tr>
@@ -51,7 +51,7 @@ export default function Page() {
     <p>Si vous avez un billet pour un concert d’ici au 31 décembre, attendez qu’il ait eu lieu. Une soirée de plus change plusieurs de ces chiffres.</p>
 
     <h2>3. Créez les images à la main</h2>
-    <p>N’importe quel outil de création graphique convient. Pour les stories Instagram ou TikTok, réglez le format sur 1080 x 1920 pixels.</p>
+    <p>N’importe quel outil de création graphique convient. Pour les stories Instagram ou TikTok, réglez le format sur 1080 × 1920 pixels.</p>
     <ol>
       <li><strong>Prévoyez cinq images.</strong> Pour l’exemple : « 9 concerts en 2026 » ; « 12 artistes, 6 lieux, 2 villes » ; « Le plus vu : Wilco, 2 concerts » ; « Le plus loin : Red Rocks, à 930 miles de chez moi » ; et la liste complète des neuf concerts.</li>
       <li><strong>Créez la première et dupliquez-la.</strong> Placez l’une de vos photos derrière le texte et assombrissez-la jusqu’à ce que les mots soient faciles à lire. En copiant la page, vous gardez la même police et les mêmes marges sur les cinq images.</li>
@@ -64,11 +64,11 @@ export default function Page() {
     <h2>4. Créez-les dans Shows</h2>
     <p>Shows crée les pages à partir des concerts qui y sont enregistrés. Il en faut au moins trois de 2026, et le bilan de l’année est proposé du 1er décembre au 31 janvier. Vous avez besoin de Shows Pro pour utiliser l’app.</p>
     <ol>
-      <li>Ajoutez la liste. Allez dans Réglages, puis Importer des concerts, et collez-la. Le format est expliqué dans <a href={asset(localHref("fr", "guides/import-a-concert-list/"))}>comment transférer une liste de concerts de Notes ou d’une feuille de calcul vers une app de concerts</a>.</li>
+      <li>Ajoutez la liste. Allez dans Réglages, puis Importer des concerts, et collez-la. Le format est expliqué dans le guide « <a href={asset(localHref("fr", "guides/import-a-concert-list/"))}>Comment transférer une liste de concerts de Notes ou d’une feuille de calcul vers une app de concerts</a> ».</li>
       <li>Pour inclure les miles, ajoutez le code postal de votre domicile dans Réglages. Shows mesure l’aller simple à vol d’oiseau à partir de là.</li>
       <li>Pour inclure les morceaux, ouvrez chaque concert importé pour que Shows cherche sa setlist. La page des morceaux a besoin des setlists d’au moins deux concerts.</li>
       <li>Ouvrez Statistiques et touchez la carte du haut, « 2026 en concerts ». Elle fait défiler votre année page par page : le total, vos mois, l’artiste le plus vu, les artistes, une carte des lieux, les miles, les morceaux, puis votre premier concert et le plus récent. Une page est laissée de côté quand il n’y a pas de quoi la remplir.</li>
-      <li>Sur une page que vous voulez publier, touchez le bouton de partage et choisissez Vidéo ou Image. Les deux font 1080 x 1920. Les images portent une petite mention « Créé avec Shows ».</li>
+      <li>Sur une page que vous voulez publier, touchez le bouton de partage et choisissez Vidéo ou Image. Les deux font 1080 × 1920. Les images portent une petite mention « Créé avec Shows ».</li>
     </ol>
     <p>Le nombre d’artistes peut être inférieur au vôtre. Shows compte l’artiste sous lequel chaque concert saisi ou collé est enregistré, et l’exemple donne donc 8 : Modest Mouse et les trois premières parties ne sont pas comptés. Enregistrer une première partie comme un concert à part ajoute l’artiste, mais augmente aussi le total des concerts d’une unité.</p>
   </TranslatedGuide>;

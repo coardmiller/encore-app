@@ -11,7 +11,7 @@ export default function Page() {
     <h2>1. Trouvez la page de votre concert</h2>
     <p><Out href="https://www.setlist.fm/">setlist.fm</Out> est un site gratuit où des fans notent ce qui a été joué à chaque concert. Tapez l’artiste, l’année et la ville dans son champ de recherche :</p>
     <p><code>Pearl Jam 2024 Chicago</code></p>
-    <p>Vous cherchez Wrigley Field, et il y a deux dates : le jeudi 29 août et le samedi 31 août. Chaque soir a sa propre page. Si vous ne connaissez pas l’année ou si la recherche ne trouve pas le concert, commencez par <a href={asset(localHref("fr", "guides/find-an-old-concert/"))}>comment retrouver la date et la setlist d’un concert d’il y a plusieurs années</a>.</p>
+    <p>Vous cherchez Wrigley Field, et il y a deux dates : le jeudi 29 août et le samedi 31 août. Chaque soir a sa propre page. Si vous ne connaissez pas l’année ou si la recherche ne trouve pas le concert, commencez par le guide « <a href={asset(localHref("fr", "guides/find-an-old-concert/"))}>Comment retrouver la date et la setlist d’un concert d’il y a plusieurs années</a> ».</p>
 
     <h2>2. Vérifiez que c’est le bon soir</h2>
     <p>Pearl Jam change de setlist tous les soirs. Le groupe a joué 26 morceaux le jeudi et 25 le samedi, dont seulement sept en commun : Given to Fly, Wreckage, Even Flow, Dark Matter, Porch, Setting Sun et Alive. Si vous vous souvenez d’Even Flow et d’Alive, cela ne vous aide pas à choisir. Ces détails le permettent :</p>
@@ -51,7 +51,7 @@ export default function Page() {
     <p>Pour un petit concert sans vidéos, notez les morceaux dont vous êtes sûr et précisez que la liste est incomplète.</p>
 
     <h2>6. Gardez-la avec le concert</h2>
-    <p>Copiez les morceaux là où vous gardez la date et vos photos, avec le lien vers la page. La page peut être corrigée par la suite, et le lien mène à la version actuelle. Pour écouter les morceaux dans l’ordre, voyez <a href={asset(localHref("fr", "guides/setlist-to-playlist/"))}>comment transformer la setlist d’un concert en playlist Apple Music ou Spotify</a>.</p>
+    <p>Copiez les morceaux là où vous gardez la date et vos photos, avec le lien vers la page. La page peut être corrigée par la suite, et le lien mène à la version actuelle. Pour écouter les morceaux dans l’ordre, voyez le guide « <a href={asset(localHref("fr", "guides/setlist-to-playlist/"))}>Comment transformer la setlist d’un concert en playlist Apple Music ou Spotify</a> ».</p>
     <p>Dans Shows, la setlist est importée quand vous ajoutez le concert. Tapez l’artiste, l’année et la ville, puis choisissez votre soir dans la liste. Voici ce qui se passe dans les autres cas :</p>
     <ul>
       <li><strong>Pas encore de setlist.</strong> Le concert est enregistré sans setlist. Tant qu’il n’a aucun morceau, Shows cherche à nouveau quand vous ouvrez le concert, au plus une fois par jour. Il lui faut la date exacte. Vous pouvez aussi toucher « Ajouter des morceaux manuellement ».</li>
