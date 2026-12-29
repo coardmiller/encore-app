@@ -24,14 +24,14 @@ export default {
     sample: "Con conciertos de ejemplo.",
     benefitsEyebrow: "Tu historial de conciertos",
     benefitsTitle: "Guarda mucho más que el boleto.",
-    benefitsText: "Las fotos están en tu fototeca. Shows las guarda junto con el concierto donde las tomaste.",
+    benefitsText: "Ya tienes las fotos en tu fototeca. Shows las guarda junto con el concierto donde las tomaste.",
     benefits: [
       ["Agrega un concierto en una frase", "Escribe a quién viste, dónde y cuándo, y Shows encuentra el concierto. O ingresa los detalles tú."],
-      ["Fotos y videos del concierto", "Elige entre lo que grabaste y fotografiaste ese día, y escribe lo que quieras recordar."],
+      ["Fotos y videos del concierto", "Elige entre las fotos y los videos que tomaste ese día, y escribe lo que quieras recordar."],
       ["Conserva el setlist", "Importa los setlists disponibles de setlist.fm o agrega las canciones tú. Escúchalas con Apple Music o búscalas en Spotify."],
       ["Mira a quién has visto más", "Tus artistas más vistos, tus recintos, ciudades y años con más conciertos, y un mapa de los lugares donde has estado. Gana un pin en cada hito."],
       ["Comparte el concierto", "Convierte un concierto guardado en una tarjeta con tu foto, la fecha y el recinto, y envíala a donde quieras."],
-      ["Vuelve a verlos", "Mira a qué conciertos fuiste en este día en años anteriores. Activa un recordatorio para los aniversarios o para la mañana siguiente a un concierto."],
+      ["Recuerda tus conciertos", "Mira a qué conciertos fuiste un día como hoy en años anteriores. Activa un recordatorio para los aniversarios o para la mañana después de un concierto."],
     ],
     galleryEyebrow: "Shows por dentro",
     galleryTitle: "Del primer concierto al número cincuenta.",
@@ -65,9 +65,9 @@ export default {
     "Reproduce el setlist con Apple Music o busca las canciones en Spotify",
     "Estadísticas: artistas más vistos, recintos, ciudades y años con más conciertos, un mapa y millas de viaje",
     "Un resumen del año de tus conciertos",
-    "Pins que se ganan en cada hito",
+    "Pins que ganas en cada hito",
     "Comparte un concierto como tarjeta con tu foto, la fecha y el recinto",
-    "Conciertos de este día en años anteriores y recordatorios opcionales",
+    "Conciertos a los que fuiste un día como hoy en años anteriores y recordatorios opcionales",
     "Sin cuenta; sincronización de iCloud; exportación de respaldos del diario",
   ],
   faqPage: {
@@ -81,7 +81,7 @@ export default {
     ["¿Cuánto cuesta Shows?", "Shows se descarga gratis. Se necesita Shows Pro para usar la app, y se ofrece como suscripción mensual, suscripción anual o compra única de por vida. Los precios actuales y la prueba gratuita a la que tengas derecho, si la hay, se muestran en la app antes de comprar."],
     ["¿Necesito una cuenta?", "No. Shows funciona sin que te registres en nada. Tus conciertos se guardan en tu iPhone y se sincronizan con tu propio iCloud cuando la sincronización de iCloud está activada."],
     ["¿Puedo agregar conciertos de hace años?", "Sí. Escribe a quién viste, dónde y cuándo, por ejemplo el artista, el año y la ciudad, y Shows busca el concierto y su setlist. Si no lo encuentra, puedes ingresar los detalles tú. También puedes empezar con una foto de esa noche o una captura de pantalla del boleto."],
-    ["¿De dónde vienen los setlists?", "Los setlists vienen de setlist.fm cuando hay uno disponible para ese concierto, y puedes agregar o cambiar canciones tú. No todos los conciertos están cubiertos, así que algunos no tienen un setlist para importar."],
+    ["¿De dónde vienen los setlists?", "Los setlists vienen de setlist.fm cuando hay uno disponible para ese concierto, y puedes agregar o cambiar canciones tú. La disponibilidad varía, así que algunos conciertos no tienen un setlist para importar."],
     ["¿Puedo reproducir el setlist?", "Sí. Puedes reproducir las canciones con Apple Music, que requiere su propia suscripción, o buscarlas en Spotify."],
     ["¿Qué estadísticas muestra?", "Tus artistas más vistos, los recintos, las ciudades y los años con más conciertos, un mapa de los lugares donde has estado, las millas que recorriste si ingresas el código postal de tu casa, y un resumen del año. Además, ganas pins en cada hito."],
     ["¿Puedo guardar conciertos próximos?", "Sí. Puedes agregar un concierto que todavía no ha pasado y completar las fotos y las notas después."],
@@ -96,7 +96,7 @@ export default {
     heading: "Soporte",
     description: "Ayuda con Shows: compras y suscripciones, iCloud, fotos y setlists.",
     blocks: [
-      { p: "Shows te ayuda a guardar juntos las fotos, los videos, las notas, los setlists y los recuerdos de tus conciertos. Si necesitas ayuda, escribe a coard@freespaceapps.com. Incluye tu versión de Shows, tu versión de iOS y una descripción breve del problema. Adjunta solo el contenido de tu diario que quieras compartir. Nunca envíes tu contraseña de Apple ni los datos de tu tarjeta." },
+      { p: "Shows te ayuda a guardar en un solo lugar las fotos, los videos, las notas, los setlists y los recuerdos de tus conciertos. Si necesitas ayuda, escribe a coard@freespaceapps.com. Incluye tu versión de Shows, tu versión de iOS y una descripción breve del problema. Adjunta solo el contenido de tu diario que quieras compartir. Nunca envíes tu contraseña de Apple ni los datos de tu tarjeta." },
       { h: "Shows Pro" },
       { p: "Shows se descarga gratis, y se necesita Shows Pro para seguir agregando conciertos. Shows Pro se ofrece como suscripción mensual o anual, o como compra única de por vida. Los precios y la prueba anual a la que tengas derecho, si la hay, aparecen en la app y en la pantalla de confirmación de Apple. Puedes administrar o cancelar desde tus suscripciones de Apple. Eliminar Shows no cancela una suscripción. Con la compra de por vida no hay nada que cancelar." },
       { p: "Si falta una compra, abre Configuración en Shows y elige Restaurar compras con la cuenta de Apple que usaste para comprar. Si sigue faltando, escribe a soporte con la fecha aproximada de la compra y el producto que aparece en tu recibo de Apple. Apple se encarga de los cobros y los reembolsos en https://reportaproblem.apple.com/." },
@@ -114,22 +114,33 @@ export default {
   },
   // The title and the line under it on the guides index, by the guide's slug.
   guides: {
-    "keep-track-of-concerts": ["Cómo llevar un registro de los conciertos a los que has ido", "Qué tienes que anotar tú, qué puedes consultar después, cuatro lugares para guardarlo comparados y cómo ponerte al día con años de conciertos."],
+    "keep-track-of-concerts": ["Cómo llevar un registro de los conciertos a los que has ido", "Qué tienes que anotar tú, qué puedes consultar después, una comparación de cuatro lugares para guardarlo y cómo ponerte al día con años de conciertos."],
     "find-an-old-concert": ["Cómo encontrar la fecha y el setlist de un concierto de hace años", "Un ejemplo completo: encontrar la noche exacta, distinguir dos noches en el mismo recinto y qué hacer cuando el concierto no aparece."],
     "find-a-concert-setlist": ["Cómo encontrar el setlist de un concierto al que fuiste", "Un ejemplo completo: elegir la noche correcta entre dos, encontrar al telonero y los sets de festival, y qué hacer cuando un setlist falta o está incompleto."],
     "import-a-concert-list": ["Cómo pasar una lista de conciertos de Notas o una hoja de cálculo a una app de conciertos", "Un ejemplo completo: ordenar ocho líneas desordenadas, resolver fechas que faltan, exportar una hoja de cálculo y revisar la importación."],
     "concert-wrapped": ["Cómo hacer un wrapped de tus conciertos de 2026", "Un ejemplo completo: reunir los conciertos de un año, contar bien los números y hacer las imágenes a mano o en Shows."],
     "find-your-past-concerts": ["Cómo saber a qué conciertos has ido", "Un ejemplo completo: buscar un concierto en correos de boletos, cuentas de boleteras, fotos, calendario y estados de cuenta, y convertir lo que encuentres en una lista con fechas."],
-    "find-concert-photos-on-iphone": ["Cómo encontrar tus fotos y videos de conciertos en el iPhone", "Un ejemplo completo: buscar en Fotos por ciudad, mes y concierto, usar el mapa, corregir fechas y ubicaciones que faltan y crear un álbum de esa noche."],
-    "see-past-ticketmaster-orders": ["Cómo ver tus pedidos anteriores en Ticketmaster, AXS, StubHub y SeatGeek", "Un ejemplo completo: dónde guarda cada vendedor los pedidos antiguos, hasta cuándo llegan y qué hacer con las compras como invitado, las transferencias y otros correos electrónicos."],
+    "find-concert-photos-on-iphone": ["Cómo encontrar tus fotos y videos de conciertos en el iPhone", "Un ejemplo completo: buscar en Fotos por ciudad, mes y concierto, usar el mapa, completar las fechas y ubicaciones que faltan y crear un álbum de esa noche."],
+    "see-past-ticketmaster-orders": ["Cómo ver tus pedidos anteriores en Ticketmaster, AXS, StubHub y SeatGeek", "Un ejemplo completo: dónde guarda cada vendedor los pedidos antiguos, hasta cuándo llegan y qué hacer con las compras como invitado, las transferencias y tus otras direcciones de correo."],
     "keep-a-digital-concert-ticket": ["Cómo guardar un boleto digital de concierto como recuerdo", "Un ejemplo completo: una imagen del boleto, boletos vencidos en Wallet, el correo de confirmación en PDF y boletos oficiales de recuerdo."],
     "setlist-to-playlist": ["Cómo convertir el setlist de un concierto en una playlist de Apple Music o Spotify", "Un ejemplo completo: encontrar el setlist correcto, crear la playlist en cualquiera de las dos apps y qué hacer con covers, medleys, canciones inéditas y versiones en vivo."],
   },
-  roundup: ["Las mejores apps para registrar conciertos en iPhone (2026)", "Seis formas de llevar un registro de tus conciertos comparadas en una tabla, incluida la nuestra, y dos apps para encontrar próximos conciertos."],
+  roundup: ["Las mejores apps para registrar conciertos en iPhone (2026)", "Una tabla que compara seis formas de llevar un registro de tus conciertos, incluida la nuestra, y dos apps para encontrar próximos conciertos."],
   /**
    * Guides that have a page in src/app/es/guides/. Adding a guide here is what links it from the
    * index, the sitemap and the other languages. See "Add a translated guide" in README.md.
    * @type {Record<string, { description: string, published: string, updated: string }>}
    */
-  translatedGuides: {},
+  translatedGuides: {
+    "keep-track-of-concerts": { description: "Qué tienes que anotar tú porque nadie más lo registra, qué puedes consultar después, una comparación de cuatro lugares para guardarlo y cómo ponerte al día con años de conciertos que nunca anotaste.", published: "2026-12-28", updated: "2026-12-28" },
+    "find-an-old-concert": { description: "Un ejemplo completo: encontrar la noche exacta de un concierto de Arcade Fire de 2010, distinguir dos noches en el mismo recinto y qué hacer cuando el concierto no aparece en ningún lado.", published: "2026-12-28", updated: "2026-12-28" },
+    "find-a-concert-setlist": { description: "Un ejemplo completo: encontrar el setlist correcto de una de las dos noches de Pearl Jam en Wrigley Field, además del telonero, los sets de festival y los setlists que faltan o están incompletos.", published: "2026-12-28", updated: "2026-12-28" },
+    "import-a-concert-list": { description: "Un ejemplo completo: convertir ocho líneas desordenadas de Notas en una lista que una app pueda leer, resolver las fechas que faltan, exportar bien una hoja de cálculo y revisar el resultado.", published: "2026-12-28", updated: "2026-12-28" },
+    "concert-wrapped": { description: "Un ejemplo completo: reunir nueve conciertos de 2026, contar bien los artistas, los recintos, las ciudades y las millas, y convertir los números en imágenes que puedas publicar.", published: "2026-12-28", updated: "2026-12-28" },
+    "find-your-past-concerts": { description: "Haz una lista con tus correos de boletos, tus cuentas de Ticketmaster y AXS, las fotos del iPhone, el calendario y los estados de cuenta, con las búsquedas exactas y un concierto de Billie Eilish como ejemplo en todos ellos.", published: "2026-12-28", updated: "2026-12-28" },
+    "find-concert-photos-on-iphone": { description: "Un ejemplo completo con dos noches de Coldplay en el Rose Bowl: buscar en Fotos por ciudad, mes y “concierto”, usar el mapa, corregir las fotos sin ubicación y crear un álbum.", published: "2026-12-28", updated: "2026-12-28" },
+    "see-past-ticketmaster-orders": { description: "Dónde guarda cada vendedor de boletos los pedidos antiguos, hasta cuándo llegan y qué hacer cuando falta uno, con un concierto de Olivia Rodrigo de 2024 como ejemplo en los cuatro.", published: "2026-12-28", updated: "2026-12-28" },
+    "keep-a-digital-concert-ticket": { description: "Un ejemplo completo con The Strokes en Red Rocks: conseguir una imagen de un boleto móvil, encontrar boletos vencidos en Apple Wallet, guardar el correo como PDF y boletos oficiales de recuerdo.", published: "2026-12-28", updated: "2026-12-28" },
+    "setlist-to-playlist": { description: "Un ejemplo completo con 35 canciones de un concierto de Paul McCartney: encontrar el setlist correcto, crear la playlist en Apple Music o Spotify y qué hacer con covers, medleys y versiones en vivo.", published: "2026-12-28", updated: "2026-12-28" },
+  },
 };
