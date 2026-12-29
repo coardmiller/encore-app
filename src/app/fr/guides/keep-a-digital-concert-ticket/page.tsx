@@ -19,7 +19,7 @@ export default function Page() {
       <li><strong>SeatGeek et StubHub.</strong> Si le billet a été envoyé par transfert mobile, ouvrez-le dans l’app où il a été envoyé, comme Ticketmaster ou AXS. SeatGeek indique que les lieux débloquent souvent ces billets 24 à 48 heures avant l’événement.</li>
       <li><strong>Un billet PDF.</strong> Gardez le fichier. Sur StubHub, allez dans « Orders » et sélectionnez <Out href="https://support.stubhub.com/articles/61000276809-access-and-download-etickets">Get tickets</Out> (obtenir les billets). Sur le site web de Ticketmaster, un bouton « Print » (imprimer) apparaît pour les billets à imprimer chez soi.</li>
     </ul>
-    <p>Ne publiez pas l’image avant le concert. Un billet PDF fonctionne pour la première personne dont le billet est scanné. Si vous partagez l’image, recadrez-la pour retirer le code-barres et le numéro de commande.</p>
+    <p>Ne publiez pas l’image avant le concert. Un billet PDF n’est accepté que pour la première personne qui le fait scanner. Si vous partagez l’image, recadrez-la pour retirer le code-barres et le numéro de commande.</p>
 
     <h2>2. Retrouvez-le ensuite dans l’app Cartes</h2>
     <p>Red Rocks indique que ses billets arrivent dans l’app Red Rocks ou AXS, donc le billet pour The Strokes n’a peut-être jamais été dans l’app Cartes d’Apple. Pour un billet que vous y avez ajouté, venant de Ticketmaster par exemple, regardez dans la liste des cartes expirées. Cartes y place certains billets d’événements <Out href="https://support.apple.com/en-us/102544">après leur expiration</Out>, et ils n’apparaissent alors plus dans la présentation principale.</p>
@@ -46,7 +46,7 @@ export default function Page() {
     <p>La page d’Apple s’arrête à Imprimer. Les deux dernières étapes viennent des <Out href="https://www.adobe.com/acrobat/hub/how-to-convert-email-to-pdf.html">instructions d’Adobe</Out> pour Mail, et les écrans peuvent être un peu différents sur votre version d’iOS.</p>
     <p>Sur un Mac, ouvrez l’e-mail, choisissez Fichier, puis Imprimer, puis <Out href="https://support.apple.com/guide/mac-help/save-a-document-as-a-pdf-on-mac-mchlp1531/mac">Enregistrer au format PDF</Out> dans le menu PDF. Vous pouvez aussi nommer le fichier à ce moment-là. Commencez par la date :</p>
     <p><code>2026-07-22 The Strokes, Red Rocks.pdf</code></p>
-    <p>Si vous n’avez plus l’e-mail, connectez-vous chez le vendeur et faites une capture d’écran de la commande. Pour savoir où chacun garde les anciennes commandes, voyez <a href={asset(localHref("fr", "guides/see-past-ticketmaster-orders/"))}>comment voir vos anciennes commandes sur Ticketmaster, AXS, StubHub et SeatGeek</a>.</p>
+    <p>Si vous n’avez plus l’e-mail, connectez-vous chez le vendeur et faites une capture d’écran de la commande. Pour savoir où chacun garde les anciennes commandes, voyez le guide « <a href={asset(localHref("fr", "guides/see-past-ticketmaster-orders/"))}>Comment voir vos anciennes commandes sur Ticketmaster, AXS, StubHub et SeatGeek</a> ».</p>
 
     <h2>4. Achetez un billet souvenir imprimé, s’il y en a un</h2>
     <p>Red Rocks en propose un officiel pour certains concerts, à commander avec les billets. Le <Out href="https://www.redrocksonline.com/collector-tickets/">Collector Ticket</Out> (billet de collection) est imprimé sur du papier de billetterie, avec le nom de la tête d’affiche ainsi que la date et l’heure de l’événement. En 2026, il coûtait 10 $ de plus par billet.</p>
@@ -64,6 +64,6 @@ export default function Page() {
 
     <h2>5. Gardez-le avec le reste de la soirée</h2>
     <p>Pour The Strokes, vous auriez à la fin une photo du billet et un PDF de l’e-mail. Mettez-les dans un même dossier, ou imprimez l’image. Si vous avez le billet souvenir d’un autre concert, gardez-le avec l’image de ce concert-là. Notez aussi avec qui vous étiez, car rien de tout cela ne vous le dira.</p>
-    <p>Shows peut créer un concert à partir de la capture d’écran d’un billet. La date, le lieu, vos photos et vos notes sont ensuite gardés ensemble. Pour les photos que vous avez prises ce soir-là, voyez <a href={asset(localHref("fr", "guides/find-concert-photos-on-iphone/"))}>comment retrouver vos photos et vidéos de concert sur iPhone</a>.</p>
+    <p>Shows peut créer un concert à partir de la capture d’écran d’un billet. La date, le lieu, vos photos et vos notes sont ensuite gardés ensemble. Pour les photos que vous avez prises ce soir-là, voyez le guide « <a href={asset(localHref("fr", "guides/find-concert-photos-on-iphone/"))}>Comment retrouver vos photos et vidéos de concert sur iPhone</a> ».</p>
   </TranslatedGuide>;
 }

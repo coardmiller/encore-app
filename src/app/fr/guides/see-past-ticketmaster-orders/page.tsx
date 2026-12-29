@@ -8,7 +8,7 @@ const Out = ({ href, children }: { href: string; children: React.ReactNode }) =>
 
 export default function Page() {
   return <TranslatedGuide lang="fr" slug="see-past-ticketmaster-orders" lead="Connectez-vous avec l’adresse e-mail utilisée pour acheter le billet, puis ouvrez « My Tickets » (mes billets) sur Ticketmaster, « Orders » (commandes) sur AXS, l’onglet « Past » (passées) sous « Orders » sur StubHub, ou l’onglet « History » (historique) sur SeatGeek. L’exemple est Olivia Rodrigo au United Center de Chicago, le mardi 19 mars 2024.">
-    <p>Imaginons que vous savez que vous y étiez, sans vous rappeler qui vous a vendu le billet. Les billets de la tournée ont d’abord été mis en vente <Out href="https://www.nbcchicago.com/news/local/olivia-rodrigo-chicago-united-center-2024-guts-world-tour-dates/3227288/">sur Ticketmaster</Out> en septembre 2023, donc commencez par là. Si vous avez acheté à quelqu’un qui revendait son billet, la commande est sur le site où vous avez payé.</p>
+    <p>Imaginons que vous sachiez que vous y étiez, sans vous rappeler qui vous a vendu le billet. Les billets de la tournée ont d’abord été mis en vente <Out href="https://www.nbcchicago.com/news/local/olivia-rodrigo-chicago-united-center-2024-guts-world-tour-dates/3227288/">sur Ticketmaster</Out> en septembre 2023, donc commencez par là. Si vous avez acheté à quelqu’un qui revendait son billet, la commande est sur le site où vous avez payé.</p>
     <p>Les étapes ci-dessous viennent des pages d’aide américaines de chaque entreprise, consultées en décembre 2026.</p>
     <div className="table-wrap"><table className="wide">
       <thead><tr><th>Vendeur</th><th>Où regarder</th><th>Jusqu’où cela remonte, selon ses pages d’aide</th></tr></thead>
@@ -28,7 +28,7 @@ export default function Page() {
       <li>Faites une capture d’écran de la commande. Elle contient les détails dont vous avez besoin, et le <Out href="https://help.ticketmaster.com/hc/en-us/articles/9757577622417-How-do-I-find-my-receipt-or-order-confirmation-number">reçu</Out> d’un concert aussi ancien n’est plus disponible.</li>
     </ol>
     <p>Pour un concert récent, vous pouvez encore obtenir le reçu. Sur le site web, ouvrez la commande et cliquez sur « View Order Receipt » (voir le reçu) sous « Your Order » (votre commande). L’app n’affiche pas les reçus.</p>
-    <p>Si le total de la commande est de 0 $, le billet vous a été transféré. Ticketmaster n’affiche pas de prix parce que vous ne l’avez pas acheté chez eux. Si vous avez payé un site de revente, il y a une deuxième commande sur ce site. Comptez les deux comme un seul concert.</p>
+    <p>Si le total de la commande est de 0 $, le billet vous a été transféré. Ticketmaster n’affiche pas de prix parce que vous ne l’avez pas acheté chez lui. Si vous avez payé sur un site de revente, il y a une deuxième commande sur ce site. Comptez les deux comme un seul concert.</p>
 
     <h2>2. AXS</h2>
     <p>Ce concert n’a pas été vendu par AXS, donc un compte AXS vide ne vous apprend rien sur le 19 mars. Pour un lieu qui vend par AXS :</p>
@@ -69,12 +69,12 @@ export default function Page() {
       <li><strong>Pensez au pays du concert.</strong> Pour un concert en dehors des États-Unis et du Canada, Ticketmaster vous renvoie vers <Out href="https://help.ticketmaster.com/hc/en-us/articles/9750859910673-How-do-I-find-help-with-international-events-and-orders">le site du pays concerné</Out>.</li>
       <li><strong>Contactez le vendeur.</strong> Donnez-lui la date, le lieu, l’adresse e-mail que vous pensez avoir utilisée et le débit qui figure sur votre relevé.</li>
     </ol>
-    <p>Si tous les comptes sont vides, vos photos et votre calendrier ont peut-être gardé une trace de la soirée. Cette recherche est expliquée dans <a href={asset(localHref("fr", "guides/find-your-past-concerts/"))}>comment savoir à quels concerts vous êtes allé</a>.</p>
+    <p>Si tous les comptes sont vides, vos photos et votre calendrier ont peut-être gardé une trace de la soirée. Cette recherche est expliquée dans le guide « <a href={asset(localHref("fr", "guides/find-your-past-concerts/"))}>Comment savoir à quels concerts vous êtes allé</a> ».</p>
 
     <h2>6. Notez ce que vous avez trouvé</h2>
     <p>Copiez le concert pendant que le compte est ouvert :</p>
     <p><code>Olivia Rodrigo, 2024-03-19, United Center, Chicago</code></p>
     <p>Ajoutez la section, le rang et la place si vous voulez les garder. Une commande montre qu’un billet a été acheté, donc laissez de côté les concerts dont vous avez revendu le billet ou que vous avez manqués.</p>
-    <p>Dans Shows, vous pouvez coller une liste de lignes comme celle-ci sous Réglages, Importer des concerts, Notes, ou créer un concert à partir de la capture d’écran d’un billet. Le format est expliqué dans <a href={asset(localHref("fr", "guides/import-a-concert-list/"))}>comment transférer une liste de concerts de Notes ou d’une feuille de calcul vers une app de concerts</a>.</p>
+    <p>Dans Shows, vous pouvez coller une liste de lignes comme celle-ci dans Réglages, Importer des concerts, Notes, ou créer un concert à partir de la capture d’écran d’un billet. Le format est expliqué dans le guide « <a href={asset(localHref("fr", "guides/import-a-concert-list/"))}>Comment transférer une liste de concerts de Notes ou d’une feuille de calcul vers une app de concerts</a> ».</p>
   </TranslatedGuide>;
 }
