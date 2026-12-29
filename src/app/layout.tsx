@@ -12,6 +12,7 @@ export const metadata: Metadata = {
   title,
   description,
   alternates: { canonical: "./" },
+  verification: { google: "n--ozv0YJM7izGPcf89vxz7VgJSUz6w_tWYIHoi-48Q" },
   keywords: ["concert tracker", "concert diary", "concert journal", "gig tracker", "gig diary", "setlist", "concert log", "live music journal", "concert history"],
   openGraph: { title, description, url: SITE_URL + "/", siteName: "Shows", images: [{ url: "app-icon.png", width: 1024, height: 1024, alt: "Shows app icon" }], type: "website" },
   twitter: { card: "summary", title, description, images: ["app-icon.png"] },
