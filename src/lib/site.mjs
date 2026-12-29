@@ -14,5 +14,5 @@ export const appStoreUrl = (ct) => `https://apps.apple.com/app/apple-store/id${A
 export const APP_STORE_URL = appStoreUrl(PAGE_CT.home);
 export const SUPPORT_EMAIL = "coard@freespaceapps.com";
 export const asset = (path) => `${BASE_PATH}${path}`;
-// "2026-12-28" as "December 28, 2026".
-export const longDate = (iso) => new Date(iso).toLocaleDateString("en-US", { dateStyle: "long", timeZone: "UTC" });
+// "2026-12-28" as "December 28, 2026", or the same date the way another language writes it.
+export const longDate = (iso, locale = "en-US") => new Date(iso).toLocaleDateString(locale, { dateStyle: "long", timeZone: "UTC" });

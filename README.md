@@ -5,17 +5,17 @@ Static Next.js export deployed on Vercel (project `encore-concerts`) at https://
 
 Adapted from the FishLogger website. Legal and support text mirrors `docs/launch/` in the Encore app repo.
 Screenshots are native simulator captures using the app's sample concerts. The gallery row (`public/gallery/`) is the App Store screenshot set, frames 2 to 7; replace both when the store set changes.
-Shows went live on December 1, 2026 (`APP_STORE_LIVE = true` in `src/lib/site.mjs`). The download button is Apple's own badge file in `public/badges/`, unmodified; do not redraw it. The banner at the top of the page in Safari on iPhone is Apple's Smart App Banner, switched on by the `apple-itunes-app` tag in `src/app/layout.tsx`.
+Shows went live on December 1, 2026 (`APP_STORE_LIVE = true` in `src/lib/site.mjs`). The download button is Apple's own badge file in `public/badges/`, unmodified; do not redraw it. The banner at the top of the page in Safari on iPhone is Apple's Smart App Banner, switched on by the `apple-itunes-app` tag in `src/components/SiteLayout.tsx`.
 
 ## Search engines and AI assistants (December 11, 2026)
 
 `src/lib/facts.mjs` is the one place the facts about Shows are written down. The FAQ page, the questions on the home page, the structured data (`src/components/JsonLd.tsx`) and `/llms.txt` and `/llms-full.txt` (`src/lib/llms.mjs`) are all built from it, so change a fact there and nowhere else. Keep it true to the app and to `src/lib/legal.json`, and keep prices out of it: they are shown in the app.
 
-The App Store rating in the structured data is read from Apple when the site is built and left out if that fails. `robots.txt` names the AI crawlers and allows them. Guides live in `src/app/guides/`; what they say about other products was checked against those products' own pages on December 11, 2026, and should be rechecked before it is extended.
+The App Store rating in the structured data is read from Apple when the site is built and left out if that fails. `robots.txt` names the AI crawlers and allows them. Guides live in `src/app/(en)/guides/`; what they say about other products was checked against those products' own pages on December 11, 2026, and should be rechecked before it is extended.
 
 ## Guide list, download names and IndexNow (December 28, 2026)
 
-`src/lib/guides.mjs` is the list of guides: title, descriptions, the date each one was published and last updated, and its App Store campaign name. The guide pages, the guides index, the sitemap, the structured data and `/llms.txt` read from it. To add a guide, add it there and make its page in `src/app/guides/<slug>/`. When a guide changes, change its `updated` date. When the home page, FAQ, guides index or support page changes, change `SITE_UPDATED` in `src/lib/site.mjs`. The privacy and terms dates are in `effective.ts` beside each page.
+`src/lib/guides.mjs` is the list of guides: title, descriptions, the date each one was published and last updated, and its App Store campaign name. The guide pages, the guides index, the sitemap, the structured data and `/llms.txt` read from it. To add a guide, add it there and make its page in `src/app/(en)/guides/<slug>/`. When a guide changes, change its `updated` date. When the home page, FAQ, guides index or support page changes, change `SITE_UPDATED` in `src/lib/site.mjs`. The privacy and terms dates are in `effective.ts` beside each page.
 
 `src/lib/roundup.mjs` holds the title, dates, app list and questions for the page comparing concert tracker apps, `/best-concert-tracker-apps/`. Its prices and facts about other apps were checked on its `updated` date. Check them all again before changing that date, and at least every three months.
 
@@ -23,4 +23,44 @@ Each page's App Store link has its own campaign name (`ct`), so App Store Connec
 
 IndexNow tells Bing, and the engines that use Bing's index, about new and changed pages. `public/c9a39866f0c14f2878632e42eaf8f429.txt` is the key that proves the site is ours. It is public by design; keep it in place. After a deploy is live, run `npm run build && npm run indexnow`. To send only some pages, run `npm run indexnow -- --urls <url> <url>`. Add `--dry-run` to see what would be sent without sending it. The script sends nothing if the key file is not live yet.
 
-`npm test` checks the built sitemap, so run `npm run build` first.
+`npm test` checks the built pages, so run `npm run build` first.
+
+## Languages (December 28, 2026)
+
+The site is in English, Spanish, French, German and Japanese. English keeps its addresses. The others are under `/es/`, `/fr/`, `/de/` and `/ja/` with the same paths. The home page, the questions, the guides index and support are in every language. Privacy, terms and the app comparison are only in English. Nobody is redirected by browser language; the links are in the footer.
+
+- **Words.** One file per language: `src/lib/i18n/es.mjs`, `fr.mjs`, `de.mjs`, `ja.mjs`. `en.mjs` has the English home page, menus and labels; the English questions are in `facts.mjs`, guides in `guides.mjs` and support in `legal.json`. When English changes, change the same text in the four files. The questions stay in the English order.
+- **Wording.** App terms and the tagline follow the app's String Catalog and App Store pages. Spanish is Latin American (the app's `es-419`), with tú. German uses du, French vous, Japanese です/ます. Apple's names, such as Einstellungen or Fototeca, are Apple's own translations.
+- **Pages.** Each language has its own root layout, so `<html lang>` is right in the static file: `src/app/(en)/` for English and `src/app/<language>/` for the rest. There is no shared `src/app/layout.tsx`; the layouts are made from `src/components/SiteLayout.tsx`, and the 404 page is `src/app/global-not-found.tsx`.
+- **hreflang, the footer row and the sitemap** come from `languagesOf()` in `src/lib/i18n/index.mjs`, so a page never points to a translation that does not exist.
+- **App Store links** end in the language: `website-de`, `web-faq-de`, `website-banner-de`. With an assistant's name that is `web-faq-de-chatgpt`.
+- **Pictures.** `public/product/<language>/` and `public/gallery/<language>/` are the app and store screenshots in that language. The badges are Apple's own translated files.
+
+### Add a translated guide
+
+The example is the German version of `find-an-old-concert`.
+
+1. Make `src/app/de/guides/find-an-old-concert/page.tsx`:
+
+   ```tsx
+   import { guideMetadata, TranslatedGuide } from "@/components/TranslatedPages";
+   import { localHref } from "@/lib/i18n/index.mjs";
+   import { asset } from "@/lib/site.mjs";
+
+   export const metadata = guideMetadata("de", "find-an-old-concert");
+
+   export default function Page() {
+     return <TranslatedGuide lang="de" slug="find-an-old-concert" lead="...">
+       <h2>...</h2>
+       <p>... <a href={asset(localHref("de", "guides/find-a-concert-setlist/"))}>...</a></p>
+     </TranslatedGuide>;
+   }
+   ```
+
+2. Add it to `translatedGuides` in `src/lib/i18n/de.mjs`:
+
+   ```js
+   "find-an-old-concert": { description: "...", published: "2026-12-29", updated: "2026-12-29" },
+   ```
+
+The title and the index summary are already in `guides` in the same file; the title there is also the page's title. The index then links to the German page without "(Englisch)", and the hreflang tags, footer rows, sitemap and IndexNow follow. Use `localHref` for links to other guides: it gives the translation when there is one and the English page until then.

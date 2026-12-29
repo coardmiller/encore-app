@@ -2,9 +2,11 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { AI_SOURCES, CT_MAX, aiSource, campaignName } from "../src/lib/campaign.mjs";
 import { GUIDES } from "../src/lib/guides.mjs";
+import { LANGS, campaign } from "../src/lib/i18n/index.mjs";
 import { APP_STORE_URL, PAGE_CT, appStoreUrl } from "../src/lib/site.mjs";
 
-const pages = [...Object.values(PAGE_CT), ...GUIDES.map((g) => g.ct)];
+const english = [...Object.values(PAGE_CT), ...GUIDES.map((g) => g.ct), "website-banner"];
+const pages = LANGS.flatMap((lang) => english.map((ct) => campaign(lang, ct)));
 
 test("campaignName adds the assistant to the page's name", () => {
   assert.equal(campaignName("web-faq", "chatgpt"), "web-faq-chatgpt");
@@ -24,7 +26,7 @@ test("every page's name is unique and every final name is a valid ct", () => {
   for (const page of pages) for (const source of [undefined, ...AI_SOURCES]) {
     const ct = campaignName(page, source);
     assert.equal(ct, source ? `${page}-${source}` : page);
-    assert.match(ct, /^[a-z0-9-]{1,40}$/);
+    assert.match(ct, /^[a-z0-9-]{1,39}$/);
   }
 });
 
@@ -36,6 +38,12 @@ test("aiSource reads utm_source first, then the referrer's host", () => {
     assert.equal(aiSource("", `https://${host}/`), name);
   for (const other of ["", "https://www.google.com/", "https://notclaude.ai/", "https://claude.ai.example.com/"])
     assert.equal(aiSource("", other), undefined);
+});
+
+test("a translated page's name ends with its language", () => {
+  assert.equal(campaign("en", "web-faq"), "web-faq");
+  assert.equal(campaign("de", "web-faq"), "web-faq-de");
+  assert.equal(campaignName(campaign("ja", "website"), "perplexity"), "website-ja-perplexity");
 });
 
 test("appStoreUrl carries the ct and the plain link stays on website", () => {
