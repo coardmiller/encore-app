@@ -33,7 +33,7 @@ export default function Page() {
     <div className="table-wrap"><table className="wide">
       <thead><tr><th></th><th>Notes or a spreadsheet</th><th>setlist.fm</th><th>Concert Archives</th><th>Shows</th></tr></thead>
       <tbody>
-        <tr><th>Cost</th><td>Free</td><td>Free</td><td>Free, with paid tiers</td><td>Free to download; Pro to keep adding</td></tr>
+        <tr><th>Cost</th><td>Free</td><td>Free</td><td>Free, with paid tiers</td><td>Free to download; Pro to use it</td></tr>
         <tr><th>Setlists</th><td>Typed by you</td><td>Yes, it is the source</td><td>Yes</td><td>Brought in from setlist.fm</td></tr>
         <tr><th>Your photos</th><td>Kept elsewhere</td><td>No</td><td>Yes</td><td>Yes, with videos</td></tr>
         <tr><th>Stats</th><td>Only what you build</td><td>Yes</td><td>Yes</td><td>Yes, with a map and a year in review</td></tr>

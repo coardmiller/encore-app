@@ -35,7 +35,7 @@ export async function AppJsonLd() {
         applicationCategory: "MusicApplication", operatingSystem: "iOS 26.0 or later", availableOnDevice: "iPhone", inLanguage: "en",
         installUrl: APP_STORE_URL, downloadUrl: APP_STORE_URL, sameAs: [`https://apps.apple.com/app/id${APP_ID}`],
         featureList: FEATURES, author: maker, datePublished: "2026-12-01",
-        offers: { "@type": "Offer", price: 0, priceCurrency: "USD", description: "Free to download. Shows Pro (monthly, annual or lifetime) is needed to keep adding concerts." },
+        offers: { "@type": "Offer", price: 0, priceCurrency: "USD", description: "Free to download. Shows Pro (monthly, annual or lifetime) is needed to use it." },
         aggregateRating: await rating(),
       },
     ],

@@ -81,6 +81,6 @@ export default function Page() {
 
     <h2>Doing it in Shows</h2>
     <p>Paste the finished list into Shows: go to Settings, then Import concerts, then Notes. You check each concert before it is saved. The format, and what to do with a line that has only a month or a year, is in <a href={asset("/guides/import-a-concert-list/")}>how to move a concert list from Notes or a spreadsheet into a concert app</a>.</p>
-    <p>For a concert you found as a photo or a ticket screenshot, you can start from that picture instead of typing. You need Shows Pro to add more concerts than your free allowance.</p>
+    <p>For a concert you found as a photo or a ticket screenshot, you can start from that picture instead of typing. You need Shows Pro to use the app.</p>
   </ReadingPage>;
 }

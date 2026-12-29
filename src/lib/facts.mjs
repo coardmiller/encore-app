@@ -7,7 +7,7 @@ export const SUMMARY = "Shows is a concert tracker for iPhone. You save each con
 
 export const FAQ = [
   ["What is Shows?", "Shows is a concert tracker and concert journal for iPhone. You add each concert you have been to, and it keeps the date, the venue, the setlist, your photos and videos, your notes and who you went with in one place. From those concerts it builds stats, a map and a year in review."],
-  ["How much does Shows cost?", "Shows is free to download. Shows Pro is needed to keep adding concerts, and it comes as a monthly subscription, an annual subscription or a one-time lifetime purchase. Current prices and any free trial you are eligible for are shown in the app before you buy."],
+  ["How much does Shows cost?", "Shows is free to download. Shows Pro is needed to use it, and it comes as a monthly subscription, an annual subscription or a one-time lifetime purchase. Current prices and any free trial you are eligible for are shown in the app before you buy."],
   ["Do I need an account?", "No. Shows works without signing up for anything. Your concerts are saved on your iPhone and sync through your own iCloud when iCloud sync is on."],
   ["Can I add concerts from years ago?", "Yes. Type who you saw, where and when, for example the artist, the year and the city, and Shows looks for the concert and its setlist. If it is not found you can enter the details yourself. You can also start from a photo or a ticket screenshot from that night."],
   ["Where do the setlists come from?", "Setlists come from setlist.fm when one is available for that concert, and you can add or change songs yourself. Coverage varies, so some concerts have no setlist to bring in."],

@@ -34,7 +34,7 @@ export default function Page() {
     <p>Make your own copy before you change anything. Create a playlist as in step 3, then touch and hold the artist’s playlist, tap Add to a Playlist and choose yours. A copy is also safer to keep: if an artist deletes a Set List, Apple removes it from listeners’ libraries.</p>
 
     <h2>3. Build it in Apple Music</h2>
-    <p>These are <Out href="https://support.apple.com/guide/iphone/create-edit-and-delete-playlists-iph21addc265/ios">Apple’s steps</Out> for iPhone on iOS 27:</p>
+    <p>These are <Out href="https://support.apple.com/guide/iphone/create-edit-and-delete-playlists-iph21addc265/ios">Apple’s steps</Out> for iPhone on iOS 27. Adding songs from the Apple Music catalog <Out href="https://support.apple.com/en-us/118288">needs a subscription</Out>.</p>
     <ol>
       <li>In the Music app, tap Playlists, tap the New Playlist button, then tap Create New Playlist.</li>
       <li>Type a title with the date in it: <code>Paul McCartney, Pittsburgh, 2025-11-11</code>.</li>
@@ -66,7 +66,7 @@ export default function Page() {
     </ul>
 
     <h2>6. Live or studio versions</h2>
-    <p>Studio versions are easier to find and will cover nearly everything. For something closer to the concert, search the title with the word “live”. Apple Music has McCartney’s <em>Good Evening New York City</em>, recorded at Citi Field in 2009, with live versions of Drive My Car, Got to Get You Into My Life, Let Me Roll It, Blackbird, Jet, Band on the Run, Let It Be, Live and Let Die and Hey Jude.</p>
+    <p>Studio versions are easier to find and will cover nearly everything. For something closer to the concert, search the title with the word “live”. On Apple Music, McCartney’s <em>Good Evening New York City</em>, recorded at Citi Field in 2009, has live versions of many of these songs, including Drive My Car, Got to Get You Into My Life, Let Me Roll It, Blackbird, Jet, Band on the Run, Let It Be, Live and Let Die and Hey Jude.</p>
     <p>Those are from a different night with a different crowd. For your own concert, you would need the artist to have released a recording of it. Mixing live and studio tracks also means the applause comes and goes, so you may prefer to make two playlists.</p>
 
     <h2>7. Check it and keep it</h2>

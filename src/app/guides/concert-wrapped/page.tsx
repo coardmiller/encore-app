@@ -69,7 +69,7 @@ export default function Page() {
     <p>Export as PNG, and read every date against your list once more before you post.</p>
 
     <h2>4. Make them in Shows</h2>
-    <p>Shows builds the pages from the concerts saved in it. It needs at least three from 2026, and the year in review is offered from December 1 to January 31. You need Shows Pro to add more concerts after your free allowance.</p>
+    <p>Shows builds the pages from the concerts saved in it. It needs at least three from 2026, and the year in review is offered from December 1 to January 31. You need Shows Pro to use the app.</p>
     <ol>
       <li>Get the list in. Go to Settings, then Import concerts, and paste it. The format is covered in <a href={asset("/guides/import-a-concert-list/")}>how to move a concert list from Notes or a spreadsheet into a concert app</a>.</li>
       <li>To include miles, add your home ZIP code in Settings. Shows measures one way in a straight line from there.</li>

@@ -21,7 +21,7 @@ export default function Page() {
       <thead><tr><th>Seller</th><th>Where to look</th><th>How far back, according to its help pages</th></tr></thead>
       <tbody>
         <tr><th>Ticketmaster</th><td>My Tickets</td><td>Does not say. Receipts stop 90 days after the event.</td></tr>
-        <tr><th>AXS</th><td>Orders, on AXS.com</td><td>“All your ticket transactions”</td></tr>
+        <tr><th>AXS</th><td>Orders, on AXS.com</td><td>Does not give a limit</td></tr>
         <tr><th>StubHub</th><td>Orders, then Past</td><td>12 months</td></tr>
         <tr><th>SeatGeek</th><td>History</td><td>Does not say</td></tr>
       </tbody>
@@ -35,7 +35,7 @@ export default function Page() {
       <li>Take a screenshot of the order. It has the details you want, and the <Out href="https://help.ticketmaster.com/hc/en-us/articles/9757577622417-How-do-I-find-my-receipt-or-order-confirmation-number">receipt</Out> for a concert this old is no longer available.</li>
     </ol>
     <p>For a recent concert you can still get the receipt. On the website, open the order and click View Order Receipt under Your Order. The app does not show receipts.</p>
-    <p>If the order total is $0, the ticket was transferred to you. Ticketmaster shows no price because you paid someone else, which means there may be a second order on StubHub, SeatGeek or another site. Count the two as one concert.</p>
+    <p>If the order total is $0, the ticket was transferred to you. Ticketmaster shows no price because you did not buy it there. If you paid a reseller, there is a second order there. Count the two as one concert.</p>
 
     <h2>2. AXS</h2>
     <p>This concert was not sold through AXS, so an empty AXS account tells you nothing about March 19. For a venue that sells through AXS:</p>
@@ -53,7 +53,7 @@ export default function Page() {
     <p>StubHub says this covers the last 12 months. A March 2024 order is too old, so for the example go to your email and search <code>StubHub Olivia Rodrigo</code>.</p>
     <p>Two other things hide a StubHub order:</p>
     <ul>
-      <li><strong>You checked out as a guest.</strong> Guest orders do not appear in a registered account, even one with the same email address. Sign out, choose Sign In (Profile in the app), then “<Out href="https://support.stubhub.com/articles/61000276840-log-in-as-a-guest-with-your-access-code">Guest purchase? Find your order</Out>”. You need your email address, your phone number and the 6-digit access code from the confirmation email. StubHub does not say how long a guest order stays there.</li>
+      <li><strong>You checked out as a guest.</strong> Guest orders do not appear in a registered account, even one with the same email address, and StubHub says its past-orders view is “not available for guest users”. To look up a guest order, sign out, choose Sign In (Profile in the app), then “<Out href="https://support.stubhub.com/articles/61000276840-log-in-as-a-guest-with-your-access-code">Guest purchase? Find your order</Out>”. You need your email address, your phone number and the 6-digit access code from the confirmation email. StubHub does not say how long a guest order stays there.</li>
       <li><strong>You used Sign in with Apple.</strong> The website and the app used to make separate accounts for the same person. Signing in with Apple now opens the app’s account. To reach the website’s one, find an old order email, copy the address it was sent to, which ends in <code>@privaterelay.appleid.com</code>, and <Out href="https://support.stubhub.com/articles/61000310244-can-t-find-your-tickets-using-sign-in-with-apple">sign in with that address</Out>.</li>
     </ul>
 
@@ -69,11 +69,11 @@ export default function Page() {
     <p>Work through these in order:</p>
     <ol>
       <li><strong>Try your other email addresses.</strong> Search each inbox for the artist’s name. When you find a confirmation, look at the address it was sent to and sign in with that one. Ticketmaster’s emails have a View Your Tickets button that <Out href="https://help.ticketmaster.com/hc/en-us/articles/9606198059409-What-should-I-do-if-I-can-t-find-my-order-in-my-account">leads to the right account</Out>. Sign out first.</li>
-      <li><strong>Do not change the email on your account to fix it.</strong> On SeatGeek, a new account email <Out href="https://support.seatgeek.com/hc/en-us/articles/4410337073555-How-do-I-update-my-SeatGeek-account-email">does not move past orders</Out>. Its support team has to update the order. AXS will also change the address on an order if you ask through its support form.</li>
+      <li><strong>Check for a mistyped address.</strong> On SeatGeek, changing your account email <Out href="https://support.seatgeek.com/hc/en-us/articles/4410337073555-How-do-I-update-my-SeatGeek-account-email">does not move past orders</Out>. If you mistyped your address on Ticketmaster, its <Out href="https://help.ticketmaster.com/hc/en-us/articles/9606198059409-What-should-I-do-if-I-can-t-find-my-order-in-my-account">help page</Out> says to correct it under Profile Details on the desktop site.</li>
       <li><strong>Look for a transfer.</strong> If a friend sent you the ticket, the order is in their account. Yours has the ticket if you accepted it. Search your email for <code>transfer</code> with the artist’s name.</li>
       <li><strong>Ask whoever bought it.</strong> If your friend kept all the tickets on their phone, you have no order anywhere. Ask them to open theirs and send you a screenshot.</li>
       <li><strong>Check your bank or card statement.</strong> For the example, look from September 2023 to March 2024. The charge gives you the seller’s name and the day you paid. A pending charge that later disappeared may be a purchase that never went through.</li>
-      <li><strong>Think about where the concert was.</strong> For an order outside the United States and Canada, Ticketmaster sends you to <Out href="https://help.ticketmaster.com/hc/en-us/articles/9750859910673-How-do-I-find-help-with-international-events-and-orders">that country’s site</Out>.</li>
+      <li><strong>Think about where the concert was.</strong> For a concert outside the United States and Canada, Ticketmaster sends you to <Out href="https://help.ticketmaster.com/hc/en-us/articles/9750859910673-How-do-I-find-help-with-international-events-and-orders">that country’s site</Out>.</li>
       <li><strong>Contact the seller.</strong> Give them the date, the venue, the email address you think you used and the charge from your statement.</li>
     </ol>
     <p>If every account is empty, your photos and calendar may still have the night. That search is covered in <a href={asset("/guides/find-your-past-concerts/")}>how to find out which concerts you’ve been to</a>.</p>

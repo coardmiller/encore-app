@@ -44,7 +44,7 @@ export default function Home() {
           <h1 id="hero-title">Never forget<br/><span>a show.</span></h1>
           <p className="hero-description">Save the photos, videos, setlist and memories from each concert. See who you’ve seen most, and earn a pin for every milestone.</p>
           <Download/>
-          <p className="hero-disclosure">Free to download. Shows Pro is needed to keep adding concerts.</p>
+          <p className="hero-disclosure">Free to download. Shows Pro is needed to use it.</p>
         </div>
         <figure className="phone-composition" aria-label="Concert stats and a saved concert on two iPhones">
           <div className="phone-stage ss-stage" data-theme="dark" data-fidelity="realistic">
@@ -77,7 +77,7 @@ export default function Home() {
         <div><h3>iCloud sync</h3><p>Your concerts sync through your own iCloud.</p></div>
         <div><h3>Backup export</h3><p>Export your journal whenever you want.</p></div>
       </section>
-      <section className="journal-close section-wrap" aria-label="Get Shows"><img src={asset("/app-icon.png")} width="112" height="112" alt=""/><h2>Start with the last concert you saw.</h2><Download/><p>Free to download. Shows Pro (monthly, annual or lifetime) is needed to keep adding concerts.{" "}<br/>Current prices and any eligible trial are shown in the app.</p></section>
+      <section className="journal-close section-wrap" aria-label="Get Shows"><img src={asset("/app-icon.png")} width="112" height="112" alt=""/><h2>Start with the last concert you saw.</h2><Download/><p>Free to download. Shows Pro (monthly, annual or lifetime) is needed to use it.{" "}<br/>Current prices and any eligible trial are shown in the app.</p></section>
       <section className="journal-questions section-wrap" aria-labelledby="questions-title">
         <h2 id="questions-title">Questions</h2>
         <dl>{(FAQ as string[][]).filter(([q]) => HOME_QUESTIONS.includes(q)).map(([q, a]) => <div key={q}><dt>{q}</dt><dd>{a}</dd></div>)}</dl>

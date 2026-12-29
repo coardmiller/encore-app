@@ -18,7 +18,7 @@ export default function Page() {
     <p>Do the first step before the concert if you can. The help pages for Ticketmaster, AXS and SeatGeek do not say how long a ticket stays on screen once the event is over.</p>
 
     <h2>1. Get a picture of the ticket</h2>
-    <p>Open the ticket on the day, with the artist, date and seat showing. On an iPhone, press the side button and the volume up button at the same time and let go. To trim it, tap the thumbnail and drag the handles.</p>
+    <p>Open the ticket on the day, with the artist, date and seat showing. On an iPhone, press the side button and the volume up button at the same time and let go. To trim it, tap the thumbnail and drag the handles. If the screenshot fills the screen, swipe up, or tap the Selected button and choose an option, to save it to Photos.</p>
     <p>What you can capture depends on who sold it:</p>
     <ul>
       <li><strong>AXS.</strong> The Strokes ticket is an AXS Mobile ID, a QR code in the AXS app that keeps changing. AXS says <Out href="https://support.axs.com/hc/en-us/articles/201086794-Do-I-need-the-AXS-App-to-use-my-AXS-Mobile-ID">screenshots are not available</Out> for these. Photograph the phone with a friend’s phone, or take a screenshot of the order details at AXS.com under Orders.</li>
@@ -29,7 +29,7 @@ export default function Page() {
     <p>Do not post the picture before the concert. A PDF ticket works for whoever is scanned first. Crop out the barcode and the order number if you share it.</p>
 
     <h2>2. Find it in Apple Wallet afterwards</h2>
-    <p>AXS says its Mobile ID tickets can only be opened in the AXS app, so the Strokes ticket may never have been in Wallet. For a ticket you did add, from Ticketmaster for example, look in the list of expired passes. Wallet moves some event tickets there <Out href="https://support.apple.com/en-us/102544">after they expire</Out>, which hides them from the main view.</p>
+    <p>Red Rocks says its tickets arrive in the Red Rocks or AXS app, so the Strokes ticket may never have been in Wallet. For a ticket you did add, from Ticketmaster for example, look in the list of expired passes. Wallet moves some event tickets there <Out href="https://support.apple.com/en-us/102544">after they expire</Out>, which hides them from the main view.</p>
     <ol>
       <li>Open Wallet, tap the More button, then tap Expired.</li>
       <li>Tap the ticket to see it, and take a screenshot.</li>
@@ -56,13 +56,13 @@ export default function Page() {
     <p>If the email is gone, sign in to the seller and take a screenshot of the order. Where each one keeps old orders is in <a href={asset("/guides/see-past-ticketmaster-orders/")}>how to see your past orders on Ticketmaster, AXS, StubHub and SeatGeek</a>.</p>
 
     <h2>4. Buy a printed souvenir ticket, if there is one</h2>
-    <p>Red Rocks has an official one. Its <Out href="https://www.redrocksonline.com/collector-tickets/">Collector Ticket</Out> is printed on ticket stock with the headliner’s name and the date and time of the event. In 2026 it cost an extra $10 per ticket.</p>
+    <p>Red Rocks offers an official one for some shows, ordered with the tickets. The <Out href="https://www.redrocksonline.com/collector-tickets/">Collector Ticket</Out> is printed on ticket stock with the headliner’s name and the date and time of the event. In 2026 it cost an extra $10 per ticket.</p>
     <ol>
       <li>Buy your ticket from the Red Rocks event calendar, which sends you to AXS.</li>
       <li>For the delivery method, select AXS Mobile ID + Collector Ticket.</li>
       <li>Use the AXS Mobile ID to get in. The printed ticket is mailed after the event and can take up to five weeks.</li>
     </ol>
-    <p>You choose it while you are paying, and there is a limited number for each event. The page does not offer a way to add one later. If you went to see The Strokes without ordering one, you can ask at <code>collectorstickets@axs.com</code>, the address Red Rocks gives for questions about these orders.</p>
+    <p>You choose it while you are paying, and there is a limited number for each event. The page does not offer a way to add one later. The Red Rocks page for The Strokes does not mention a Collector Ticket, so do not count on one for that show.</p>
     <p>Elsewhere it depends on the event:</p>
     <ul>
       <li><strong>Ticketmaster UK</strong> sells a <Out href="https://help.ticketmaster.co.uk/hc/en-us/articles/360006346373-What-is-a-Collector-Ticket">Collector Ticket</Out> for some events. It is a card on a lanyard with its own design, and it is also the ticket you get in with. Everyone on the order has to have one, and a lost one is not replaced.</li>
@@ -70,7 +70,7 @@ export default function Page() {
     </ul>
 
     <h2>5. Keep it with the rest of the night</h2>
-    <p>For The Strokes you would finish with a photo of the ticket, a PDF of the email and possibly a printed ticket in the mail. Put the picture and the PDF in one folder, or print the picture and keep it with the souvenir ticket. Add who you went with, since none of these will tell you.</p>
+    <p>For The Strokes you would finish with a photo of the ticket and a PDF of the email. Put them in one folder, or print the picture. If you have a souvenir ticket from another show, keep it with that show’s picture. Add who you went with, since none of these will tell you.</p>
     <p>Shows can start a concert from a ticket screenshot. The date, the venue, your photos and your notes are then kept together. For the pictures you took that night, see <a href={asset("/guides/find-concert-photos-on-iphone/")}>how to find your concert photos and videos on iPhone</a>.</p>
   </ReadingPage>;
 }
