@@ -49,6 +49,24 @@ export const GUIDES = [
     updated: "2026-12-23",
     ct: "web-g-wrapped",
   },
+  {
+    slug: "find-your-past-concerts",
+    title: "How to find out which concerts you've been to",
+    description: "Build a list from your ticket emails, Ticketmaster and AXS accounts, iPhone photos, calendar and bank statements, with the exact searches to type and one Billie Eilish concert followed through all of them.",
+    summary: "A worked example: searching ticket emails, seller accounts, photos, calendar and bank statements for one concert, and turning what you find into a dated list.",
+    published: "2026-12-28",
+    updated: "2026-12-28",
+    ct: "web-g-past-concerts",
+  },
+  {
+    slug: "find-concert-photos-on-iphone",
+    title: "How to find your concert photos and videos on iPhone",
+    description: "A worked example with two Coldplay nights at the Rose Bowl: searching Photos by city, month and “concert”, using the map, fixing photos with no location, and making an album.",
+    summary: "A worked example: searching Photos by city, month and concert, using the map, fixing missing dates and locations, and making an album for the night.",
+    published: "2026-12-28",
+    updated: "2026-12-28",
+    ct: "web-g-photos",
+  },
 ];
 
 export const guidePath = (/** @type {{ slug: string }} */ guide) => `guides/${guide.slug}/`;

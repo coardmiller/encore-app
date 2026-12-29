@@ -54,7 +54,7 @@ export default function Page() {
     <ol>
       <li><strong>List from memory by place.</strong> Go through the cities you have lived in and the venues in each one. A venue is easier to remember a concert by than a year. Write artist and venue only.</li>
       <li><strong>Add the people.</strong> For each friend you used to go with, ask what you saw together. This usually adds concerts you had forgotten.</li>
-      <li><strong>Let your phone add more.</strong> In Photos on iPhone, search <code>concert</code>, then each venue’s city. In your email, search the names of the ticket sellers you have used.</li>
+      <li><strong>Let your phone add more.</strong> In Photos on iPhone, search <code>concert</code>, then each venue’s city. In your email, search the names of the ticket sellers you have used. The exact searches are in <a href={asset("/guides/find-your-past-concerts/")}>how to find out which concerts you’ve been to</a>.</li>
       <li><strong>Now find the dates,</strong> ten concerts at a sitting. The method is in <a href={asset("/guides/find-an-old-concert/")}>how to find the date and setlist of a concert from years ago</a>.</li>
       <li><strong>Leave the gaps in.</strong> A concert with “spring 2009?” for a date still belongs on the list. Mark the guess so you can fix it later.</li>
     </ol>
