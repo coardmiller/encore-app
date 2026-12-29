@@ -46,7 +46,7 @@ export default function Page() {
     <p>StubHubによると、ここで見られるのは過去12か月分です。2024年3月の注文は古すぎるので、例の場合はメールで<code>StubHub Olivia Rodrigo</code>を検索します。</p>
     <p>StubHubの注文が見えない理由は、ほかに2つあります。</p>
     <ul>
-      <li><strong>ゲストとして購入した。</strong>ゲスト購入の注文は、メールアドレスが同じでも、登録済みのアカウントには表示されません。StubHubのヘルプページ（英語）にも、過去の注文の画面は「ゲストの方はご利用いただけません」と書かれています。ゲスト購入の注文を調べるには、サインアウトしてから「Sign In」（サインイン。アプリでは「Profile」（プロフィール））を選び、「<Out href="https://support.stubhub.com/articles/61000276840-log-in-as-a-guest-with-your-access-code">Guest purchase? Find your order</Out>」（ゲスト購入の注文を探す）を選びます。メールアドレス、電話番号、確認メールにある6桁のアクセスコードが必要です。ゲスト購入の注文がいつまで残るかは、StubHubのヘルプに書かれていません。</li>
+      <li><strong>ゲストとして購入した。</strong>ゲスト購入の注文は、メールアドレスが同じでも、登録済みのアカウントには表示されません。StubHubのヘルプページ（英語）には、過去の注文の画面は「ゲストの方はご利用いただけません」と書かれています。ゲスト購入の注文を調べるには、サインアウトしてから「Sign In」（サインイン。アプリでは「Profile」（プロフィール））を選び、「<Out href="https://support.stubhub.com/articles/61000276840-log-in-as-a-guest-with-your-access-code">Guest purchase? Find your order</Out>」（ゲスト購入の注文を探す）を選びます。メールアドレス、電話番号、確認メールにある6桁のアクセスコードが必要です。ゲスト購入の注文がいつまで残るかは、StubHubのヘルプに書かれていません。</li>
       <li><strong>「Appleでサインイン」を使った。</strong>以前は、同じ人でもサイトとアプリで別々のアカウントが作られていました。今は「Appleでサインイン」を使うと、アプリのほうのアカウントが開きます。サイトのほうを開くには、古い注文のメールを探し、送信先になっている、末尾が<code>@privaterelay.appleid.com</code>のアドレスをコピーして、<Out href="https://support.stubhub.com/articles/61000310244-can-t-find-your-tickets-using-sign-in-with-apple">そのアドレスでサインイン</Out>します。</li>
     </ul>
 

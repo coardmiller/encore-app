@@ -132,7 +132,7 @@ export default {
    * @type {Record<string, { description: string, published: string, updated: string }>}
    */
   translatedGuides: {
-    "keep-track-of-concerts": { description: "ほかの誰も記録してくれないので自分で書いておくこと、あとから調べられること、4つの記録場所の比較、記録していなかった何年分ものコンサートをまとめて書き出す方法。", published: "2026-12-28", updated: "2026-12-28" },
+    "keep-track-of-concerts": { description: "ほかには残らないので自分で書いておきたいこと、あとから調べられること、4つの記録場所の比較、記録していなかった何年分ものコンサートをまとめて記録する方法。", published: "2026-12-28", updated: "2026-12-28" },
     "find-an-old-concert": { description: "実際の例で説明します。2010年のArcade Fireのコンサートの正確な日付を見つけ、同じ会場で2日続いた公演のどちらだったかを見分けます。コンサートがどこにも載っていないときの対処法もあります。", published: "2026-12-28", updated: "2026-12-28" },
     "find-a-concert-setlist": { description: "実際の例で説明します。Wrigley Fieldで2日間行われたPearl Jamの公演から、正しいセットリストを見つけます。前座やフェスのセットの探し方、セットリストがないときや途中までしか載っていないときの対処法もあります。", published: "2026-12-28", updated: "2026-12-28" },
     "import-a-concert-list": { description: "実際の例で説明します。メモにばらばらに書いた8行を、アプリが読み取れるリストに直します。抜けている日付の扱い、スプレッドシートの正しい書き出し方、読み込み結果の確認方法もあります。", published: "2026-12-28", updated: "2026-12-28" },

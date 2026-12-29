@@ -48,7 +48,7 @@ export default function Page() {
     <p><code>track:help artist:beatles</code></p>
     <p>無料アカウントの場合、できあがったプレイリストはスマートフォンでは順番どおりに再生されません。Spotifyによると、無料アカウントでは<Out href="https://support.spotify.com/us/article/shuffle-play/">スマートシャッフル（Smart Shuffle）が常にオン</Out>で、順番が混ざり、おすすめの曲も加わります。Premiumなら、シャッフルのアイコンを、オフになるまでタップします。</p>
 
-    <h2>5. 迷いやすい曲</h2>
+    <h2>5. つまずきやすい曲</h2>
     <ul>
       <li><strong>別の名義の曲。</strong>setlist.fmでは、元のアーティストが括弧の中に書かれています。このコンサートの曲はほとんどが「The Beatles song」（The Beatlesの曲）か「Wings song」（Wingsの曲）となっているので、Paul McCartneyの名前で検索すると見つからないことがあります。In Spite of All the Dangerは、The Quarrymenの曲として載っています。</li>
       <li><strong>カバー。</strong>同じ括弧の中を見れば、誰の曲かわかります。まず、コンサートで観たアーティスト自身の録音を探します。なければ、元の曲を追加します。</li>
