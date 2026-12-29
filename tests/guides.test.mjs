@@ -2,6 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { GUIDES, guidePath } from "../src/lib/guides.mjs";
+import { ROUNDUP } from "../src/lib/roundup.mjs";
 import { SITE_URL } from "../src/lib/site.mjs";
 
 const root = new URL("../", import.meta.url);
@@ -20,5 +21,6 @@ test("the built sitemap has every guide, and a lastmod on every page", () => {
   assert.ok(existsSync(file), "out/sitemap.xml is missing: run npm run build first");
   const dates = new Map([...readFileSync(file, "utf8").matchAll(/<url>([\s\S]*?)<\/url>/g)].map(([, u]) => [u.match(/<loc>(.*?)<\/loc>/)[1], u.match(/<lastmod>(.*?)<\/lastmod>/)?.[1]]));
   for (const g of GUIDES) assert.equal(dates.get(`${SITE_URL}/${guidePath(g)}`), g.updated);
+  assert.equal(dates.get(`${SITE_URL}/${ROUNDUP.path}`), ROUNDUP.updated);
   for (const [url, date] of dates) assert.match(date ?? "", /^\d{4}-\d{2}-\d{2}$/, url);
 });
