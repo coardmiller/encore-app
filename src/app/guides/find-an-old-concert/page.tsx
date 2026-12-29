@@ -53,7 +53,7 @@ export default function Page() {
       <li><strong>The day of the week.</strong> Search results show only the date, so work out the weekday. If you remember going straight from work with nothing on the next morning, a Thursday fits better than a Wednesday.</li>
       <li><strong>Whoever you went with.</strong> Ask them to run the same photo search. Their camera roll may go back further than yours.</li>
       <li><strong>Your ticket account.</strong> On Ticketmaster, sign in and open My Tickets. Older orders are sometimes listed and sometimes not, so try the email first.</li>
-      <li><strong>Apple Wallet.</strong> If the ticket was in Wallet, tap the More button, then Expired.</li>
+      <li><strong>Apple Wallet.</strong> If the ticket was in Wallet, tap the More button, then Expired. To save what you find there, see <a href={asset("/guides/keep-a-digital-concert-ticket/")}>how to keep a digital concert ticket as a keepsake</a>.</li>
     </ol>
     <p>Google Maps Timeline is often suggested for this. It rarely helps: it is off unless you turned it on, and it deletes anything older than 3, 18 or 36 months unless you switched that off.</p>
 
