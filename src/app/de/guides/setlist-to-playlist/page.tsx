@@ -35,7 +35,7 @@ export default function Page() {
       <li>Such nach dem ersten Song, Help!, und tippe auf die Taste „Hinzufügen“. Geh die Setlist der Reihe nach durch.</li>
       <li>Wenn du die Reihenfolge später ändern willst, tippe auf die Playlist, auf die Taste „Mehr“ und dann auf „Bearbeiten“. Zieh neben einem Song an der Taste „Neu anordnen“.</li>
     </ol>
-    <p>Bei so vielen Songs geht es am Mac leichter. Wähle in der App „Musik“ „Ablage“, „Neu“, „Playlist“ und zieh die Songs hinein.</p>
+    <p>Bei so vielen Songs geht es am Mac leichter. Wähle in der App „Musik“ im Menü „Ablage“ den Eintrag „Neu“ und dann „Playlist“ und zieh die Songs hinein.</p>
 
     <h2>4. Die Playlist in Spotify erstellen</h2>
     <p>So geht es auf dem Handy, nach der <Out href="https://support.spotify.com/us/article/create-playlists/">Anleitung von Spotify</Out>:</p>

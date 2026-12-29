@@ -13,7 +13,7 @@ export default function Page() {
     <h2>1. Ein Foto von dem Abend suchen</h2>
     <p>Tippe in „Fotos“ unten rechts auf die Taste „Suchen“ und gib ein:</p>
     <p><code>Pasadena</code></p>
-    <p>Tippe auf einen Vorschlag oder noch einmal auf die Taste „Suchen“. Du siehst dann alles, was du je in Pasadena aufgenommen hast. Nimm die Stadt, in der der Veranstaltungsort wirklich liegt. Vielleicht hast du das Konzert als eins in Los Angeles in Erinnerung, aber der Rose Bowl ist in Pasadena. Um die Ergebnisse nach Datum zu ordnen, tippe auf die Taste „Sortieren und Filtern“ und dann auf „Aufgenommen“.</p>
+    <p>Tippe auf einen Vorschlag oder noch einmal auf die Taste „Suchen“. Du siehst dann alles, was du je in Pasadena aufgenommen hast. Nimm die Stadt, in der der Veranstaltungsort wirklich liegt. Vielleicht denkst du, das Konzert war in Los Angeles, aber der Rose Bowl ist in Pasadena. Um die Ergebnisse nach Datum zu ordnen, tippe auf die Taste „Sortieren und Filtern“ und dann auf „Aufgenommen“.</p>
     <p>Wenn es zu viele Treffer sind oder keine, probier diese Suchen:</p>
     <ul>
       <li><code>Rose Bowl</code>: der Name des Orts. Laut Apple kannst du nach Namen von Unternehmen suchen, aber nicht jeder Veranstaltungsort wird erkannt. Wenn du nichts findest, such wieder nach der Stadt.</li>

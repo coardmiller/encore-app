@@ -20,7 +20,7 @@ export default function Page() {
     <p>Ein Clubkonzert, eine Band aus deiner Stadt oder ein Auftritt als Vorband taucht vielleicht nie irgendwo auf. Schreib dort auch das Datum und die Songs auf, die du erkannt hast.</p>
 
     <h2>Wann du es machst</h2>
-    <p>Am nächsten Morgen. Dann dauert es etwa zwei Minuten, die Setlist steht meistens schon online, und du weißt noch, welche Fotos du behalten willst. Einen Monat später erinnern sich die meisten noch an die Band und den Veranstaltungsort und an viel mehr nicht.</p>
+    <p>Am nächsten Morgen. Dann dauert es etwa zwei Minuten, die Setlist steht meistens schon online, und du weißt noch, welche Fotos du behalten willst. Einen Monat später wissen die meisten noch die Band und den Veranstaltungsort, aber nicht viel mehr.</p>
 
     <h2>Wo du es aufbewahrst</h2>
     <div className="table-wrap"><table className="wide">
@@ -37,7 +37,7 @@ export default function Page() {
     <ul>
       <li><strong>Eine Notiz oder Tabelle</strong> passt, wenn dir eine einfache Liste reicht. Die Datei bleibt lesbar, egal was aus einer App wird. Nimm für jedes Konzert eine Zeile und schreib das Datum mit dem Jahr zuerst (2010-08-05), dann lässt sich die Liste richtig sortieren.</li>
       <li><strong>setlist.fm</strong> passt, wenn es dir um die Songs geht. Melde dich an und klick auf der Seite eines Konzerts auf „I was there“ (Ich war dabei). Du kannst aber nur Konzerte markieren, die eine Seite haben. Fehlt eins, musst du es erst selbst anlegen.</li>
-      <li><strong>Ein Online-Konzertarchiv</strong> passt, wenn du schon irgendwo eine lange Liste hast. Das hier verglichene importiert aus setlist.fm, Songkick und Tabellen.</li>
+      <li><strong>Ein Online-Konzertarchiv</strong> passt, wenn du schon irgendwo eine lange Liste hast. Die Seite aus der Tabelle importiert aus setlist.fm, Songkick und Tabellen.</li>
       <li><strong>Shows</strong> passt, wenn du Fotos und Setlist zusammen auf dem Handy haben willst, ohne Account und ohne öffentliches Profil. Die App gibt es nur für iPhone.</li>
     </ul>
     <p>Bandsintown und Songkick sind für etwas anderes da: Sie sagen dir, wann Künstler:innen, die du magst, in deine Stadt kommen.</p>
@@ -47,7 +47,7 @@ export default function Page() {
     <ol>
       <li><strong>Schreib aus dem Gedächtnis auf, nach Orten.</strong> Geh die Städte durch, in denen du gewohnt hast, und in jeder die Veranstaltungsorte. An ein Konzert erinnerst du dich leichter über den Ort als über das Jahr. Schreib nur Künstler:in und Veranstaltungsort auf.</li>
       <li><strong>Frag deine Leute.</strong> Frag alle, mit denen du früher auf Konzerten warst, was ihr zusammen gesehen habt. Meistens kommen so Konzerte dazu, die du vergessen hattest.</li>
-      <li><strong>Such auf deinem Handy weiter.</strong> Such in „Fotos“ auf dem iPhone nach <code>Konzert</code> und dann nach der Stadt jedes Veranstaltungsorts. Such in deinen E-Mails nach den Namen der Ticketanbieter, bei denen du gekauft hast. Die genauen Suchen stehen in der Anleitung <a href={asset(localHref("de", "guides/find-your-past-concerts/"))}>So findest du heraus, auf welchen Konzerten du warst</a>.</li>
+      <li><strong>Such auf deinem Handy weiter.</strong> Such in „Fotos“ auf dem iPhone nach <code>Konzert</code> und dann nach der Stadt jedes Veranstaltungsorts. Such in deinen E-Mails nach den Namen der Ticketanbieter, bei denen du gekauft hast. Die genauen Suchbegriffe stehen in der Anleitung <a href={asset(localHref("de", "guides/find-your-past-concerts/"))}>So findest du heraus, auf welchen Konzerten du warst</a>.</li>
       <li><strong>Such jetzt die Daten,</strong> immer zehn Konzerte auf einmal. Wie das geht, steht in der Anleitung <a href={asset(localHref("de", "guides/find-an-old-concert/"))}>So findest du Datum und Setlist eines Konzerts von vor Jahren</a>.</li>
       <li><strong>Lass Lücken stehen.</strong> Ein Konzert mit dem Datum „Frühling 2009?“ gehört trotzdem auf die Liste. Markiere die Schätzung, damit du sie später korrigieren kannst.</li>
     </ol>
