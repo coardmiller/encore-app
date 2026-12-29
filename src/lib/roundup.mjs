@@ -24,9 +24,9 @@ export const ROUNDUP_APPS = [
 ];
 
 export const ROUNDUP_FAQ = [
-  ["Is there a free concert tracker?", "setlist.fm says all of its features are free. Momento is free, and its US App Store page lists no in-app purchases. Encore is free for the first 10 concerts. Shows is free to download, and Shows Pro is needed to keep adding concerts."],
+  ["Is there a free concert tracker?", "setlist.fm says all of its features are free. Momento is free on iPhone, and its US App Store page lists no in-app purchases; its Android listing shows in-app purchases. Encore is free for the first 10 concerts. Shows is free to download, but you need Shows Pro to use it."],
   ["Which concert trackers work on Android?", "Concert Archives and Momento both have Android apps. setlist.fm is a website, so it needs no app. Shows has no Android version."],
-  ["Can I import the concerts I marked on setlist.fm?", "Yes, into Concert Archives, Gigs or Shows. Gigs needs its paid Gold plan for unlimited imports, and Shows needs Pro to keep adding concerts."],
+  ["Can I import the concerts I marked on setlist.fm?", "Yes, into Concert Archives, Gigs or Shows. Gigs needs its paid Gold plan for unlimited imports, and Shows needs Pro."],
   ["Can I keep a concert history without making an account?", "Yes, in Shows, which has no account, and in Encore, where signing in is optional. setlist.fm needs you to sign in before you can mark a concert, and Concert Archives needs an account to upload photos. We found no statement about this for Gigs or Momento."],
   ["Can one app keep past concerts and find new ones?", "Gigs lists both: a record of the concerts you have been to, and upcoming concerts with a heads-up about new ones. In Shows you can look up an upcoming concert and add it, but there are no tour alerts."],
 ];

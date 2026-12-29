@@ -13,15 +13,15 @@ const NC = "Not checked";
 // Both tables have the same rows. A blank fact is "Not checked", never "No".
 const ROWS = ["Record of past concerts", "Upcoming concerts", "iPhone app", "iPad app", "Android app", "Web version", `Price (US App Store, ${checked})`, "Account needed", "Setlists", "Photos and videos", "Import your history", "Export", "Map of your concerts", "Friends", "Ads"];
 const TRACKERS: [name: string, cells: string[]][] = [
-  ["Concert Archives", ["Yes", "Logs planned concerts. Finding new ones not checked", "Yes", "Yes", "Yes", "Yes", "Free download. Pro $3.99 a month or $39.99 a year. Pro+ $8.99 a month or $89.99 a year", "Yes, to upload photos", "Yes", "Yes", "setlist.fm, Songkick, spreadsheets", "Yes, a spreadsheet", NC, "Follow friends and see their histories", "Yes on Android and the website. iPhone not checked"]],
-  ["Encore", ["Yes", "Its maker says it does not discover tours", "Yes", NC, NC, NC, "First 10 concerts free. Premium $1.99 a week or $9.99 a year. Lifetime purchase also listed", "No, sign-in is optional", "Yes", "Yes", NC, NC, NC, "Shared festival groups, compare stats", "No"]],
-  ["Gigs", ["Yes", "Yes, with a heads-up for new shows", "Yes", "Yes", NC, NC, "Free to start. Gold from $2.99 a month. Annual and lifetime purchases also listed", NC, "Yes", "Yes. Unlimited with Gold", "setlist.fm, Concert Archives, CSV. Unlimited with Gold", "CSV, with Gold", "Yes, of venues", "Share gigs and stats", "Yes. None with Gold"]],
-  ["Shows", ["Yes", "Look one up and add it. No tour alerts", "Yes", "No", "No", "No", "Free download. Pro $3.99 a month, $19.99 a year or $59.99 once. Pro is needed to keep adding concerts", "No", "Yes, when setlist.fm has one, or add your own", "Yes", "A list from Notes, spreadsheets, setlist.fm", "Yes, a journal backup", "Yes", "Note who you went with. No public profile or feed", "No"]],
-  ["Momento", ["Yes, and sports", NC, "Yes", NC, "Yes", NC, "Free. No in-app purchases listed", NC, NC, "Yes", NC, NC, NC, "Tag friends, see other fans’ photos", NC]],
-  ["setlist.fm", ["Yes", NC, "None found", NC, NC, "Yes", "Free website", "Yes, to mark concerts you attended", "Yes", NC, NC, NC, NC, NC, NC]],
+  ["Concert Archives", ["Yes", "Logs planned concerts. Finding new ones not checked", "Yes", "Yes", "Yes", "Yes", "Free download. Pro $3.99 a month or $39.99 a year. Pro+ $8.99 a month or $89.99 a year", "Yes, to upload photos", "Yes", "Yes", "setlist.fm, Songkick, spreadsheets", "Yes, a spreadsheet", NC, "Follow friends and see their histories", "Yes"]],
+  ["Encore", ["Yes", "Its maker says it does not discover tours", "Yes", "No", "No", "No", "First 10 concerts free. Premium $1.99 a week or $9.99 a year. Lifetime purchase also listed", "No, sign-in is optional", "Its store page says you can save setlists. Its website says you type them into a concert’s notes", "Yes", NC, NC, NC, "Friends feed, shared festival groups, compare stats", "No"]],
+  ["Gigs", ["Yes", "Yes, with a heads-up for new shows", "Yes", "Yes", NC, NC, "Free to start. Gold from $2.99 a month. Annual and lifetime purchases also listed", NC, "Yes", "Yes. Unlimited with Gold", "setlist.fm, Concert Archives, CSV. Unlimited with Gold", "CSV, with Gold", "Yes, of venues", "Share gigs and stats", "Gold is ad-free"]],
+  ["Shows", ["Yes", "Look one up and add it. No tour alerts", "Yes", "No", "No", "No", "Free download. Pro $3.99 a month, $19.99 a year or $59.99 once. Pro is needed to use the app", "No", "Yes, when setlist.fm has one, or add your own", "Yes", "A list from Notes, spreadsheets, setlist.fm", "Yes, a journal backup", "Yes", "Note who you went with. No public profile or feed", "No"]],
+  ["Momento", ["Yes, and sports", NC, "Yes", NC, "Yes", NC, "Free on iPhone, with no in-app purchases listed. Its Android listing shows in-app purchases", NC, NC, "Yes", NC, NC, NC, "Tag friends, see other fans’ photos", NC]],
+  ["setlist.fm", ["Yes", NC, "None of its own found in a US App Store search", NC, NC, "Yes", "Free website", "Yes, to mark concerts you attended", "Yes", NC, NC, NC, NC, NC, NC]],
 ];
 const FINDERS: [name: string, cells: string[]][] = [
-  ["Bandsintown", [NC, "Yes, with alerts for shows nearby", "Yes", "Yes", "Yes", "Yes", "Free. No in-app purchases listed", "Yes, to follow artists", NC, NC, NC, NC, NC, "Posts and comments", "Yes on Android. iPhone not checked"]],
+  ["Bandsintown", [NC, "Yes, with alerts for shows nearby", "Yes", "Yes", "Yes", "Yes", "Free. No in-app purchases listed", "Yes, to follow artists", NC, NC, NC, NC, NC, "Posts and comments", "Yes"]],
   ["Songkick", [NC, "Yes, with alerts for tour dates nearby", "Yes", NC, "Yes", "Yes", "Free. No in-app purchases listed", NC, NC, NC, NC, NC, NC, "Share concerts and make plans", NC]],
 ];
 
@@ -40,7 +40,7 @@ function App({ name }: { name: string }) {
 }
 
 export default function Page() {
-  return <ReadingPage title={title} ct={PAGE_CT.roundup} lead="For a concert history on Android and the web as well as iPhone, use Concert Archives; for a diary on iPhone, look at Encore if you go to festivals with a group, Gigs if you also want to find upcoming concerts, or Shows if you want a private journal with no account. Momento covers sports as well as concerts, setlist.fm is a free website for setlists and marking the concerts you attended, and Bandsintown and Songkick are for finding upcoming concerts.">
+  return <ReadingPage title={title} ct={PAGE_CT.roundup} lead="For a concert history on Android and the web as well as iPhone, look at Concert Archives; for a diary on iPhone, look at Encore if you go to festivals with a group, Gigs if you also want to find upcoming concerts, or Shows if you want a private journal with no account. Momento covers sports as well as concerts, setlist.fm is a free website for setlists and marking the concerts you attended, and Bandsintown and Songkick are for finding upcoming concerts.">
     <RoundupJsonLd/>
     <FaqJsonLd items={ROUNDUP_FAQ}/>
 
@@ -60,14 +60,14 @@ export default function Page() {
     <h2>For a concert diary on iPhone</h2>
     <p>These three are in alphabetical order.</p>
     <App name="Encore: Concert Tracker & Log"/>
-    <p>Encore keeps photos, videos, ratings, notes and setlists for each concert, with your top artists and venues and a year in review. It has a festival archive with the lineup by day and a map. It suits people who go to festivals with a group. The first 10 concerts are free, there are no ads, and signing in is optional.</p>
-    <p><strong>What it does that Shows does not:</strong> it has shared festival groups, and it runs on iOS 18. Shows needs iOS 26 or later.</p>
+    <p>Encore keeps photos, videos, ratings and notes for each concert, with your top artists and venues and a year in review. It has a festival archive with the lineup by day and a map. It suits people who go to festivals with a group. The first 10 concerts are free, there are no ads, and signing in is optional.</p>
+    <p><strong>What it does that Shows does not:</strong> it has a friends feed and shared festival groups, and it runs on iOS 18. Shows needs iOS 26 or later.</p>
     <App name="Gigs: Concert Tracker"/>
     <p>Gigs keeps your past concerts and helps you find upcoming ones, on iPhone and iPad. It suits people who want both in one app. You can save photos, videos, notes, setlists and tickets, and rate each performance. It imports from setlist.fm, Concert Archives and CSV files, and it has widgets that count down to a concert. The paid Gold plan adds iCloud backup, calendar sync, CSV export, and unlimited photos, videos and imports, and it removes the ads.</p>
     <p><strong>What it does that Shows does not:</strong> it has an iPad app, and it gives you a heads-up about new shows.</p>
     <App name="Shows – Concert Tracker"/>
     <p>Shows is our app. It is a private concert journal that needs no account and has no ads. Each concert keeps its photos, videos, notes, setlist and the people you went with, and the app shows your most-seen artists, favorite venues and cities, and a map of your concerts. It suits people who want to keep their concert history to themselves. If you already have a history, you can paste a list from Notes, open a spreadsheet, or import the concerts you marked on setlist.fm.</p>
-    <p><strong>Its limits:</strong> there is no iPad, Android or web version, and it needs iOS 26 or later. It has no public profile, no feed and no tour alerts. Some concerts have no setlist to bring in. Shows Pro is needed to keep adding concerts. If you stop paying, you can still read, edit and export the ones you saved.</p>
+    <p><strong>Its limits:</strong> there is no iPad, Android or web version, and it needs iOS 26 or later. It has no public profile, no feed and no tour alerts. Some concerts have no setlist to bring in. The download is free, but you need Shows Pro to use the app. If you stop paying, you can still read, edit and export the ones you saved.</p>
 
     <h2>For sports as well as concerts</h2>
     <App name="Momento: Live Events"/>
