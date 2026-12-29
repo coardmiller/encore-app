@@ -1,16 +1,17 @@
 import type { Metadata } from "next";
 import { ReadingPage } from "@/components/ReadingPage";
-import { ArticleJsonLd } from "@/components/JsonLd";
-import { asset } from "@/lib/site.mjs";
+import { GuideJsonLd } from "@/components/JsonLd";
+import { findGuide, guidePath } from "@/lib/guides.mjs";
+import { asset, longDate } from "@/lib/site.mjs";
 
-const title = "How to move a concert list from Notes or a spreadsheet into a concert app";
-const description = "A worked example: turning eight untidy lines from Notes into a list an app can read, dealing with missing dates, exporting a spreadsheet correctly, and checking the result.";
-const path = "guides/import-a-concert-list/";
+const guide = findGuide("import-a-concert-list");
+const { title, description } = guide;
+const path = guidePath(guide);
 export const metadata: Metadata = { title, description, alternates: { canonical: path }, openGraph: { title, description, url: path, type: "article" } };
 
 export default function Page() {
-  return <ReadingPage title={title} updated="December 23, 2026" lead="Put one concert on each line as artist, date, venue, city, with the date written year first. Most of the work is in the lines you wrote for yourself years ago. The example is a made-up note with eight real concerts in it.">
-    <ArticleJsonLd path={path} title={title} description={description} updated="2026-12-23"/>
+  return <ReadingPage title={title} ct={guide.ct} updated={longDate(guide.updated)} lead="Put one concert on each line as artist, date, venue, city, with the date written year first. Most of the work is in the lines you wrote for yourself years ago. The example is a made-up note with eight real concerts in it.">
+    <GuideJsonLd guide={guide}/>
 
     <h2>1. Start from a copy</h2>
     <p>Duplicate the note or the spreadsheet and work on the copy. The original has details you will want later, such as who you went with. Here is the note:</p>

@@ -1,18 +1,19 @@
 import type { Metadata } from "next";
 import { ReadingPage } from "@/components/ReadingPage";
-import { ArticleJsonLd } from "@/components/JsonLd";
-import { asset } from "@/lib/site.mjs";
+import { GuideJsonLd } from "@/components/JsonLd";
+import { findGuide, guidePath } from "@/lib/guides.mjs";
+import { asset, longDate } from "@/lib/site.mjs";
 
-const title = "How to find the date and setlist of a concert from years ago";
-const description = "A worked example: finding the exact night of an Arcade Fire concert from 2010, telling two nights at the same venue apart, and what to do when the concert is not listed anywhere.";
-const path = "guides/find-an-old-concert/";
+const guide = findGuide("find-an-old-concert");
+const { title, description } = guide;
+const path = guidePath(guide);
 export const metadata: Metadata = { title, description, alternates: { canonical: path }, openGraph: { title, description, url: path, type: "article" } };
 
 const Out = ({ href, children }: { href: string; children: React.ReactNode }) => <a href={href} rel="noopener">{children}</a>;
 
 export default function Page() {
-  return <ReadingPage title={title} updated="December 11, 2026" lead="If you remember the band, the city and roughly the year, you can usually find the exact night. The example used throughout is Arcade Fire in New York in 2010.">
-    <ArticleJsonLd path={path} title={title} description={description} updated="2026-12-11"/>
+  return <ReadingPage title={title} ct={guide.ct} updated={longDate(guide.updated)} lead="If you remember the band, the city and roughly the year, you can usually find the exact night. The example used throughout is Arcade Fire in New York in 2010.">
+    <GuideJsonLd guide={guide}/>
 
     <h2>1. Search setlist.fm with three plain words</h2>
     <p><Out href="https://www.setlist.fm/">setlist.fm</Out> is a free site where fans record what was played at each concert. Its search box takes ordinary words, so type the artist, the year and the city:</p>
@@ -47,7 +48,7 @@ export default function Page() {
     </table></div>
     <p>Both nights opened and closed with the same songs, and most of the middle is shared too. The songs only settle it if you clearly remember one of the differences. Usually you need something with a date on it. In the order most likely to work:</p>
     <ol>
-      <li><strong>A photo from that night.</strong> In Photos on iPhone, tap Search and type the city, a month and year such as <code>August 2010</code>, or <code>concert</code>. Open a photo and swipe up to see the date, the time and a map. One catch: a photo taken after midnight carries the next day’s date.</li>
+      <li><strong>A photo from that night.</strong> In Photos on iPhone, tap Search and type the city, a month and year such as <code>August 2010</code>, or <code>concert</code>. Open a photo and swipe up to see the date, the time and a map. One catch: a photo taken after midnight carries the next day’s date. If the search misses it, try the other ways in <a href={asset("/guides/find-concert-photos-on-iphone/")}>how to find your concert photos and videos on iPhone</a>.</li>
       <li><strong>The ticket email.</strong> In Gmail, search <code>from:ticketmaster (subject:tickets OR subject:order OR subject:confirmation) before:2011/01/01</code>, changing the seller and the year. The date the email arrived is the day you bought the ticket. The concert date is inside the email.</li>
       <li><strong>The day of the week.</strong> Search results show only the date, so work out the weekday. If you remember going straight from work with nothing on the next morning, a Thursday fits better than a Wednesday.</li>
       <li><strong>Whoever you went with.</strong> Ask them to run the same photo search. Their camera roll may go back further than yours.</li>

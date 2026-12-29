@@ -1,16 +1,17 @@
 import type { Metadata } from "next";
 import { ReadingPage } from "@/components/ReadingPage";
-import { ArticleJsonLd } from "@/components/JsonLd";
-import { asset } from "@/lib/site.mjs";
+import { GuideJsonLd } from "@/components/JsonLd";
+import { findGuide, guidePath } from "@/lib/guides.mjs";
+import { asset, longDate } from "@/lib/site.mjs";
 
-const title = "How to keep track of the concerts you've been to";
-const description = "What you have to write down yourself because nobody else records it, what you can look up later, four places to keep it compared, and how to catch up on years of concerts you never logged.";
-const path = "guides/keep-track-of-concerts/";
+const guide = findGuide("keep-track-of-concerts");
+const { title, description } = guide;
+const path = guidePath(guide);
 export const metadata: Metadata = { title, description, alternates: { canonical: path }, openGraph: { title, description, url: path, type: "article" } };
 
 export default function Page() {
-  return <ReadingPage title={title} updated="December 11, 2026" lead="For a big concert, the date, the venue and the setlist are on setlist.fm and can be looked up years later. Who you went with, your photos and what happened that night are not recorded anywhere, so write those down the morning after.">
-    <ArticleJsonLd path={path} title={title} description={description} updated="2026-12-11"/>
+  return <ReadingPage title={title} ct={guide.ct} updated={longDate(guide.updated)} lead="For a big concert, the date, the venue and the setlist are on setlist.fm and can be looked up years later. Who you went with, your photos and what happened that night are not recorded anywhere, so write those down the morning after.">
+    <GuideJsonLd guide={guide}/>
 
     <h2>What nobody else will record for you</h2>
         <ul>
@@ -53,7 +54,7 @@ export default function Page() {
     <ol>
       <li><strong>List from memory by place.</strong> Go through the cities you have lived in and the venues in each one. A venue is easier to remember a concert by than a year. Write artist and venue only.</li>
       <li><strong>Add the people.</strong> For each friend you used to go with, ask what you saw together. This usually adds concerts you had forgotten.</li>
-      <li><strong>Let your phone add more.</strong> In Photos on iPhone, search <code>concert</code>, then each venue’s city. In your email, search the names of the ticket sellers you have used.</li>
+      <li><strong>Let your phone add more.</strong> In Photos on iPhone, search <code>concert</code>, then each venue’s city. In your email, search the names of the ticket sellers you have used. The exact searches are in <a href={asset("/guides/find-your-past-concerts/")}>how to find out which concerts you’ve been to</a>.</li>
       <li><strong>Now find the dates,</strong> ten concerts at a sitting. The method is in <a href={asset("/guides/find-an-old-concert/")}>how to find the date and setlist of a concert from years ago</a>.</li>
       <li><strong>Leave the gaps in.</strong> A concert with “spring 2009?” for a date still belongs on the list. Mark the guess so you can fix it later.</li>
     </ol>
