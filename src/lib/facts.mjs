@@ -40,4 +40,6 @@ export const PAGES = [
   ["guides/find-a-concert-setlist/", "How to find the setlist from a concert you went to", "A worked example: picking the right one of two nights, finding the opening act and festival sets, and what to do when a setlist is missing or incomplete."],
   ["guides/import-a-concert-list/", "How to move a concert list from Notes or a spreadsheet into a concert app", "A worked example: cleaning up eight untidy lines, dealing with missing dates, exporting a spreadsheet, and checking the import."],
   ["guides/concert-wrapped/", "How to make a concert wrapped for 2026", "A worked example: collecting a year of concerts, counting the numbers correctly, and making the images by hand or in Shows."],
+  ["guides/find-your-past-concerts/", "How to find out which concerts you've been to", "A worked example: searching ticket emails, seller accounts, photos, calendar and bank statements for one concert, and turning what you find into a dated list."],
+  ["guides/find-concert-photos-on-iphone/", "How to find your concert photos and videos on iPhone", "A worked example: searching Photos by city, month and concert, using the map, fixing missing dates and locations, and making an album for the night."],
 ];
