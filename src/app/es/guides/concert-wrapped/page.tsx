@@ -29,7 +29,7 @@ export default function Page() {
         <tr><th>9 de diciembre</th><td>Interpol y Modest Mouse</td><td>Aragon Ballroom</td><td>Chicago</td></tr>
       </tbody>
     </table></div>
-    <p>Revisa la noche siempre que un artista haya tocado más de una. Rush estuvo en el United Center el 16, el 18, el 20 y el 22 de julio, y Brandi Carlile tocó en Red Rocks el 11, el 12 y el 13 de septiembre. La fecha del concierto que aparece dentro del correo del boleto resuelve la duda. Si no hay correo, usa el método de <a href={asset(localHref("es", "guides/find-an-old-concert/"))}>cómo encontrar la fecha y el setlist de un concierto de hace años</a>.</p>
+    <p>Revisa la noche siempre que un artista haya tocado más de una. Rush estuvo en el United Center el 16, el 18, el 20 y el 22 de julio, y Brandi Carlile tocó en Red Rocks el 11, el 12 y el 13 de septiembre. La fecha del concierto que aparece dentro del correo del boleto resuelve la duda. Si no hay correo, usa el método de la guía “<a href={asset(localHref("es", "guides/find-an-old-concert/"))}>Cómo encontrar la fecha y el setlist de un concierto de hace años</a>”.</p>
 
     <h2>2. Cuenta los números</h2>
     <p>Estas son las cifras de esa lista, con la decisión que hay detrás de cada una:</p>
@@ -48,7 +48,7 @@ export default function Page() {
     </table></div>
     <p>La cantidad de artistas es la que más cambia según cómo cuentes. Sin los teloneros, este año tiene nueve artistas, y con ellos tiene doce. Cualquiera de las dos está bien si lo aclaras, por ejemplo “12 artistas, con teloneros”.</p>
     <p>Para las millas, haz clic derecho en tu casa en Google Maps en una computadora, elige “Medir distancia” (Measure distance) y haz clic en el recinto. Eso te da la línea recta. La distancia en auto es mayor, así que usa un solo método para todos los conciertos y aclara si el total es solo de ida o de ida y vuelta.</p>
-    <p>Si tienes un boleto para un concierto entre hoy y el 31 de diciembre, espera hasta después. Una noche más cambia varias de estas cifras.</p>
+    <p>Si tienes un boleto para un concierto entre hoy y el 31 de diciembre, espera a que pase. Una noche más cambia varias de estas cifras.</p>
 
     <h2>3. Haz las imágenes a mano</h2>
     <p>Sirve cualquier herramienta de diseño. Para Instagram Stories o TikTok, usa un lienzo de 1080 por 1920 píxeles.</p>
@@ -64,7 +64,7 @@ export default function Page() {
     <h2>4. Hazlas en Shows</h2>
     <p>Shows crea las páginas con los conciertos que tienes guardados. Necesita al menos tres de 2026, y el resumen del año está disponible del 1 de diciembre al 31 de enero. Necesitas Shows Pro para usar la app.</p>
     <ol>
-      <li>Agrega la lista. Ve a Configuración, luego a Importar conciertos, y pégala. El formato se explica en <a href={asset(localHref("es", "guides/import-a-concert-list/"))}>cómo pasar una lista de conciertos de Notas o una hoja de cálculo a una app de conciertos</a>.</li>
+      <li>Agrega la lista. Ve a Configuración, luego a Importar conciertos, y pégala. El formato se explica en la guía “<a href={asset(localHref("es", "guides/import-a-concert-list/"))}>Cómo pasar una lista de conciertos de Notas o una hoja de cálculo a una app de conciertos</a>”.</li>
       <li>Para incluir las millas, agrega el código postal de tu casa en Configuración. Shows mide desde ahí, solo de ida y en línea recta.</li>
       <li>Para incluir las canciones, abre cada concierto importado para que Shows busque su setlist. La página de canciones necesita los setlists de al menos dos conciertos.</li>
       <li>Abre Estadísticas y toca la tarjeta de arriba, “2026 en conciertos”. Reproduce tu año página por página: el total, tus meses, el artista más visto, los artistas, un mapa de los lugares, las millas, las canciones, y tu primer concierto y el más reciente. Si no hay suficiente para llenar una página, se omite.</li>

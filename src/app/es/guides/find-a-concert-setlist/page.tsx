@@ -11,7 +11,7 @@ export default function Page() {
     <h2>1. Encuentra la página de tu concierto</h2>
     <p><Out href="https://www.setlist.fm/">setlist.fm</Out> es un sitio gratuito donde los fans registran lo que se tocó en cada concierto. Escribe el artista, el año y la ciudad en el cuadro de búsqueda:</p>
     <p><code>Pearl Jam 2024 Chicago</code></p>
-    <p>Lo que buscas es Wrigley Field, y hay dos fechas: el jueves 29 de agosto y el sábado 31 de agosto. Cada noche tiene su propia página. Si no sabes el año, o si la búsqueda no encuentra el concierto, empieza por <a href={asset(localHref("es", "guides/find-an-old-concert/"))}>cómo encontrar la fecha y el setlist de un concierto de hace años</a>.</p>
+    <p>Lo que buscas es Wrigley Field, y hay dos fechas: el jueves 29 de agosto y el sábado 31 de agosto. Cada noche tiene su propia página. Si no sabes el año, o si la búsqueda no encuentra el concierto, empieza por la guía “<a href={asset(localHref("es", "guides/find-an-old-concert/"))}>Cómo encontrar la fecha y el setlist de un concierto de hace años</a>”.</p>
 
     <h2>2. Comprueba que sea tu noche</h2>
     <p>Pearl Jam cambia el set todas las noches. Tocaron 26 canciones el jueves y 25 el sábado, y solo siete estuvieron en las dos: Given to Fly, Wreckage, Even Flow, Dark Matter, Porch, Setting Sun y Alive. Si recuerdas Even Flow y Alive, todavía no sabes cuál fue. Con estas sí lo sabrías:</p>
@@ -36,11 +36,11 @@ export default function Page() {
     <p>Si la página no menciona a ningún telonero, mira el correo del boleto o el póster, o busca una reseña con el artista, el recinto y la fecha. Después busca al telonero por su nombre.</p>
 
     <h2>4. Encuentra un set de festival</h2>
-    <p>Busca al artista en lugar del festival, porque cada artista tiene su propio setlist. Para Chappell Roan en Lollapalooza, en Chicago, busca <code>Chappell Roan 2024 Chicago</code> y encuentra el 1 de agosto de 2024. El recinto es Grant Park, donde se hace el festival. Su set terminó con Pink Pony Club.</p>
-    <p>Si quieres un día completo de festival, primero anota los artistas que viste y luego busca cada uno.</p>
+    <p>Busca al artista en lugar del festival, porque cada artista tiene su propio setlist. Para Chappell Roan en Lollapalooza, en Chicago, busca <code>Chappell Roan 2024 Chicago</code> y elige el resultado del 1 de agosto de 2024. El recinto es Grant Park, donde se hace el festival. Su set terminó con Pink Pony Club.</p>
+    <p>Para un día completo de festival, primero anota los artistas que viste y luego busca cada uno.</p>
 
     <h2>5. Cuando el setlist está vacío o incompleto</h2>
-    <p>Puede haber una página con fecha y recinto pero sin canciones, o que se corta después de las primeras. Si el concierto fue anoche, vuelve a mirar en uno o dos días. Si fue hace más tiempo, reconstruye la lista con pruebas:</p>
+    <p>Puede haber una página con fecha y recinto pero sin canciones, o que se corte después de las primeras. Si el concierto fue anoche, vuelve a mirar en uno o dos días. Si fue hace más tiempo, reconstruye la lista con pruebas:</p>
     <ol>
       <li><strong>Tus propios videos.</strong> Ordénalos por hora. Cada clip te da una canción y su lugar en el orden.</li>
       <li><strong>Los videos de otras personas.</strong> Busca en YouTube el artista, el recinto y la fecha. Revisa la fecha en la descripción, porque también suelen aparecer clips de la noche anterior.</li>
@@ -51,7 +51,7 @@ export default function Page() {
     <p>Si fue un concierto pequeño y no hay videos, anota las canciones de las que tengas certeza y aclara que la lista está incompleta.</p>
 
     <h2>6. Guárdalo con el concierto</h2>
-    <p>Copia las canciones en el lugar donde guardas la fecha y tus fotos, junto con el enlace a la página. La página se puede corregir más adelante, y el enlace te lleva a la versión actual. Para escuchar las canciones en orden, consulta <a href={asset(localHref("es", "guides/setlist-to-playlist/"))}>cómo convertir el setlist de un concierto en una playlist de Apple Music o Spotify</a>.</p>
+    <p>Copia las canciones en el lugar donde guardas la fecha y tus fotos, junto con el enlace a la página. La página se puede corregir más adelante, y el enlace te lleva a la versión actual. Para escuchar las canciones en orden, consulta la guía “<a href={asset(localHref("es", "guides/setlist-to-playlist/"))}>Cómo convertir el setlist de un concierto en una playlist de Apple Music o Spotify</a>”.</p>
     <p>En Shows, el setlist llega cuando agregas el concierto. Escribe el artista, el año y la ciudad, y elige tu noche en la lista. Los demás casos funcionan así:</p>
     <ul>
       <li><strong>Todavía no hay setlist.</strong> El concierto se guarda sin él. Mientras no tenga canciones, Shows vuelve a buscar cuando abres el concierto, como máximo una vez al día. Necesita la fecha exacta. También puedes tocar “Agregar canciones manualmente”.</li>

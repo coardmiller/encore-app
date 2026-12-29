@@ -15,11 +15,11 @@ export default function Page() {
     <p>Lo que puedes capturar depende de quién lo vendió:</p>
     <ul>
       <li><strong>AXS.</strong> El boleto de The Strokes es un AXS Mobile ID, un código QR en la app de AXS que cambia todo el tiempo. AXS dice que con estos <Out href="https://support.axs.com/hc/en-us/articles/201086794-Do-I-need-the-AXS-App-to-use-my-AXS-Mobile-ID">no se pueden tomar capturas de pantalla</Out>. Fotografía tu teléfono con el de un amigo, o toma una captura de los detalles del pedido en AXS.com, en Orders (pedidos).</li>
-      <li><strong>Ticketmaster.</strong> Es posible que el código de barras aparezca apenas <Out href="https://help.ticketmaster.com/hc/en-us/articles/9612898725905-How-do-I-find-my-ticket-barcode">de tres a siete días antes</Out> del evento. El que tiene una línea en movimiento <Out href="https://help.ticketmaster.com/hc/en-us/articles/26584309038353-Why-do-my-tickets-have-a-moving-barcode">se actualiza cada 15 segundos</Out>, así que no podrás entrar con una captura. De todos modos es una imagen de tu boleto, y no hace falta que captures el código en un momento en particular.</li>
+      <li><strong>Ticketmaster.</strong> Es posible que el código de barras no aparezca sino hasta <Out href="https://help.ticketmaster.com/hc/en-us/articles/9612898725905-How-do-I-find-my-ticket-barcode">entre tres y siete días antes</Out> del evento. El que tiene una línea en movimiento <Out href="https://help.ticketmaster.com/hc/en-us/articles/26584309038353-Why-do-my-tickets-have-a-moving-barcode">se actualiza cada 15 segundos</Out>, así que no podrás entrar con una captura. De todos modos es una imagen de tu boleto, y no hace falta que captures el código en un momento en particular.</li>
       <li><strong>SeatGeek y StubHub.</strong> Si el boleto se envió por transferencia móvil, ábrelo en la app a la que se envió, como Ticketmaster o AXS. SeatGeek dice que los recintos suelen liberarlos entre 24 y 48 horas antes del evento.</li>
       <li><strong>Un boleto en PDF.</strong> Guarda el archivo. En StubHub, ve a Orders y selecciona <Out href="https://support.stubhub.com/articles/61000276809-access-and-download-etickets">Get tickets</Out> (obtener boletos). En el sitio web de Ticketmaster aparece un botón Print (imprimir) en los pedidos para imprimir en casa.</li>
     </ul>
-    <p>No publiques la imagen antes del concierto. Con un boleto en PDF entra la primera persona a la que se lo escanean. Si la compartes, recorta el código de barras y el número de pedido.</p>
+    <p>No publiques la imagen antes del concierto. Un boleto en PDF le sirve a la primera persona que lo escanee. Si la compartes, recorta el código de barras y el número de pedido.</p>
 
     <h2>2. Encuéntralo después en Apple Wallet</h2>
     <p>Red Rocks dice que sus boletos llegan a la app de Red Rocks o a la de AXS, así que es posible que el boleto de The Strokes nunca haya estado en Wallet. Si agregaste un boleto, por ejemplo de Ticketmaster, búscalo en la lista de pases vencidos. Wallet mueve ahí algunos boletos de eventos <Out href="https://support.apple.com/en-us/102544">después de que vencen</Out>, y por eso dejan de verse en la vista principal.</p>
@@ -46,7 +46,7 @@ export default function Page() {
     <p>La página de Apple termina en Imprimir. Los dos últimos pasos son de <Out href="https://www.adobe.com/acrobat/hub/how-to-convert-email-to-pdf.html">las instrucciones de Adobe</Out> para Mail, y las pantallas pueden verse un poco distintas en tu versión de iOS.</p>
     <p>En una Mac, abre el correo, elige Archivo, luego Imprimir y luego <Out href="https://support.apple.com/guide/mac-help/save-a-document-as-a-pdf-on-mac-mchlp1531/mac">Guardar como PDF</Out> en el menú PDF. Ahí también puedes ponerle nombre al archivo. Pon la fecha primero:</p>
     <p><code>2026-07-22 The Strokes, Red Rocks.pdf</code></p>
-    <p>Si ya no tienes el correo, inicia sesión en el sitio del vendedor y toma una captura de pantalla del pedido. Dónde guarda cada uno los pedidos antiguos está en <a href={asset(localHref("es", "guides/see-past-ticketmaster-orders/"))}>cómo ver tus pedidos anteriores en Ticketmaster, AXS, StubHub y SeatGeek</a>.</p>
+    <p>Si ya no tienes el correo, inicia sesión en el sitio del vendedor y toma una captura de pantalla del pedido. Dónde guarda cada uno los pedidos antiguos está en la guía “<a href={asset(localHref("es", "guides/see-past-ticketmaster-orders/"))}>Cómo ver tus pedidos anteriores en Ticketmaster, AXS, StubHub y SeatGeek</a>”.</p>
 
     <h2>4. Compra un boleto impreso de recuerdo, si lo hay</h2>
     <p>Red Rocks ofrece uno oficial para algunos conciertos, que se pide junto con los boletos. El <Out href="https://www.redrocksonline.com/collector-tickets/">Collector Ticket</Out> (boleto de colección) se imprime en papel de boleto con el nombre del artista principal y la fecha y la hora del evento. En 2026 costaba 10 dólares más por boleto.</p>
@@ -64,6 +64,6 @@ export default function Page() {
 
     <h2>5. Guárdalo con el resto de la noche</h2>
     <p>En el caso de The Strokes, terminarías con una foto del boleto y un PDF del correo. Ponlos en una misma carpeta, o imprime la imagen. Si tienes un boleto de recuerdo de otro concierto, guárdalo con la imagen de ese concierto. Agrega con quién fuiste, porque nada de esto te lo va a decir.</p>
-    <p>Shows puede empezar un concierto con una captura de pantalla de un boleto. La fecha, el recinto, tus fotos y tus notas quedan guardados juntos. Para las fotos que tomaste esa noche, consulta <a href={asset(localHref("es", "guides/find-concert-photos-on-iphone/"))}>cómo encontrar tus fotos y videos de conciertos en el iPhone</a>.</p>
+    <p>Shows puede empezar un concierto con una captura de pantalla de un boleto. La fecha, el recinto, tus fotos y tus notas quedan guardados juntos. Para las fotos que tomaste esa noche, consulta la guía “<a href={asset(localHref("es", "guides/find-concert-photos-on-iphone/"))}>Cómo encontrar tus fotos y videos de conciertos en el iPhone</a>”.</p>
   </TranslatedGuide>;
 }

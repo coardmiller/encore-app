@@ -36,15 +36,15 @@ export default function Page() {
     <ul>
       <li><strong>Los apodos pasaron a ser nombres completos.</strong> Las búsquedas usan el nombre del artista, así que “PJ” puede encontrar al artista equivocado o no encontrar nada.</li>
       <li><strong>Todas las fechas tienen año.</strong> “7 dic” era obvio la semana en que lo escribiste.</li>
-      <li><strong>Las fechas empiezan por el año.</strong> 7/8/24 es el 8 de julio en Estados Unidos y el 7 de agosto en la mayor parte de Europa. 2024-07-08 es el mismo día para todos y se ordena bien.</li>
+      <li><strong>Las fechas empiezan por el año.</strong> 7/8/24 es el 8 de julio en Estados Unidos y el 7 de agosto en América Latina y la mayor parte de Europa. 2024-07-08 es el mismo día para todos y se ordena bien.</li>
       <li><strong>Los sets de festival usan el artista y el parque.</strong> Las dos líneas de Lollapalooza se guardan con el artista, en Grant Park. Si viste a cinco artistas, son cinco líneas.</li>
       <li><strong>Un concierto compartido se guarda con un solo artista.</strong> Deja a Modest Mouse en tus notas, o agrega una segunda línea para ellos si quieres los dos setlists.</li>
-      <li><strong>Los comentarios salieron.</strong> “con Dana” sigue en el original, para que lo agregues cuando el concierto esté en la app.</li>
+      <li><strong>Se quitaron los comentarios.</strong> “con Dana” sigue en el original, para que lo agregues cuando el concierto esté en la app.</li>
     </ul>
 
     <h2>3. Resuelve las fechas que faltan</h2>
     <p>Dos se pueden averiguar con la pista que da la nota. Arcade Fire tocó en el Madison Square Garden el 4 y el 5 de agosto de 2010, así que la segunda noche es el 5 de agosto. Lollapalooza 2024 empezó el jueves 1 de agosto, así que “jue” da esa fecha.</p>
-    <p>La línea de Wilco no se puede averiguar así. Tocaron seis noches en el Riviera en diciembre de 2014: el 5, el 6, el 8, el 9, el 11 y el 12. Busca una foto o el correo de un boleto con la guía <a href={asset(localHref("es", "guides/find-an-old-concert/"))}>cómo encontrar la fecha y el setlist de un concierto de hace años</a>.</p>
+    <p>La fecha de la línea de Wilco no se puede averiguar así. Tocaron seis noches en el Riviera en diciembre de 2014: el 5, el 6, el 8, el 9, el 11 y el 12. Busca una foto o el correo de un boleto con la guía “<a href={asset(localHref("es", "guides/find-an-old-concert/"))}>Cómo encontrar la fecha y el setlist de un concierto de hace años</a>”.</p>
     <p>Si no encuentras nada, escribe solo lo que sabes: <code>diciembre 2014</code>, o nada más <code>2014</code>. No pongas 1 de diciembre ni 1 de enero para llenar el espacio. Dentro de un año va a parecer una fecha real, y cualquier búsqueda de setlist va a consultar una noche en la que la banda no tocó.</p>
 
     <h2>4. Si la lista está en una hoja de cálculo</h2>
@@ -76,6 +76,6 @@ export default function Page() {
 
     <h2>6. Revisa el resultado</h2>
     <p>Compara la cantidad de conciertos en la app con la cantidad de líneas de tu lista corregida. Si no coinciden, mira primero las líneas que omitiste y los duplicados. Después abre el concierto más antiguo, el más reciente y uno del medio, y compáralos con la nota original.</p>
-    <p>Guarda el original. Ahí sigue estando Dana. Agrega las personas y los comentarios a cada concierto cuando tengas tiempo, empezando por los que mejor recuerdas. Qué vale la pena anotar se explica en <a href={asset(localHref("es", "guides/keep-track-of-concerts/"))}>cómo llevar un registro de los conciertos a los que has ido</a>.</p>
+    <p>Guarda el original. Ahí todavía dice que fuiste con Dana. Agrega las personas y los comentarios a cada concierto cuando tengas tiempo, empezando por los que mejor recuerdas. Qué vale la pena anotar se explica en la guía “<a href={asset(localHref("es", "guides/keep-track-of-concerts/"))}>Cómo llevar un registro de los conciertos a los que has ido</a>”.</p>
   </TranslatedGuide>;
 }

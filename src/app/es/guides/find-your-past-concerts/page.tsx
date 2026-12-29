@@ -32,7 +32,7 @@ export default function Page() {
       <li><strong>AXS.</strong> Inicia sesión en AXS.com y haz clic en “Your Tickets” (tus boletos), o toca el ícono de boleto en la parte de abajo de la app. Para los pedidos anteriores, inicia sesión en AXS.com y haz clic en Orders (pedidos), donde aparecen tus transacciones de boletos. Algunos recintos tienen su propia página de cuenta de AXS, y el enlace está en el correo de confirmación.</li>
       <li><strong>Live Nation.</strong> Para los boletos que ya compraste, su <Out href="https://help.livenation.com/hc/en-us/articles/36339509492369">página de ayuda</Out> te envía a la empresa que los vendió. Busca ahí.</li>
     </ul>
-    <p>Una cuenta solo muestra los pedidos hechos con la dirección de correo con la que iniciaste sesión. Un boleto que un amigo te transfirió y que aceptaste también está en tu cuenta, y es posible que Ticketmaster muestre su precio como $0. Si tu amigo guardó los dos boletos en su teléfono, en tu cuenta no hay rastro de esa noche. Para StubHub y SeatGeek, los pedidos como invitado y los pedidos que no aparecen, consulta <a href={asset(localHref("es", "guides/see-past-ticketmaster-orders/"))}>cómo ver tus pedidos anteriores en Ticketmaster, AXS, StubHub y SeatGeek</a>.</p>
+    <p>Una cuenta solo muestra los pedidos hechos con la dirección de correo con la que iniciaste sesión. Un boleto que un amigo te transfirió y que aceptaste también está en tu cuenta, y es posible que Ticketmaster muestre su precio como $0. Si tu amigo guardó los dos boletos en su teléfono, en tu cuenta no hay rastro de esa noche. Para StubHub y SeatGeek, los pedidos como invitado y los pedidos que no aparecen, consulta la guía “<a href={asset(localHref("es", "guides/see-past-ticketmaster-orders/"))}>Cómo ver tus pedidos anteriores en Ticketmaster, AXS, StubHub y SeatGeek</a>”.</p>
 
     <h2>3. Revisa tus fotos</h2>
     <p>En Fotos, en el iPhone, toca el botón Buscar y escribe <code>concierto</code>. Toca el botón Ordenar y filtrar y luego Fecha de captura, para que los resultados salgan en el orden en que se tomaron. Recórrelos y detente en cada escenario nuevo. Para revisar un mes, prueba con la ciudad y el mes: <code>Nueva York octubre de 2024</code>. Si no encuentra nada, busca solo el mes.</p>
@@ -43,7 +43,7 @@ export default function Page() {
       <li>Toca la miniatura que está sobre el edificio para ver todo lo que tomaste ahí, sin importar el año.</li>
       <li>Abre una foto de cada noche y desliza hacia arriba para ver la fecha.</li>
     </ol>
-    <p>Si es una arena, es normal que salga algo de básquetbol y hockey en los resultados. Las fotos guardadas sin ubicación no aparecen en el mapa. Cómo encontrarlas se explica en <a href={asset(localHref("es", "guides/find-concert-photos-on-iphone/"))}>cómo encontrar tus fotos y videos de conciertos en el iPhone</a>.</p>
+    <p>Si es una arena, es normal que salga algo de básquetbol y hockey en los resultados. Las fotos guardadas sin ubicación no aparecen en el mapa. Cómo encontrarlas se explica en la guía “<a href={asset(localHref("es", "guides/find-concert-photos-on-iphone/"))}>Cómo encontrar tus fotos y videos de conciertos en el iPhone</a>”.</p>
 
     <h2>4. Prueba con tu calendario y tus estados de cuenta</h2>
     <p>En la app Calendario del iPhone, toca el botón Buscar y escribe un recinto o la palabra <code>boletos</code>. Busca en los títulos, las ubicaciones, las notas y las personas invitadas.</p>
@@ -67,13 +67,13 @@ export default function Page() {
     <ul>
       <li><strong>Hay boleto y no hay fotos.</strong> Es posible que lo hayas vendido, que te hayas enfermado o que te hayan devuelto el dinero. Busca el nombre del artista en tu correo y mira qué llegó después del pedido.</li>
       <li><strong>Hay fotos y no hay boleto.</strong> Lo compró otra persona. Pídele que busque el pedido en su correo.</li>
-      <li><strong>Varias noches seguidas.</strong> Billie Eilish tocó en el Madison Square Garden el 16, el 17 y el 18 de octubre. Compara la fecha con la del boleto. Una foto tomada después de la medianoche lleva la fecha del día siguiente y puede ponerte en la noche equivocada.</li>
-      <li><strong>Hay artista y no hay fecha.</strong> Usa <a href={asset(localHref("es", "guides/find-an-old-concert/"))}>cómo encontrar la fecha y el setlist de un concierto de hace años</a>.</li>
+      <li><strong>Varias noches seguidas.</strong> Billie Eilish tocó en el Madison Square Garden el 16, el 17 y el 18 de octubre. Compara la fecha con la del boleto. Una foto tomada después de la medianoche lleva la fecha del día siguiente y puede hacerte creer que fue otra noche.</li>
+      <li><strong>Hay artista y no hay fecha.</strong> Usa la guía “<a href={asset(localHref("es", "guides/find-an-old-concert/"))}>Cómo encontrar la fecha y el setlist de un concierto de hace años</a>”.</li>
     </ul>
-    <p>Los boletos de papel, los que pagaste en efectivo en la entrada y las noches de antes de que tuvieras un teléfono con cámara pueden no dejar nada que buscar. Para esos, haz la lista de memoria por recinto, como se explica en <a href={asset(localHref("es", "guides/keep-track-of-concerts/"))}>cómo llevar un registro de los conciertos a los que has ido</a>.</p>
+    <p>Los boletos de papel, los que pagaste en efectivo en la entrada y las noches de antes de que tuvieras un teléfono con cámara pueden no dejar nada que buscar. Para esos, haz la lista de memoria por recinto, como se explica en la guía “<a href={asset(localHref("es", "guides/keep-track-of-concerts/"))}>Cómo llevar un registro de los conciertos a los que has ido</a>”.</p>
 
     <h2>Cómo hacerlo en Shows</h2>
-    <p>Pega la lista terminada en Shows: ve a Configuración, luego a Importar conciertos y luego a Notas. Revisas cada concierto antes de que se guarde. El formato, y qué hacer con una línea que solo tiene un mes o un año, está en <a href={asset(localHref("es", "guides/import-a-concert-list/"))}>cómo pasar una lista de conciertos de Notas o una hoja de cálculo a una app de conciertos</a>.</p>
+    <p>Pega la lista terminada en Shows: ve a Configuración, luego a Importar conciertos y luego a Notas. Revisas cada concierto antes de que se guarde. El formato, y qué hacer con una línea que solo tiene un mes o un año, está en la guía “<a href={asset(localHref("es", "guides/import-a-concert-list/"))}>Cómo pasar una lista de conciertos de Notas o una hoja de cálculo a una app de conciertos</a>”.</p>
     <p>Si encontraste un concierto en una foto o en una captura de pantalla de un boleto, puedes empezar con esa imagen en lugar de escribir. Necesitas Shows Pro para usar la app.</p>
   </TranslatedGuide>;
 }

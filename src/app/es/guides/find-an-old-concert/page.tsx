@@ -41,12 +41,12 @@ export default function Page() {
     </table></div>
     <p>Las dos noches abrieron y cerraron con las mismas canciones, y también coincide casi todo lo del medio. Las canciones solo resuelven la duda si recuerdas con claridad alguna de las diferencias. Por lo general necesitas algo que tenga fecha. En orden, de lo que más suele funcionar a lo que menos:</p>
     <ol>
-      <li><strong>Una foto de esa noche.</strong> En Fotos, en el iPhone, toca Buscar y escribe la ciudad, un mes y un año, como <code>agosto de 2010</code>, o <code>concierto</code>. Abre una foto y desliza hacia arriba para ver la fecha, la hora y un mapa. Ten en cuenta que una foto tomada después de la medianoche lleva la fecha del día siguiente. Si la búsqueda no la encuentra, prueba las otras formas de <a href={asset(localHref("es", "guides/find-concert-photos-on-iphone/"))}>cómo encontrar tus fotos y videos de conciertos en el iPhone</a>.</li>
+      <li><strong>Una foto de esa noche.</strong> En Fotos, en el iPhone, toca Buscar y escribe la ciudad, un mes y un año, como <code>agosto de 2010</code>, o <code>concierto</code>. Abre una foto y desliza hacia arriba para ver la fecha, la hora y un mapa. Ten en cuenta que una foto tomada después de la medianoche lleva la fecha del día siguiente. Si la búsqueda no la encuentra, prueba las otras formas de la guía “<a href={asset(localHref("es", "guides/find-concert-photos-on-iphone/"))}>Cómo encontrar tus fotos y videos de conciertos en el iPhone</a>”.</li>
       <li><strong>El correo del boleto.</strong> En Gmail, busca <code>from:ticketmaster (subject:tickets OR subject:order OR subject:confirmation) before:2011/01/01</code> y cambia el vendedor y el año. La fecha en que llegó el correo es el día en que compraste el boleto. La fecha del concierto está dentro del correo.</li>
       <li><strong>El día de la semana.</strong> Los resultados de búsqueda solo muestran la fecha, así que averigua qué día cayó. Si recuerdas que fuiste directo del trabajo y que no tenías nada a la mañana siguiente, un jueves encaja mejor que un miércoles.</li>
-      <li><strong>La persona con la que fuiste.</strong> Pídele que haga la misma búsqueda de fotos. Es posible que las suyas lleguen más atrás que las tuyas.</li>
+      <li><strong>La persona con la que fuiste.</strong> Pídele que haga la misma búsqueda de fotos. Es posible que su fototeca llegue más atrás que la tuya.</li>
       <li><strong>Tu cuenta de boletos.</strong> En Ticketmaster, inicia sesión y abre My Tickets (mis boletos). Los pedidos antiguos a veces aparecen y a veces no, así que prueba primero con el correo.</li>
-      <li><strong>Apple Wallet.</strong> Si el boleto estaba en Wallet, toca el botón Más y luego Vencidos. Para guardar lo que encuentres ahí, consulta <a href={asset(localHref("es", "guides/keep-a-digital-concert-ticket/"))}>cómo guardar un boleto digital de concierto como recuerdo</a>.</li>
+      <li><strong>Apple Wallet.</strong> Si el boleto estaba en Wallet, toca el botón Más y luego Vencidos. Para guardar lo que encuentres ahí, consulta la guía “<a href={asset(localHref("es", "guides/keep-a-digital-concert-ticket/"))}>Cómo guardar un boleto digital de concierto como recuerdo</a>”.</li>
     </ol>
     <p>Para esto se suele recomendar Timeline, el historial de recorridos de Google Maps. Rara vez ayuda: está desactivado a menos que lo hayas activado, y borra todo lo que tenga más de 3, 18 o 36 meses a menos que hayas desactivado esa opción.</p>
 
@@ -61,7 +61,7 @@ export default function Page() {
     <p>Si no encuentras nada, guarda el concierto de todos modos con el mes y el año que creas correctos, y escribe en tus notas que la fecha es una suposición. Puedes corregirla si la encuentras más adelante.</p>
 
     <h2>4. Guarda lo que encontraste</h2>
-    <p>Guarda la fecha, el recinto, las canciones y cómo averiguaste qué noche fue. Dónde guardarlo se explica en <a href={asset(localHref("es", "guides/keep-track-of-concerts/"))}>cómo llevar un registro de los conciertos a los que has ido</a>.</p>
+    <p>Guarda la fecha, el recinto, las canciones y cómo averiguaste qué noche fue. Dónde guardarlo se explica en la guía “<a href={asset(localHref("es", "guides/keep-track-of-concerts/"))}>Cómo llevar un registro de los conciertos a los que has ido</a>”.</p>
     <p>Shows hace el paso 1 dentro de la app. Escribe el artista y luego un año y una ciudad, y te muestra los conciertos que coinciden, con sus fechas y recintos. Elige el tuyo y el setlist se agrega con él si setlist.fm lo tiene. También puedes empezar con una foto de esa noche: Shows lee cuándo y dónde se tomó y busca un concierto que coincida, y así queda resuelta también la duda entre las dos noches.</p>
   </TranslatedGuide>;
 }
