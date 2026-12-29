@@ -58,7 +58,7 @@ export default function Page() {
     <p>For a small concert with no videos, write down the songs you are sure of and note that the list is incomplete.</p>
 
     <h2>6. Keep it with the concert</h2>
-    <p>Copy the songs somewhere you keep the date and your photos, along with the link to the page. The page can be corrected later, and the link takes you to the current version.</p>
+    <p>Copy the songs somewhere you keep the date and your photos, along with the link to the page. The page can be corrected later, and the link takes you to the current version. To listen to the songs in order, see <a href={asset("/guides/setlist-to-playlist/")}>how to turn a concert setlist into an Apple Music or Spotify playlist</a>.</p>
     <p>In Shows, the setlist comes in when you add the concert. Type the artist, the year and the city, and pick your night from the list. The other cases work like this:</p>
     <ul>
       <li><strong>No setlist yet.</strong> The concert is saved without one. While it has no songs, Shows looks again when you open the concert, up to once a day. It needs the exact date. You can also tap “Add songs manually”.</li>

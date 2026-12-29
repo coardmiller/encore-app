@@ -39,7 +39,7 @@ export default function Page() {
       <li><strong>AXS.</strong> Sign in at AXS.com and click “Your Tickets”, or tap the ticket icon at the bottom of the app. For past orders, sign in at AXS.com and click Orders, which lists your ticket transactions. Some venues have their own AXS account page, and the link to it is in the confirmation email.</li>
       <li><strong>Live Nation.</strong> For tickets you already bought, its <Out href="https://help.livenation.com/hc/en-us/articles/36339509492369">help page</Out> sends you to whichever company sold them. Look there.</li>
     </ul>
-    <p>An account shows only the orders made with the email address you signed in with. A ticket a friend transferred to you, and you accepted, is in your account too, and Ticketmaster may show its price as $0. If your friend kept both tickets on their phone, your account has no trace of the night.</p>
+    <p>An account shows only the orders made with the email address you signed in with. A ticket a friend transferred to you, and you accepted, is in your account too, and Ticketmaster may show its price as $0. If your friend kept both tickets on their phone, your account has no trace of the night. For StubHub and SeatGeek, guest orders and orders that have gone missing, see <a href={asset("/guides/see-past-ticketmaster-orders/")}>how to see your past orders on Ticketmaster, AXS, StubHub and SeatGeek</a>.</p>
 
     <h2>3. Look through your photos</h2>
     <p>In Photos on iPhone, tap the Search button and type <code>concert</code>. Tap the Sort and Filter button, then Captured, so the results run in the order they were taken. Scroll through and stop at each new stage. To check one month, try the city with it: <code>New York October 2024</code>. If that finds nothing, search the month alone.</p>
@@ -81,6 +81,6 @@ export default function Page() {
 
     <h2>Doing it in Shows</h2>
     <p>Paste the finished list into Shows: go to Settings, then Import concerts, then Notes. You check each concert before it is saved. The format, and what to do with a line that has only a month or a year, is in <a href={asset("/guides/import-a-concert-list/")}>how to move a concert list from Notes or a spreadsheet into a concert app</a>.</p>
-    <p>For a concert you found as a photo or a ticket screenshot, you can start from that picture instead of typing. You need Shows Pro to add more concerts than your free allowance.</p>
+    <p>For a concert you found as a photo or a ticket screenshot, you can start from that picture instead of typing. You need Shows Pro to use the app.</p>
   </ReadingPage>;
 }

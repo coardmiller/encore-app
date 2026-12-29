@@ -77,7 +77,7 @@ export default function Page() {
       <li><strong>Read the ready ones.</strong> Check the artist, date and venue on each, and deselect anything that is wrong. If a pasted line has a full date but no venue, Shows looks the venue up on setlist.fm.</li>
       <li><strong>Open Needs Review.</strong> This holds lines without an exact day and lines it could not read. For Wilco it searches for their concerts at the Riviera in 2014. Pick your night, or tap “Add anyway” to keep December 2014 as the date. It does not choose for you.</li>
       <li><strong>Look at the labels.</strong> “Might already be in Shows” means there is a concert by that artist that could be the same one. Those start deselected.</li>
-      <li><strong>Tap Add.</strong> All the selected concerts go in together. You need Shows Pro to add more than your free allowance.</li>
+      <li><strong>Tap Add.</strong> All the selected concerts go in together. You need Shows Pro to use the app.</li>
     </ol>
     <p>The import brings in concert details, not photos or setlists. Open a concert with an exact date and Shows looks for its setlist.</p>
 

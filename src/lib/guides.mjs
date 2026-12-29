@@ -19,7 +19,7 @@ export const GUIDES = [
     description: "A worked example: finding the exact night of an Arcade Fire concert from 2010, telling two nights at the same venue apart, and what to do when the concert is not listed anywhere.",
     summary: "A worked example: finding the exact night, telling two nights at one venue apart, and what to do when the concert is not listed.",
     published: "2026-12-11",
-    updated: "2026-12-11",
+    updated: "2026-12-28",
     ct: "web-g-old-concert",
   },
   {
@@ -28,7 +28,7 @@ export const GUIDES = [
     description: "A worked example: finding the right setlist for one of two Pearl Jam nights at Wrigley Field, plus the opening act, festival sets, and setlists that are missing or incomplete.",
     summary: "A worked example: picking the right one of two nights, finding the opening act and festival sets, and what to do when a setlist is missing or incomplete.",
     published: "2026-12-23",
-    updated: "2026-12-23",
+    updated: "2026-12-28",
     ct: "web-g-setlist",
   },
   {
@@ -66,6 +66,33 @@ export const GUIDES = [
     published: "2026-12-28",
     updated: "2026-12-28",
     ct: "web-g-photos",
+  },
+  {
+    slug: "see-past-ticketmaster-orders",
+    title: "How to see your past orders on Ticketmaster, AXS, StubHub and SeatGeek",
+    description: "Where each ticket seller keeps old orders, how far back they go, and what to do when one is missing, following one Olivia Rodrigo concert from 2024 through all four.",
+    summary: "A worked example: where each seller keeps old orders, how far back they go, and what to do about guest checkouts, transfers and other email addresses.",
+    published: "2026-12-28",
+    updated: "2026-12-28",
+    ct: "web-g-ticket-orders",
+  },
+  {
+    slug: "keep-a-digital-concert-ticket",
+    title: "How to keep a digital concert ticket as a keepsake",
+    description: "A worked example with The Strokes at Red Rocks: getting a picture of a mobile ticket, finding expired tickets in Apple Wallet, saving the email as a PDF, and official souvenir tickets.",
+    summary: "A worked example: a picture of the ticket, expired tickets in Apple Wallet, the confirmation email as a PDF, and official souvenir tickets.",
+    published: "2026-12-28",
+    updated: "2026-12-28",
+    ct: "web-g-keep-ticket",
+  },
+  {
+    slug: "setlist-to-playlist",
+    title: "How to turn a concert setlist into an Apple Music or Spotify playlist",
+    description: "A worked example with 35 songs from a Paul McCartney concert: finding the right setlist, building the playlist in Apple Music or Spotify, and dealing with covers, medleys and live versions.",
+    summary: "A worked example: finding the right setlist, building the playlist in either app, and dealing with covers, medleys, unreleased songs and live versions.",
+    published: "2026-12-28",
+    updated: "2026-12-28",
+    ct: "web-g-playlist",
   },
 ];
 

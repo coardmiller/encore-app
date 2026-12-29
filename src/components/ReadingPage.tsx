@@ -16,7 +16,7 @@ export function ReadingPage({ title, ct, lead, updated, children }: { title: str
       <div className="reading-body">{children}</div>
       <aside className="reading-get" aria-label="Get Shows">
         <img src={asset("/app-icon.png")} width="64" height="64" alt=""/>
-        <div><p><strong>Shows</strong> is a concert tracker for iPhone. Free to download; Shows Pro is needed to keep adding concerts.</p><Download ct={ct}/></div>
+        <div><p><strong>Shows</strong> is a concert tracker for iPhone. Free to download; Shows Pro is needed to use it.</p><Download ct={ct}/></div>
       </aside>
     </article>
     <footer className="max-w-[760px] mx-auto px-6 pb-12 flex flex-wrap gap-5 text-[13px]" style={{ color: "var(--encore-muted)" }}>
