@@ -52,7 +52,7 @@ export default function Page() {
     <p>Exportez ensuite un fichier CSV :</p>
     <ul>
       <li><strong>Numbers :</strong> Fichier, Exporter vers, CSV.</li>
-      <li><strong>Excel :</strong> Fichier, Enregistrer sous, puis CSV UTF-8. L’option CSV simple peut abîmer les noms avec des accents, comme Sigur Rós. Avec des réglages français, Excel sépare les colonnes par des points-virgules, que Shows ne lit pas. Ouvrez le fichier dans un éditeur de texte et remplacez les <code>;</code> par des virgules.</li>
+      <li><strong>Excel :</strong> Fichier, Enregistrer sous, puis CSV UTF-8. L’option CSV simple peut abîmer les noms avec des accents, comme Sigur Rós.</li>
       <li><strong>Google Sheets :</strong> Fichier, Télécharger, Valeurs séparées par des virgules.</li>
     </ul>
     <p>Ce sont généralement les dates qui posent problème. Une feuille de calcul exporte souvent une date sous la forme 8/29/2024, quoi que vous ayez tapé. Dans Excel ou Google Sheets, ajoutez une colonne avec <code>=TEXT(B2,&quot;yyyy-mm-dd&quot;)</code>, où B2 est la première date, et recopiez la formule vers le bas. Avec des réglages français, Google Sheets demande un point-virgule (<code>=TEXT(B2;&quot;yyyy-mm-dd&quot;)</code>). Dans Excel en français, la formule s’écrit <code>=TEXTE(B2;&quot;aaaa-mm-jj&quot;)</code>. Copiez cette colonne et collez-la sur les anciennes dates, en valeurs uniquement. La formule est faite pour les dates complètes. Tapez ensuite à la main les dates partielles comme 2014-12, dans des cellules au format texte brut.</p>
@@ -62,7 +62,7 @@ export default function Page() {
     <p>Dans Shows, allez dans Réglages, puis Importer des concerts, et choisissez où se trouve la liste :</p>
     <ul>
       <li><strong>Notes :</strong> collez les lignes et touchez « Trouver les concerts ». Les virgules ne sont pas obligatoires, et l’app lit aussi des formes comme « 5/3/94 Nirvana @ Roseland Ballroom ».</li>
-      <li><strong>Feuille de calcul :</strong> choisissez le fichier CSV. Les colonnes artist et date doivent être présentes, mais une date peut être vide. Les dates doivent avoir la forme 2024-08-29, 2024-08 ou 2024. Si votre feuille est courte et que ses dates sont écrites autrement, copiez plutôt les cellules et collez-les sous Notes.</li>
+      <li><strong>Feuille de calcul :</strong> choisissez le fichier CSV. Les colonnes artist et date doivent être présentes, mais une date peut être vide. Les dates doivent avoir la forme 2024-08-29, 29.08.2024, 2024-08 ou 2024. Si votre feuille est courte et que ses dates sont écrites autrement, copiez plutôt les cellules et collez-les sous Notes.</li>
       <li><strong>setlist.fm :</strong> tapez votre nom d’utilisateur pour importer tous les concerts que vous avez marqués « I was there » (j’y étais).</li>
     </ul>
     <p>Rien n’est encore enregistré. Pour l’exemple, Shows affiche sept concerts prêts et un sous À vérifier :</p>

@@ -135,7 +135,7 @@ export default {
     "keep-track-of-concerts": { description: "ほかには残らないので自分で書いておきたいこと、あとから調べられること、4つの記録場所の比較、記録していなかった何年分ものコンサートをまとめて記録する方法。", published: "2026-12-28", updated: "2026-12-28" },
     "find-an-old-concert": { description: "実際の例で説明します。2010年のArcade Fireのコンサートの正確な日付を見つけ、同じ会場で2日続いた公演のどちらだったかを見分けます。コンサートがどこにも載っていないときの対処法もあります。", published: "2026-12-28", updated: "2026-12-28" },
     "find-a-concert-setlist": { description: "実際の例で説明します。Wrigley Fieldで2日間行われたPearl Jamの公演から、正しいセットリストを見つけます。前座やフェスのセットの探し方、セットリストがないときや途中までしか載っていないときの対処法もあります。", published: "2026-12-28", updated: "2026-12-28" },
-    "import-a-concert-list": { description: "実際の例で説明します。メモにばらばらに書いた8行を、アプリが読み取れるリストに直します。抜けている日付の扱い、スプレッドシートの正しい書き出し方、読み込み結果の確認方法もあります。", published: "2026-12-28", updated: "2026-12-28" },
+    "import-a-concert-list": { description: "実際の例で説明します。メモにばらばらに書いた8行を、アプリが読み取れるリストに直します。抜けている日付の扱い、スプレッドシートの正しい書き出し方、読み込み結果の確認方法もあります。", published: "2026-12-28", updated: "2027-01-01" },
     "concert-wrapped": { description: "実際の例で説明します。2026年の9件のコンサートを集め、アーティスト、会場、都市、マイルを正しく数えて、投稿できる画像にします。", published: "2026-12-28", updated: "2026-12-28" },
     "find-your-past-concerts": { description: "チケットのメール、TicketmasterとAXSのアカウント、iPhoneの写真、カレンダー、銀行の明細から、行ったコンサートのリストを作ります。検索に入力する言葉をそのまま載せ、Billie Eilishの1つのコンサートをすべての場所で探します。", published: "2026-12-28", updated: "2026-12-28" },
     "find-concert-photos-on-iphone": { description: "Rose Bowlで2日間行われたColdplayの公演を例に説明します。「写真」で都市、月、「コンサート」を検索し、地図を使い、位置情報のない写真を直して、アルバムを作ります。", published: "2026-12-28", updated: "2026-12-28" },

@@ -55,14 +55,14 @@ export default function Page() {
       <li><strong>Excel:</strong> Archivo, Guardar como (Save As) y luego CSV UTF-8. La opción de CSV simple puede dañar los nombres con acentos, como Sigur Rós.</li>
       <li><strong>Google Sheets:</strong> Archivo, Descargar (Download), Valores separados por comas (Comma Separated Values).</li>
     </ul>
-    <p>Las fechas son lo que más suele fallar. Muchas veces la hoja de cálculo exporta la fecha como 29/8/2024 sin importar cómo la escribiste. En Excel o Google Sheets, agrega una columna con <code>=TEXT(B2,&quot;yyyy-mm-dd&quot;)</code>, donde B2 es la primera fecha, y cópiala hacia abajo. Si tu Excel está en español, la fórmula es <code>=TEXTO(B2,&quot;aaaa-mm-dd&quot;)</code>. Copia esa columna y pégala sobre las fechas anteriores solo como valores. La fórmula es para fechas completas, así que escribe después a mano las parciales, como 2014-12, en celdas con formato de texto sin formato.</p>
+    <p>Las fechas son lo que más suele fallar. Muchas veces la hoja de cálculo exporta la fecha como 7/8/2024 sin importar cómo la escribiste. En Excel o Google Sheets, agrega una columna con <code>=TEXT(B2,&quot;yyyy-mm-dd&quot;)</code>, donde B2 es la primera fecha, y cópiala hacia abajo. Si tu Excel está en español, la fórmula es <code>=TEXTO(B2,&quot;aaaa-mm-dd&quot;)</code>. Copia esa columna y pégala sobre las fechas anteriores solo como valores. La fórmula es para fechas completas, así que escribe después a mano las parciales, como 2014-12, en celdas con formato de texto sin formato.</p>
     <p>Abre el CSV terminado en un editor de texto y lee algunas líneas. Si ahí las fechas empiezan por el año, están bien.</p>
 
     <h2>5. Impórtala en Shows</h2>
     <p>En Shows, ve a Configuración, luego a Importar conciertos, y elige dónde está la lista:</p>
     <ul>
       <li><strong>Notas:</strong> pega las líneas y toca “Buscar conciertos”. Las comas no son obligatorias, y también lee formatos como “5/3/94 Nirvana @ Roseland Ballroom”.</li>
-      <li><strong>Hoja de cálculo:</strong> elige el archivo CSV. Las columnas de artista y fecha tienen que estar, aunque una fecha puede quedar en blanco. Las fechas tienen que ser 2024-08-29, 2024-08 o 2024. Si es una hoja corta con otros formatos de fecha, copia las celdas y pégalas en Notas.</li>
+      <li><strong>Hoja de cálculo:</strong> elige el archivo CSV. Las columnas de artista y fecha tienen que estar, aunque una fecha puede quedar en blanco. Las fechas tienen que ser 2024-08-29, 29.08.2024, 2024-08 o 2024. Si es una hoja corta con otros formatos de fecha, copia las celdas y pégalas en Notas.</li>
       <li><strong>setlist.fm:</strong> escribe tu nombre de usuario para importar todos los conciertos que marcaste con “I was there”.</li>
     </ul>
     <p>Todavía no se guarda nada. En el ejemplo, Shows muestra siete conciertos listos y uno en Se debe revisar:</p>

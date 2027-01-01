@@ -55,7 +55,6 @@ export default function Page() {
       <li><strong>Excel:</strong> „Datei“, „Speichern unter“, dann „CSV UTF-8“. Bei der einfachen CSV-Option können Namen mit Akzenten wie Sigur Rós beschädigt werden.</li>
       <li><strong>Google Sheets:</strong> „Datei“, „Herunterladen“, „Kommagetrennte Werte“.</li>
     </ul>
-    <p>Shows braucht Kommas als Trennzeichen. Trennt deine Datei die Spalten mit Semikolons, kopiere die Zellen und füge sie in Shows unter „Notizen“ ein.</p>
     <p>Am häufigsten geht dabei das Datum schief. Eine Tabelle exportiert es oft als 8/29/2024, egal was du eingetippt hast. Füge in Excel oder Google Sheets eine Spalte mit <code>=TEXT(B2,&quot;yyyy-mm-dd&quot;)</code> hinzu, wobei B2 das erste Datum ist, und füll sie nach unten aus. In einem deutschen Excel lautet die Formel <code>=TEXT(B2;&quot;JJJJ-MM-TT&quot;)</code>. Kopiere diese Spalte und füge sie nur als Werte über den alten Daten ein. Die Formel ist für vollständige Daten gedacht. Unvollständige wie 2014-12 tippst du danach von Hand ein, in Zellen, die als reiner Text formatiert sind.</p>
     <p>Öffne die fertige CSV-Datei in einem Texteditor und lies ein paar Zeilen. Wenn die Daten dort mit dem Jahr anfangen, stimmen sie.</p>
 
@@ -63,7 +62,7 @@ export default function Page() {
     <p>Öffne in Shows „Einstellungen“, dann „Konzerte importieren“, und wähle aus, wo die Liste ist:</p>
     <ul>
       <li><strong>„Notizen“:</strong> Füge die Zeilen ein und tippe auf „Konzerte finden“. Kommas müssen nicht sein. Auch Zeilen wie „5/3/94 Nirvana @ Roseland Ballroom“ werden gelesen.</li>
-      <li><strong>„Tabelle“:</strong> Wähle die CSV-Datei. Die Spalten „artist“ und „date“ müssen da sein, ein Datum darf aber leer bleiben. Daten müssen so aussehen: 2024-08-29, 2024-08 oder 2024. Bei einer kurzen Tabelle mit anderen Datumsformaten kopierst du die Zellen und fügst sie stattdessen unter „Notizen“ ein.</li>
+      <li><strong>„Tabelle“:</strong> Wähle die CSV-Datei. Die Spalten „artist“ und „date“ müssen da sein, ein Datum darf aber leer bleiben. Daten müssen so aussehen: 2024-08-29, 29.08.2024, 2024-08 oder 2024. Bei einer kurzen Tabelle mit anderen Datumsformaten kopierst du die Zellen und fügst sie stattdessen unter „Notizen“ ein.</li>
       <li><strong>„setlist.fm“:</strong> Gib deinen Benutzernamen ein, um jedes Konzert zu übernehmen, das du mit „I was there“ (Ich war dabei) markiert hast.</li>
     </ul>
     <p>Noch ist nichts gesichert. Im Beispiel zeigt Shows sieben Konzerte als bereit an und eins unter „Überprüfung erforderlich“:</p>
