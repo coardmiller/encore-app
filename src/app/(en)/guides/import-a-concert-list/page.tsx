@@ -70,7 +70,7 @@ export default function Page() {
     <p>In Shows, go to Settings, then Import concerts, and choose where the list is:</p>
     <ul>
       <li><strong>Notes:</strong> paste the lines and tap “Find concerts”. Commas are not required, and it also reads forms like “5/3/94 Nirvana @ Roseland Ballroom”.</li>
-      <li><strong>Spreadsheet:</strong> choose the CSV file. The artist and date columns must be there, though a date can be blank. Dates have to be 2024-08-29, 2024-08 or 2024. For a short sheet with other date styles, copy the cells and paste them under Notes instead.</li>
+      <li><strong>Spreadsheet:</strong> choose the CSV file. The artist and date columns must be there, though a date can be blank. Dates have to be 2024-08-29, 29.08.2024, 2024-08 or 2024. For a short sheet with other date styles, copy the cells and paste them under Notes instead.</li>
       <li><strong>setlist.fm:</strong> type your username to bring in every concert you marked “I was there”.</li>
     </ul>
     <p>Nothing is saved yet. For the example, Shows lists seven concerts as ready and one under Needs Review:</p>

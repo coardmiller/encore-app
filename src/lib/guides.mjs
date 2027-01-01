@@ -37,7 +37,7 @@ export const GUIDES = [
     description: "A worked example: turning eight untidy lines from Notes into a list an app can read, dealing with missing dates, exporting a spreadsheet correctly, and checking the result.",
     summary: "A worked example: cleaning up eight untidy lines, dealing with missing dates, exporting a spreadsheet, and checking the import.",
     published: "2026-12-23",
-    updated: "2026-12-23",
+    updated: "2027-01-01",
     ct: "web-g-import",
   },
   {
