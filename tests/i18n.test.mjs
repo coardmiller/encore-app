@@ -7,6 +7,7 @@ import { GUIDES, guidePath } from "../src/lib/guides.mjs";
 import { LANGS, SHARED_PAGES, STRINGS, TRANSLATIONS, langPath, langUrl, languagesOf } from "../src/lib/i18n/index.mjs";
 import { ROUNDUP } from "../src/lib/roundup.mjs";
 import { SITE_URL } from "../src/lib/site.mjs";
+import { CONCERT_LOG } from "../src/lib/tools.mjs";
 
 const root = new URL("../", import.meta.url);
 const out = new URL("out/", root);
@@ -21,7 +22,7 @@ const hreflangs = (html) => Object.fromEntries(tags(html, "link").filter((l) => 
 const jsonLd = (html) => [...html.matchAll(/<script type="application\/ld\+json">(.*?)<\/script>/gs)].flatMap(([, s]) => { const d = JSON.parse(s); return d["@graph"] ?? [d]; });
 const visible = (html) => decode(html.replace(/<script[\s\S]*?<\/script>/g, "").replace(/<!--.*?-->/g, "").replace(/<[^>]+>/g, "\n"));
 
-const everyPath = [...SHARED_PAGES, ...GUIDES.map(guidePath), ROUNDUP.path, "privacy/", "terms/"];
+const everyPath = [...SHARED_PAGES, ...GUIDES.map(guidePath), ROUNDUP.path, CONCERT_LOG.path, "privacy/", "terms/"];
 const built = everyPath.flatMap((path) => languagesOf(path).map((lang) => [lang, path]));
 
 // The same keys and list lengths, so nothing is missing from a language.
@@ -92,6 +93,13 @@ test("App Store links on translated pages carry the language", () => {
     const cts = tags(page(lang, path), "a").filter((a) => a.href?.startsWith("https://apps.apple.com/")).map((a) => new URL(a.href).searchParams.get("ct"));
     for (const ct of cts) assert.ok(ct.endsWith(`-${lang}`), `${langPath(lang, path)}: ${ct}`);
     if (path !== "support/") assert.ok(cts.length, `${langPath(lang, path)} has no App Store link`);
+  }
+});
+
+test("the free trial is under the App Store button on every guide and the concert log, and nowhere else", () => {
+  for (const [lang, path] of built) {
+    const found = page(lang, path).split(`<p class="trial">${STRINGS[lang].trial}</p>`).length - 1;
+    assert.equal(found, /^(guides|tools)\/./.test(path) ? 1 : 0, langPath(lang, path));
   }
 });
 

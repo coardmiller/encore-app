@@ -11,6 +11,7 @@ export default {
   },
   iconAlt: "Showsのアプリアイコン",
   about: "は、iPhone用のコンサート記録アプリです。ダウンロードは無料です。使うにはShows Proが必要です。",
+  trial: "14日間無料。",
   home: {
     title: "Shows：コンサートとライブの記録アプリ（iPhone用）",
     description: "コンサートを忘れない。写真、ビデオ、セットリスト、メモ、統計を、iPhoneの自分だけのコンサートジャーナルに残せます。",

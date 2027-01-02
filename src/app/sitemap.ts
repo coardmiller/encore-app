@@ -3,6 +3,7 @@ import { SITE_UPDATED } from "@/lib/site.mjs";
 import { hreflang, languagesOf, langUrl, translatedGuide } from "@/lib/i18n/index.mjs";
 import { GUIDES, guidePath } from "@/lib/guides.mjs";
 import { ROUNDUP } from "@/lib/roundup.mjs";
+import { CONCERT_LOG } from "@/lib/tools.mjs";
 import { EFFECTIVE as PRIVACY_EFFECTIVE } from "./(en)/privacy/effective";
 import { EFFECTIVE as TERMS_EFFECTIVE } from "./(en)/terms/effective";
 export const dynamic = "force-static";
@@ -10,7 +11,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const pages = [
     ["", SITE_UPDATED], ["faq/", SITE_UPDATED],
     ...GUIDES.map((g) => [guidePath(g), g.updated]),
-    [ROUNDUP.path, ROUNDUP.updated],
+    [ROUNDUP.path, ROUNDUP.updated], [CONCERT_LOG.path, CONCERT_LOG.updated],
     ["guides/", SITE_UPDATED], ["support/", SITE_UPDATED],
     ["privacy/", PRIVACY_EFFECTIVE], ["terms/", TERMS_EFFECTIVE],
   ];

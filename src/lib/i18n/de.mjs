@@ -11,6 +11,7 @@ export default {
   },
   iconAlt: "App-Symbol von Shows",
   about: " ist ein Konzert-Tracker fürs iPhone. Der Download ist kostenlos. Für die Nutzung brauchst du Shows Pro.",
+  trial: "14 Tage kostenlos.",
   home: {
     title: "Shows: Konzert-Tracker und Konzerttagebuch für iPhone",
     description: "Nie ein Konzert vergessen: Fotos, Videos, Setlists, Notizen und Statistiken in einem privaten Konzertjournal für iPhone.",

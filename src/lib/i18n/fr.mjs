@@ -11,6 +11,7 @@ export default {
   },
   iconAlt: "Icône de l’app Shows",
   about: " est un journal de concerts pour iPhone. Le téléchargement est gratuit. Shows Pro est nécessaire pour utiliser l’app.",
+  trial: "Gratuit pendant 14 jours.",
   home: {
     title: "Shows : journal et suivi de concerts pour iPhone",
     description: "N’oubliez aucun concert : photos, vidéos, setlists, notes et statistiques dans un journal de concerts privé pour iPhone.",

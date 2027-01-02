@@ -1,5 +1,6 @@
 import { GUIDES, guidePath } from "./guides.mjs";
 import { ROUNDUP } from "./roundup.mjs";
+import { CONCERT_LOG } from "./tools.mjs";
 
 // One source for the facts about Shows that the FAQ page, the structured data and
 // /llms.txt all read from, so the three never disagree. Keep every answer true to
@@ -40,4 +41,5 @@ export const PAGES = [
   ["faq/", "Questions and answers", "What Shows does, what it costs, whether you need an account and where your concerts are kept."],
   ...GUIDES.map((g) => [guidePath(g), g.title, g.summary]),
   [ROUNDUP.path, ROUNDUP.title, ROUNDUP.summary],
+  [CONCERT_LOG.path, CONCERT_LOG.title, CONCERT_LOG.summary],
 ];

@@ -11,6 +11,7 @@ export default {
   },
   iconAlt: "Ícono de la app Shows",
   about: " es un registro de conciertos para iPhone. Se descarga gratis. Se necesita Shows Pro para usar la app.",
+  trial: "Gratis durante 14 días.",
   home: {
     title: "Shows: registro y diario de conciertos para iPhone",
     description: "Nunca olvides un concierto: fotos, videos, setlists, notas y estadísticas en un diario de conciertos privado para iPhone.",
