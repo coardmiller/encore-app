@@ -27,6 +27,7 @@ html,body{background:var(--encore-bg);color:var(--encore-text);overflow-x:clip;m
 .reading-get strong{color:var(--encore-text)}
 .reading-get .store-badge{display:inline-block;line-height:0}
 .reading-get .store-badge img{height:48px;width:auto;display:block}
+.reading-get .trial{margin:12px 0 0}
 .languages{display:flex;flex-wrap:wrap;gap:8px 20px;width:100%}
 .languages a[aria-current]{color:var(--encore-text)}
 .reading-body .in-english{font-size:15px;font-weight:400;letter-spacing:0;color:var(--encore-muted)}
@@ -34,4 +35,4 @@ html,body{background:var(--encore-bg);color:var(--encore-text);overflow-x:clip;m
 :lang(ja) :is(h1,h2,h3,dt){letter-spacing:0!important;line-height:1.35!important}
 :lang(ja) :is(h1,h2,h3,p,dt,dd,figcaption){line-break:strict}
 :lang(ja) :is(h1,h2,h3,dt){word-break:auto-phrase;text-wrap:balance}
-.reading a:focus-visible{outline:3px solid #ff4436;outline-offset:4px;border-radius:5px}
+.reading :is(a,button):focus-visible{outline:3px solid #ff4436;outline-offset:4px;border-radius:5px}

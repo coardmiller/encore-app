@@ -15,6 +15,8 @@ export default {
   iconAlt: "Shows app icon",
   // Follows the bold word "Shows" in the box at the end of the questions and the guides.
   about: " is a concert tracker for iPhone. Free to download; Shows Pro is needed to use it.",
+  // Under the App Store button on the guides and the printable concert log.
+  trial: "Free for 14 days.",
   home: {
     title: "Shows: Concert Tracker & Gig Diary for iPhone",
     description: "Never forget a show: photos, videos, setlists, notes and stats in a private concert journal for iPhone.",

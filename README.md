@@ -9,7 +9,7 @@ Shows went live on December 1, 2026 (`APP_STORE_LIVE = true` in `src/lib/site.mj
 
 ## Search engines and AI assistants (December 11, 2026)
 
-`src/lib/facts.mjs` is the one place the facts about Shows are written down. The FAQ page, the questions on the home page, the structured data (`src/components/JsonLd.tsx`) and `/llms.txt` and `/llms-full.txt` (`src/lib/llms.mjs`) are all built from it, so change a fact there and nowhere else. Keep it true to the app and to `src/lib/legal.json`, and keep prices out of it: they are shown in the app.
+`src/lib/facts.mjs` is the one place the facts about Shows are written down. The FAQ page, the questions on the home page, the structured data (`src/components/JsonLd.tsx`) and `/llms.txt` and `/llms-full.txt` (`src/lib/llms.mjs`) are all built from it, so change a fact there and nowhere else. Keep it true to the app and to `src/lib/legal.json`, and keep prices out of it: they are shown in the app. The line about the free trial, under the App Store button on the guides and the printable concert log, is `trial` in each `src/lib/i18n/` file. Change all five when the trial changes.
 
 The App Store rating in the structured data is read from Apple when the site is built and left out if that fails. `robots.txt` names the AI crawlers and allows them. Guides live in `src/app/(en)/guides/`; what they say about other products was checked against those products' own pages on December 11, 2026, and should be rechecked before it is extended.
 
@@ -19,7 +19,9 @@ The App Store rating in the structured data is read from Apple when the site is 
 
 `src/lib/roundup.mjs` holds the title, dates, app list and questions for the page comparing concert tracker apps, `/best-concert-tracker-apps/`. Its prices and facts about other apps were checked on its `updated` date. Check them all again before changing that date, and at least every three months.
 
-Each page's App Store link has its own campaign name (`ct`), so App Store Connect shows which page a download came from. The home page is `website`, the FAQ is `web-faq`, the guides index is `web-guides`, the app comparison is `web-roundup` and each guide is `web-g-` plus a short name. The Safari banner is `website-banner` on every page. If the visitor came from ChatGPT, Perplexity, Gemini, Copilot or Claude, `src/components/AiSource.tsx` adds that name to the end in the browser, such as `web-faq-chatgpt`. It stores and sends nothing, so it only works on the first page of the visit.
+Each page's App Store link has its own campaign name (`ct`), so App Store Connect shows which page a download came from. The home page is `website`, the FAQ is `web-faq`, the guides index is `web-guides`, the app comparison is `web-roundup`, the printable concert log is `web-tool-log` and each guide is `web-g-` plus a short name. The Safari banner is `website-banner` on every page. If the visitor came from ChatGPT, Perplexity, Gemini, Copilot or Claude, `src/components/AiSource.tsx` adds that name to the end in the browser, such as `web-faq-chatgpt`. It stores and sends nothing, so it only works on the first page of the visit.
+
+`src/lib/tools.mjs` holds the title, descriptions and date of the printable concert log, `/tools/concert-log/`. It is only in English. Its print styles are in `concert-log.css` beside the page.
 
 IndexNow tells Bing, and the engines that use Bing's index, about new and changed pages. `public/c9a39866f0c14f2878632e42eaf8f429.txt` is the key that proves the site is ours. It is public by design; keep it in place. After a deploy is live, run `npm run build && npm run indexnow`. To send only some pages, run `npm run indexnow -- --urls <url> <url>`. Add `--dry-run` to see what would be sent without sending it. The script sends nothing if the key file is not live yet.
 
@@ -27,7 +29,7 @@ IndexNow tells Bing, and the engines that use Bing's index, about new and change
 
 ## Languages (December 28, 2026)
 
-The site is in English, Spanish, French, German and Japanese. English keeps its addresses. The others are under `/es/`, `/fr/`, `/de/` and `/ja/` with the same paths. The home page, the questions, the guides index and support are in every language. Privacy, terms and the app comparison are only in English. Nobody is redirected by browser language; the links are in the footer.
+The site is in English, Spanish, French, German and Japanese. English keeps its addresses. The others are under `/es/`, `/fr/`, `/de/` and `/ja/` with the same paths. The home page, the questions, the guides index and support are in every language. Privacy, terms, the app comparison and the printable concert log are only in English. Nobody is redirected by browser language; the links are in the footer.
 
 - **Words.** One file per language: `src/lib/i18n/es.mjs`, `fr.mjs`, `de.mjs`, `ja.mjs`. `en.mjs` has the English home page, menus and labels; the English questions are in `facts.mjs`, guides in `guides.mjs` and support in `legal.json`. When English changes, change the same text in the four files. The questions stay in the English order.
 - **Wording.** App terms and the tagline follow the app's String Catalog and App Store pages. Spanish is Latin American (the app's `es-419`), with tú. German uses du, French vous, Japanese です/ます. Apple's names, such as Einstellungen or Fototeca, are Apple's own translations.

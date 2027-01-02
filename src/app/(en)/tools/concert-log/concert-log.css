@@ -1,0 +1,27 @@
+.print-button{font:inherit;font-size:15px;font-weight:600;line-height:1.4;color:var(--encore-text);background:none;border:1px solid var(--encore-border);border-radius:10px;padding:9px 18px;cursor:pointer}
+.print-button:hover{border-color:var(--encore-muted)}
+.log-sheet{margin-top:48px;padding:24px;background:#fff;color:#000;color-scheme:light;overflow-x:auto}
+.log-sheet:focus-visible{outline:3px solid #ff4436;outline-offset:4px}
+.log-sheet table{width:100%;min-width:640px;table-layout:fixed;border-collapse:collapse}
+.log-sheet caption{text-align:left;font-size:20px;font-weight:650;letter-spacing:-.02em;padding-bottom:12px}
+.log-sheet th,.log-sheet td{border:1px solid #999;padding:0 6px;text-align:left}
+.log-sheet th{height:28px;font-size:12px;font-weight:600;white-space:nowrap}
+.log-sheet td{height:36px}
+.log-sheet th:nth-child(1){width:11%}
+.log-sheet th:nth-child(2){width:19%}
+.log-sheet th:nth-child(3){width:18%}
+.log-sheet th:nth-child(4){width:14%}
+.log-sheet th:nth-child(5){width:17%}
+
+/* One portrait page on US Letter and A4: 20 rows of .42in plus the heading come to about 9.2in. */
+@media print{
+  @page{margin:.5in}
+  :root{color-scheme:light}
+  html,body,.reading{background:#fff!important}
+  .reading{min-height:0!important}
+  .reading>nav,.reading>footer,.reading>article>:not(.log-sheet){display:none}
+  .reading>article{max-width:none;margin:0;padding:0}
+  .log-sheet{margin:0;padding:0;overflow:visible}
+  .log-sheet table{min-width:0}
+  .log-sheet td{height:.42in}
+}
