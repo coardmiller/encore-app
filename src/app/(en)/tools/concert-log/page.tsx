@@ -31,6 +31,6 @@ export default function Page() {
     <p>Press Print, or Command-P on a Mac and Ctrl-P on Windows. Only the sheet prints.</p>
     <PrintButton/>
     <h2>Keep the log on your iPhone</h2>
-    <p>The Shows app keeps the same log, with the setlist and your photos attached to each concert. Type the band and the year, and it finds the concert and saves the setlist if setlist.fm has one. There are no ads and you don’t need an account.</p>
+    <p>The Shows app keeps the same log, with the setlist and your photos attached to each concert. Pick the band and type the year, and it finds the concert and saves the setlist if setlist.fm has one. There are no ads and you don’t need an account.</p>
   </ReadingPage>;
 }
