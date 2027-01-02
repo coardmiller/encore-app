@@ -39,7 +39,7 @@ export function AlternativePage({ slug, ct, lead, facts, children }: { slug: str
   const checked = longDate(page.updated);
   return <ReadingPage title={title} path={path} ct={ct} lead={lead}>
     <AlternativeJsonLd page={page}/>
-    <p>This page is written by the maker of Shows. The facts about <a href={url} rel="noopener">{app}</a> come from its store listings and its maker’s own pages. We did not install or test it.</p>
+    <p>This page is written by the maker of Shows. The facts about <a href={url} rel="noopener">{app}</a> come from its store listings and its maker’s own pages.</p>
     <p className="text-[13px]">Checked on {checked}</p>
 
     <h2>Shows and {app} compared</h2>
