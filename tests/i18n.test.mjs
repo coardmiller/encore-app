@@ -2,11 +2,12 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { execFileSync } from "node:child_process";
 import { existsSync, readdirSync, readFileSync } from "node:fs";
+import { ALTERNATIVES } from "../src/lib/alternatives.mjs";
 import { FAQ, FEATURES } from "../src/lib/facts.mjs";
 import { GUIDES, guidePath } from "../src/lib/guides.mjs";
 import { LANGS, SHARED_PAGES, STRINGS, TRANSLATIONS, langPath, langUrl, languagesOf } from "../src/lib/i18n/index.mjs";
 import { ROUNDUP } from "../src/lib/roundup.mjs";
-import { SITE_URL } from "../src/lib/site.mjs";
+import { PAGE_CT, SITE_URL, longDate } from "../src/lib/site.mjs";
 import { CONCERT_LOG } from "../src/lib/tools.mjs";
 
 const root = new URL("../", import.meta.url);
@@ -22,7 +23,7 @@ const hreflangs = (html) => Object.fromEntries(tags(html, "link").filter((l) => 
 const jsonLd = (html) => [...html.matchAll(/<script type="application\/ld\+json">(.*?)<\/script>/gs)].flatMap(([, s]) => { const d = JSON.parse(s); return d["@graph"] ?? [d]; });
 const visible = (html) => decode(html.replace(/<script[\s\S]*?<\/script>/g, "").replace(/<!--.*?-->/g, "").replace(/<[^>]+>/g, "\n"));
 
-const everyPath = [...SHARED_PAGES, ...GUIDES.map(guidePath), ROUNDUP.path, CONCERT_LOG.path, "privacy/", "terms/"];
+const everyPath = [...SHARED_PAGES, ...GUIDES.map(guidePath), ROUNDUP.path, ...ALTERNATIVES.map((a) => a.path), CONCERT_LOG.path, "privacy/", "terms/"];
 const built = everyPath.flatMap((path) => languagesOf(path).map((lang) => [lang, path]));
 
 // The same keys and list lengths, so nothing is missing from a language.
@@ -96,11 +97,41 @@ test("App Store links on translated pages carry the language", () => {
   }
 });
 
-test("the free trial is under the App Store button on every guide and the concert log, and nowhere else", () => {
+test("the free trial is under the App Store button on every guide, the concert log and the alternative pages, and nowhere else", () => {
   for (const [lang, path] of built) {
     const found = page(lang, path).split(`<p class="trial">${STRINGS[lang].trial}</p>`).length - 1;
-    assert.equal(found, /^(guides|tools)\/./.test(path) ? 1 : 0, langPath(lang, path));
+    assert.equal(found, /^(guides|tools|alternatives)\/./.test(path) ? 1 : 0, langPath(lang, path));
   }
+});
+
+test("each alternative page has its disclosure, date, own campaign name and sources, and the roundup links to it", () => {
+  const folders = readdirSync(new URL("src/app/(en)/alternatives/", root), { withFileTypes: true }).filter((e) => e.isDirectory()).map((e) => e.name);
+  assert.deepEqual(folders.sort(), ALTERNATIVES.map((a) => a.slug).sort());
+  const roundup = page("en", ROUNDUP.path);
+  const llms = readFileSync(new URL("llms.txt", out), "utf8");
+  const names = new Set();
+  for (const a of ALTERNATIVES) {
+    const html = page("en", a.path);
+    const text = visible(html);
+    assert.equal(html.split("<h1").length - 1, 1, a.slug);
+    assert.ok(text.includes("This page is written by the maker of Shows."), a.slug);
+    assert.match(text, new RegExp(`Checked on\\s+${longDate(a.updated)}`), a.slug);
+    assert.ok(text.includes(`Where ${a.app} is the better choice`), a.slug);
+    const cts = new Set(tags(html, "a").filter((l) => l.href?.includes("pt=")).map((l) => new URL(l.href).searchParams.get("ct")));
+    assert.equal(cts.size, 1, a.slug);
+    const [ct] = cts;
+    assert.ok(ct.startsWith("web-alt-") && Object.values(PAGE_CT).includes(ct), `${a.slug}: ${ct}`);
+    names.add(ct);
+    assert.ok(a.claims.length && a.claims.every(([claim, source]) => claim && URL.canParse(source)), `${a.slug}: a claim has no source`);
+    assert.ok(roundup.includes(`href="/${a.path}"`), `the roundup does not link to ${a.slug}`);
+    assert.ok(llms.includes(`${SITE_URL}/${a.path}`), a.slug);
+  }
+  assert.equal(names.size, ALTERNATIVES.length);
+});
+
+// keep-track-of-concerts has compared Concert Archives in its table since December 2026. No other guide may.
+test("guides do not name the other concert trackers", () => {
+  for (const [lang, path] of built) if (/^guides\/./.test(path) && path !== "guides/keep-track-of-concerts/") assert.doesNotMatch(visible(page(lang, path)), /Concert Archives|Momento: Live|Gigs: Concert/, langPath(lang, path));
 });
 
 test("links between pages, and pictures, exist in the built site", () => {

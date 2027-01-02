@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { ReadingPage } from "@/components/ReadingPage";
 import { FaqJsonLd, RoundupJsonLd } from "@/components/JsonLd";
+import { ALTERNATIVES } from "@/lib/alternatives.mjs";
 import { ROUNDUP, ROUNDUP_APPS, ROUNDUP_FAQ } from "@/lib/roundup.mjs";
 import { alternates } from "@/lib/i18n/index.mjs";
 import { appStoreUrl, asset, longDate, PAGE_CT, SUPPORT_EMAIL } from "@/lib/site.mjs";
@@ -89,6 +90,9 @@ export default function Page() {
     <p>Track artists yourself or bring them in from Apple Music, Spotify or your music library, and Songkick notifies you about tour dates and festivals nearby. You can add concerts to your plans, get ticket reminders and share concerts with friends. It is free, on iPhone, Android and the web.</p>
     <p><strong>What it does that Shows does not:</strong> it notifies you about tour dates nearby, and it works on Android and the web.</p>
     <Compare label="Apps for finding upcoming concerts compared" apps={FINDERS} className="two"/>
+
+    <h2>Alternatives</h2>
+    <ul>{ALTERNATIVES.map((a) => <li key={a.slug}><a href={asset(`/${a.path}`)}>{a.title}</a></li>)}</ul>
 
     <h2 id="how-we-compared">How we compared</h2>
     <p>On {checked}, we read each app’s US App Store page, Google Play pages, and the makers’ own websites and help pages. For Shows we used our App Store page and <a href={asset("/faq/")}>our questions page</a>. We did not install or test any app for this page, so what it says about features is what each maker says.</p>

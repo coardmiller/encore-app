@@ -1,6 +1,7 @@
 import { APP_ID, appStoreUrl, PAGE_CT, SITE_URL, SUPPORT_EMAIL } from "@/lib/site.mjs";
 import { FAQ } from "@/lib/facts.mjs";
 import { campaign, langUrl, STRINGS, type Lang } from "@/lib/i18n/index.mjs";
+import { ALTERNATIVES } from "@/lib/alternatives.mjs";
 import { GUIDES, guidePath } from "@/lib/guides.mjs";
 import { ROUNDUP, ROUNDUP_APPS } from "@/lib/roundup.mjs";
 
@@ -66,6 +67,13 @@ export function GuideJsonLd({ guide, lang = "en" }: { guide: Guide; lang?: Lang 
   return <>
     <ArticleJsonLd lang={lang} page={guide} path={path} about={{ "@id": `${SITE_URL}/#app` }}/>
     <BreadcrumbJsonLd lang={lang} trail={[[STRINGS[lang].menu.guides, "guides/"], [guide.title, path]]}/>
+  </>;
+}
+
+export function AlternativeJsonLd({ page }: { page: (typeof ALTERNATIVES)[number] }) {
+  return <>
+    <ArticleJsonLd page={page} path={page.path} about={{ "@id": `${SITE_URL}/#app` }}/>
+    <BreadcrumbJsonLd trail={[["Guides", "guides/"], [ROUNDUP.title, ROUNDUP.path], [page.title, page.path]]}/>
   </>;
 }
 

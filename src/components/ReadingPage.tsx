@@ -9,7 +9,7 @@ import { Languages } from "@/components/Languages";
 // after is anything that goes below the download box.
 export function ReadingPage({ title, path, ct, lead, updated, lang = "en", after, children }: { title: string; path: string; ct: string; lead?: string; updated?: string; lang?: Lang; after?: React.ReactNode; children: React.ReactNode }) {
   const { menu, about, trial } = STRINGS[lang];
-  const showTrial = /^(guides|tools)\/./.test(path); // each guide and tool, but not the guides index
+  const showTrial = /^(guides|tools|alternatives)\/./.test(path); // each guide, tool and "alternative to" page, but not the guides index
   const to = (page: string) => asset(`/${langPath(lang, page)}`);
   return <main className="reading" style={{ minHeight: "100vh", background: "radial-gradient(900px 500px at 85% -10%, #3a0b07 0%, var(--encore-bg) 60%)" }}>
     <nav className="max-w-[760px] mx-auto px-6 pt-6 pb-2 flex items-center justify-between" aria-label={menu.main}>
