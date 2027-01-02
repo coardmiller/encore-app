@@ -15,7 +15,7 @@ const ROWS = 20;
 
 // The only part of the page that prints.
 function Sheet() {
-  return <div className="log-sheet" role="region" aria-label="Concert log sheet" tabIndex={0}>
+  return <div className="log-sheet">
     <table>
       <caption>Concert log</caption>
       <thead><tr>{COLUMNS.map((c) => <th key={c} scope="col">{c}</th>)}</tr></thead>
