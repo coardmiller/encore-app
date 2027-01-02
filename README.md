@@ -21,7 +21,7 @@ The App Store rating in the structured data is read from Apple when the site is 
 
 Each page's App Store link has its own campaign name (`ct`), so App Store Connect shows which page a download came from. The home page is `website`, the FAQ is `web-faq`, the guides index is `web-guides`, the app comparison is `web-roundup`, the printable concert log is `web-tool-log` and each guide is `web-g-` plus a short name. The Safari banner is `website-banner` on every page. If the visitor came from ChatGPT, Perplexity, Gemini, Copilot or Claude, `src/components/AiSource.tsx` adds that name to the end in the browser, such as `web-faq-chatgpt`. It stores and sends nothing, so it only works on the first page of the visit.
 
-`src/lib/tools.mjs` holds the title, descriptions and date of the printable concert log, `/tools/concert-log/`. It is only in English. Its print styles are in `concert-log.css` beside the page.
+`src/lib/tools.mjs` holds the title, descriptions and date of the printable concert log, `/tools/concert-log/`. It is only in English. Its print styles are in `concert-log.css` beside the page. The sheet is hidden on screen and appears only on paper (owner, January 2, 2027, on the sheet shown in the page: "That looks really bad!").
 
 IndexNow tells Bing, and the engines that use Bing's index, about new and changed pages. `public/c9a39866f0c14f2878632e42eaf8f429.txt` is the key that proves the site is ours. It is public by design; keep it in place. After a deploy is live, run `npm run build && npm run indexnow`. To send only some pages, run `npm run indexnow -- --urls <url> <url>`. Add `--dry-run` to see what would be sent without sending it. The script sends nothing if the key file is not live yet.
 
