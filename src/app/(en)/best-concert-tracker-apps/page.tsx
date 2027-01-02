@@ -92,7 +92,6 @@ export default function Page() {
     <Compare label="Apps for finding upcoming concerts compared" apps={FINDERS} className="two"/>
 
     <h2>Alternatives</h2>
-    <p>Each of these compares Shows with one other app.</p>
     <ul>{ALTERNATIVES.map((a) => <li key={a.slug}><a href={asset(`/${a.path}`)}>{a.title}</a></li>)}</ul>
 
     <h2 id="how-we-compared">How we compared</h2>
