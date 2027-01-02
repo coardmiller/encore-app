@@ -1,3 +1,4 @@
+import { ALTERNATIVES } from "./alternatives.mjs";
 import { GUIDES, guidePath } from "./guides.mjs";
 import { ROUNDUP } from "./roundup.mjs";
 import { CONCERT_LOG } from "./tools.mjs";
@@ -41,5 +42,6 @@ export const PAGES = [
   ["faq/", "Questions and answers", "What Shows does, what it costs, whether you need an account and where your concerts are kept."],
   ...GUIDES.map((g) => [guidePath(g), g.title, g.summary]),
   [ROUNDUP.path, ROUNDUP.title, ROUNDUP.summary],
+  ...ALTERNATIVES.map((a) => [a.path, a.title, a.summary]),
   [CONCERT_LOG.path, CONCERT_LOG.title, CONCERT_LOG.summary],
 ];
