@@ -46,7 +46,7 @@ export default function Page() {
     <RoundupJsonLd/>
     <FaqJsonLd items={ROUNDUP_FAQ}/>
 
-    <p>We make Shows, one of the apps on this page. We did not install or test any app for it. The facts come from store listings and the makers’ own pages, and <a href="#how-we-compared">how we compared</a> has the details.</p>
+    <p>We make Shows, one of the apps on this page. The facts come from store listings and the makers’ own pages, and <a href="#how-we-compared">how we compared</a> has the details.</p>
     <p className="text-[13px]">Last updated {checked}</p>
 
     <h2>Compared side by side</h2>
@@ -95,7 +95,7 @@ export default function Page() {
     <ul>{ALTERNATIVES.map((a) => <li key={a.slug}><a href={asset(`/${a.path}`)}>{a.title}</a></li>)}</ul>
 
     <h2 id="how-we-compared">How we compared</h2>
-    <p>On {checked}, we read each app’s US App Store page, Google Play pages, and the makers’ own websites and help pages. For Shows we used our App Store page and <a href={asset("/faq/")}>our questions page</a>. We did not install or test any app for this page, so what it says about features is what each maker says.</p>
+    <p>On {checked}, we read each app’s US App Store page, Google Play pages, and the makers’ own websites and help pages. For Shows we used our App Store page and <a href={asset("/faq/")}>our questions page</a>. What it says about features is what each maker says.</p>
     <p>Some pages on the Concert Archives, Bandsintown and Songkick websites would not open for us, which is one reason those apps have facts marked “Not checked”. We did not check whether any of the apps work offline.</p>
     <p>Prices are in US dollars from the US App Store on {checked}. They vary by country and can change.</p>
     <p>If something here is wrong, email <a href={`mailto:${SUPPORT_EMAIL}`}>{SUPPORT_EMAIL}</a>.</p>

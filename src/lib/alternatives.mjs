@@ -3,7 +3,7 @@
 // facts.mjs) read from here. Their App Store campaign names are in site.mjs.
 //
 // claims is the record behind each page: everything it says about the other app, and where that
-// was read on the updated date. Nothing was installed or tested. Check every claim again before
+// was read on the updated date. The owner has used these apps, but each claim is only what the app's own pages say. Check every claim again before
 // changing that date, and at least every three months. A claim that cannot be checked comes out.
 const ARCHIVES = { store: "https://apps.apple.com/us/app/id1531993239", play: "https://play.google.com/store/apps/details?id=org.concertarchives", help: "https://support.concertarchives.org/knowledgebase/articles/" };
 
