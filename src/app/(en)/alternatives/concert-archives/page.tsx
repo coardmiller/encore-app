@@ -41,7 +41,7 @@ export default function Page() {
       <li>Open it and check that it has a column for the artist and a column for the date. If it is not a CSV file, save it as one.</li>
       <li>In Shows, go to Settings, then Import concerts, and choose the file.</li>
     </ol>
-    <p>We have not tried this with a Concert Archives file, so read the list Shows gives you before you add it. Photos do not come across. <a href={asset("/guides/import-a-concert-list/")}>How to import a concert list</a> covers date formats and saving a CSV.</p>
+    <p>Shows’ import was built and tested with Concert Archives files. Read the list Shows gives you before you add it. Photos do not come across. <a href={asset("/guides/import-a-concert-list/")}>How to import a concert list</a> covers date formats and saving a CSV.</p>
     <p>If you marked your concerts on setlist.fm as well, type your setlist.fm username in Shows to import them from there.</p>
   </AlternativePage>;
 }
